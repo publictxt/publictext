@@ -162,7 +162,7 @@ Deferred until the v1 aggregation-and-publish story works and is used. Each has 
 - **Desktop and web apps** that hide Git, with a local cache for fast search.
 - **MetaWeb:** a browser extension showing Git-stored notes on web pages; W3C Web Annotation export.
 - **Federation:** ActivityPub; Git commits as public records.
-- **Richer data:** RDF semantic edges, weighted links, a [TerminusDB](TerminusDB) graph backend, consensus and reputation.
+- **Richer data:** RDF semantic edges, weighted links, a [TerminusDB](https://terminusdb.com/) graph backend, consensus and reputation.
 
 ## This repository
 

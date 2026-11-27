@@ -34,9 +34,9 @@ In the [repository](https://github.com/publictxt/obsidian-publictxt-facets)'s `d
 
 ## Planned
 
-- **Community filters**: source, source rating and copy (forked, mirrored), as on the site (spec §5.4), so pages from [Remotes](publictxt-remotes/Obsidian-PublicTxt-Remotes.md) can be told apart from your own.
+- **Community filters**: source, source rating and copy (forked, mirrored), as on the site (spec §5.4), so pages from [Remotes](../publictxt-remotes/Obsidian-PublicTxt-Remotes.md) can be told apart from your own.
 
 ## Links
 
 - [Repository](https://github.com/publictxt/obsidian-publictxt-facets)
-- Earlier notes: [Obsidian PublicTxt Facets Plugin](publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)
+- Mirrored docs: [intent](../../../../../community/publictxt-facets/docs/intent.md), [spec](../../../../../community/publictxt-facets/docs/spec.md), [naming](../../../../../community/publictxt-facets/docs/naming.md)
