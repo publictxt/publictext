@@ -17,6 +17,5 @@ list_forks: true
 - [PublicTxt Weighted Links](../community/pwiki/01-projects/publictxt/PublicTxt%20Weighted%20Links.md)
 - [PublicTxt default to WikiLinks idea](../community/pwiki/01-projects/publictxt/PublicTxt%20default%20to%20WikiLinks%20idea.md)
 - [PublicTxt instance via Obsidian and Git](../community/pwiki/01-projects/publictxt/PublicTxt%20instance%20via%20Obsidian%20and%20Git.md)
-- [PublicTxt-Pages Index pages by attribute](../community/pwiki/01-projects/publictxt/projects/PublicTxt-Pages/PublicTxt-Pages%20Index%20pages%20by%20attribute.md)
 - [PublicTxt.Net](../community/pwiki/01-projects/publictxt/PublicTxt.Net.md)
 - [txt](../community/pwiki/01-projects/publictxt/txt.md)

@@ -3,9 +3,9 @@ mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/fork-update.md
 mirror_branch: master
-mirror_commit: 640fe2b920aa0feb9165c3d76a834760c8411d5f
-mirror_blob: ba7344e102f31e3e5b4944bb725505ad0e59dff6
-mirror_date: 2026-11-27T16:26:18+02:00
+mirror_commit: e9c65d2ad8b44210dc123077545fd2d64a2d6800
+mirror_blob: bf2b79fddc299d659d49704f62e528591ab28aa2
+mirror_date: 2026-11-27T17:48:51+02:00
 ---
 # Fork update
 
@@ -60,7 +60,21 @@ After either, the note's links are converted ([links.md](links.md)).
 the blob is read from the clone. If the note is gone or no longer that fork, or the source isn't
 followed, it says so and offers nothing.
 
+## Update selected forks
+
+**Update selected forks (n)** in the check view's header: the ticked files with forks changed
+upstream and still at head (`selectedForks()`); n counts those. Gone ones keep **Detach** and
+**Keep**. A folder's tick never ticks a forked file, so each is one the user picked; the
+**Forked** filter narrows the lists to them.
+
+Every copy of each file, the check's and any found now, settled ones aside, is judged against its
+own `fork_blob`: not edited, it is overwritten as **Overwrite** does; edited, or can't tell, it is
+left. Nothing gets `fork_seen`. A file leaves the list, and its tick clears, once all its copies
+are settled; with one left, **Compare** is the way on. The versions are read in one go
+(`blobs()`): those in the clone already, the rest fetched. One notice: the count, then what was
+left and what failed (sticky if any). The updated notes' links are converted.
+
 ## Code
 
-Pure: `src/fork/update.ts`, `src/copy/edited.ts`; `isSettled()`, `latestFirst()` in `src/check/check.ts`. Vault:
+Pure: `src/fork/update.ts`, `src/copy/edited.ts`; `isSettled()`, `latestFirst()` in `src/check/check.ts`; `selectedForks()` in `src/check/selection.ts`. Vault:
 `src/fork/update-run.ts`, `compare-run.ts`. UI: `src/ui/upstream-view.ts`.

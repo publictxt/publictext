@@ -59,7 +59,7 @@ tags:
 
 ## PublicTxt-Pages
 ### Features:
-- [x] [PublicTxt-Pages Index pages by attribute](../../community/pwiki/01-projects/publictxt/projects/PublicTxt-Pages/PublicTxt-Pages%20Index%20pages%20by%20attribute.md) #task-publictxt 
+- [x] PublicTxt-Pages Index pages by attribute
 - [x] Title only to use H1 on first line of body
 - [-] Convert pages with images and attachments into [Hugo Content Bundles](Hugo%20Content%20Bundles.md) - will fix Images
 - [x] Add Categories
