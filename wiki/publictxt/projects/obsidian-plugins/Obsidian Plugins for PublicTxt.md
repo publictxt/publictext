@@ -6,13 +6,17 @@ tags:
   - obsidian
   - plugin
 aliases:
-fork_remote: pwiki
-fork_path: 01-projects/publictxt/projects/Obsidian/Obsidian Plugins for PublicTxt.md
-fork_branch: master
-fork_commit: b140866b0265a17697bb5c8440d599eb874c95cb
-fork_blob: e5a172f391f6fef609a96a2a4411fcd3bcf7fd79
-fork_date: 2026-11-17T22:16:46+02:00
 ---
-- [Obsidian PublicTxt Facets Plugin](publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)
-- [Obsidian PublicTxt Remotes Plugin](publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md)
 
+## PublicTxt plugins
+
+- [Obsidian PublicTxt Facets](publictxt-facets/Obsidian-PublicTxt-Facets.md): browse the vault by facets, as on the site. Replaces the earlier Obsidian Search Facets plugin.
+- [Obsidian PublicTxt Remotes](publictxt-remotes/Obsidian-PublicTxt-Remotes.md): follow other repos, mirror and fork their pages.
+
+See also [Obsidian Plugins vs PublicTxt project](Obsidian%20Plugins%20vs%20PublicTxt%20project.md).
+
+Developing them: [Obsidian Plugin Development](../../../Computer-Science/Software/Obsidian/Obsidian%20Plugin%20Development.md), [CodeMirror](../../../Computer-Science/Software/Obsidian/CodeMirror.md).
+
+## Community plugins used with PublicTxt
+
+- [Obsidian Git](https://github.com/Vinzent03/obsidian-git): commit and push the vault from Obsidian

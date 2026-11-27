@@ -11,8 +11,6 @@ Jaysen Naidoo's PublicTxt instance
 - [20251205-Knowledge-Graphs-as-Commons](../blog/2025/20251205-Knowledge-Graphs-as-Commons.md)
 - [20260509-CuratedCommons-Open-Aggregation-for-the-Open-Web](../blog/2026/20260509-CuratedCommons-Open-Aggregation-for-the-Open-Web.md)
 - [20260915 Our tools are still broken](../blog/2026/20260915%20Our%20tools%20are%20still%20broken.md)
-- [20260917 PublicTxt Static Site Generation using Hugo](../blog/2026/20260917%20PublicTxt%20Static%20Site%20Generation%20using%20Hugo.md)
-- [20261102-Fix-PublicTxt-Pages-for-sites-served-from-subpath](../blog/2026/20261102-Fix-PublicTxt-Pages-for-sites-served-from-subpath.md)
 - [ActivityPub](../wiki/Computer-Science/ActivityPub.md)
 - [C2 Wiki](../wiki/Computer-Science/C2%20Wiki.md)
 - [CopyLeft](../wiki/Computer-Science/CopyLeft.md)

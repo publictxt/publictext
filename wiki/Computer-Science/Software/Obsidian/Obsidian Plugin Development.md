@@ -1,13 +1,4 @@
----
-fork_remote: pwiki
-fork_path: 01-projects/Obsidian-Plugins/Obsidian Plugin Development.md
-fork_branch: master
-fork_commit: cdf357918248066434faecc29fa26c983fa52f3c
-fork_blob: 65076f9eaa437cf259310823ba553e9ef18ec3da
-fork_date: 2026-11-27T13:46:08+02:00
----
-
-How to develop [Obsidian Community Plugins](Obsidian%20Community%20Plugins.md) 
+How to develop [Obsidian Community Plugins](https://community.obsidian.md) 
 
 
 ## Summary Concepts

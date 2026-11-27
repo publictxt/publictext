@@ -4,14 +4,6 @@ list_mirrors: true
 list_forks: true
 ---
 
-## Forked pages
-
-- [CodeMirror](../forks/CodeMirror.md)
-- [Obsidian Plugin Development](../forks/Obsidian%20Plugin%20Development.md)
-- [Obsidian Plugins for PublicTxt](../wiki/publictxt/projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md)
-- [Obsidian Plugins vs PublicTxt project](../wiki/publictxt/projects/obsidian-plugins/Obsidian%20Plugins%20vs%20PublicTxt%20project.md)
-- [PublicTxt Remotes Local Copies](../wiki/publictxt/projects/obsidian-plugins/PublicTxt%20Remotes%20Local%20Copies.md)
-
 ## Mirrored pages
 
 - [Git Based Wikis](../community/pwiki/01-projects/publictxt/Git%20Based%20Wikis.md)

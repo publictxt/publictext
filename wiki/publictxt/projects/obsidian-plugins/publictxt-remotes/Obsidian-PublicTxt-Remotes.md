@@ -15,7 +15,7 @@ An Obsidian plugin that follows other people's PublicTxt repos, shows what chang
 
 Desktop only, over the git CLI: any host, your own SSH keys and credential helpers. Clones live in the vault's hidden `.clones/` folder.
 
-Decisions: [ADR-0011](docs/adr/0011-obsidian-plugin-follows-with-git-cli.md), [ADR-0012](docs/adr/0012-fork-provenance-in-front-matter.md), [ADR-0014](docs/adr/0014-follows-are-notes.md), [ADR-0015](docs/adr/0015-obsidian-remotes-local-sources-desktop-only.md), [ADR-0017](docs/adr/0017-mirrors-in-community.md), [ADR-0018](docs/adr/0018-local-copy-of-a-hosted-follow.md).
+Decisions: [ADR-0011](../../../docs/adr/0011-obsidian-plugin-follows-with-git-cli.md), [ADR-0012](../../../docs/adr/0012-fork-provenance-in-front-matter.md), [ADR-0014](../../../docs/adr/0014-follows-are-notes.md), [ADR-0015](../../../docs/adr/0015-obsidian-remotes-local-sources-desktop-only.md), [ADR-0017](../../../docs/adr/0017-mirrors-in-community.md), [ADR-0018](../../../docs/adr/0018-local-copy-of-a-hosted-follow.md).
 
 ## Follow, mirror, fork
 
@@ -53,4 +53,4 @@ Merge a fork (`git merge-file` on `fork_blob`); propose changes upstream, conver
 ## Links
 
 - [Repository](https://github.com/publictxt/obsidian-publictxt-remotes)
-- Earlier notes: [Obsidian PublicTxt Remotes Plugin](publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md), [PublicTxt Remotes Local Copies](PublicTxt%20Remotes%20Local%20Copies.md)
+- Earlier notes: [Obsidian PublicTxt Remotes Plugin](../../../../../community/pwiki/01-projects/publictxt/projects/Obsidian/Obsidian%20PublicTxt%20Remotes%20Plugin.md) (pwiki), [PublicTxt Remotes Local Copies](PublicTxt%20Remotes%20Local%20Copies.md)

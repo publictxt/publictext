@@ -1,14 +1,5 @@
----
-fork_remote: pwiki
-fork_path: 01-projects/Obsidian-Plugins/CodeMirror.md
-fork_branch: master
-fork_commit: cdf357918248066434faecc29fa26c983fa52f3c
-fork_blob: e0761bfeb435781abbabcf99e686d8e1b6c02b83
-fork_date: 2026-11-27T13:46:38+02:00
----
-
 ### CM6 = CodeMirror 6
-- The text editor library [Obsidian](../wiki/Computer-Science/Software/Obsidian/Obsidian.md) uses for its **Edit mode** (Source + Live Preview). Replaced CM5 in Obsidian 0.14+.
+- The text editor library [Obsidian](Obsidian.md) uses for its **Edit mode** (Source + Live Preview). Replaced CM5 in Obsidian 0.14+.
 - Modular, functional, immutable-state design. Fits your FP leanings.
 - Reading mode is **not** CM6. It’s rendered HTML (use post-processors there).
 

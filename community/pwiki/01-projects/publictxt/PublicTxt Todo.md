@@ -32,7 +32,7 @@ mirror_date: 2026-11-27T16:38:39+02:00
 	- [ ] Tag Filters
 	- [ ] Tag Subscriptions
 	- [ ] Tag Ratings 
-- [x] [[PublicTxt Remotes Local Copies]]
+- [x] [[../../../../wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/PublicTxt Remotes Local Copies]]
 - [x] [[PublicTxt Community Mirrors]]
 - [ ] Push to Remotes 
 	- Push to repos you have access to
