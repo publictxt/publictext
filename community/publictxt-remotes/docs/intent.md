@@ -3,9 +3,9 @@ mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/intent.md
 mirror_branch: master
-mirror_commit: e7b2a3ec63d65ba1ee06578e69f3b9032b6a5f5b
-mirror_blob: d72c57136206a06ab558a7a525146f21de6f0c92
-mirror_date: 2026-11-25T22:45:40+02:00
+mirror_commit: 640fe2b920aa0feb9165c3d76a834760c8411d5f
+mirror_blob: 191cb5088a6f57012c7b6415b58e752e6f6db0c0
+mirror_date: 2026-11-27T16:24:15+02:00
 ---
 # Intent
 
@@ -42,6 +42,9 @@ make some my own; see when those change upstream.
   system anyway. Replaced a GitHub REST adapter, parked at tag `archive/github-adapter`.
 - **One bare partial clone per source** in a hidden `.clones/` (blob-less: trees up front,
   contents on demand). Hidden: not indexed, skipped by Sync. Bare: no remote note shows up.
+- **Tags are read when asked for, and cached in the clone.** They need file contents, which most
+  checks don't. The index of them is derived, so never in a note or a commit (publictext ADR-0003),
+  and goes with the clone it was made from.
 - **Follow whole repos, narrow locally** (publictext ADR-0005): `include` folder prefixes, the
   manifest's convention (`types`, `ignore`), not a new glob grammar.
 - **Remotes are named**: the follow note's file name, recorded as `fork_remote` /
@@ -54,16 +57,17 @@ make some my own; see when those change upstream.
   copies and show twice on a site.
 - **Updating a fork is a compare, not a merge.** Overwrite, write alongside as a new copy, or
   keep mine. `fork_seen` records what was dealt with, so `fork_blob` stays the merge base.
-- **A fork's links change form, not target.** They are written as the vault writes links, paths
-  kept; where they go is the wiki way. Pointing broken ones at notes of the vault is asked for.
-  Neither is an edit. The plugin never changes a mirror's links: it is upstream's text.
+- **A note's links are written as the vault writes links**: Markdown links by a relative path,
+  which publictxt-pages needs for now; wikilinks by the shortest. Which note a link is to is
+  Obsidian's call. Pointing broken ones at notes of the vault is asked for. Neither is an edit. A
+  mirror's links change only when asked, and its next update puts back upstream's text.
 - **The community folder is named for readers**: it's a section of the published site, and
   publictxt-pages uses "community" for where pages came from.
 
 ## Open questions
 
 1. **Canonical repo URL** (publictext spec §13 q2): v0 rule in
-   [features/sources.md](../../../wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/features/docs/features/publictxt-remotes%20plugin%20-%20sources.md); propose it upstream.
+   [features/sources.md](features/sources.md); propose it upstream.
 2. **Removing a source leaves its clone.** Delete on remove (asking), a clean-up command, or
    leave it (re-adding is cheap). Left for now.
 3. **`fork_remote` as a link** (`[[follows/name]]`): clickable and rename-safe if Obsidian
@@ -73,10 +77,15 @@ make some my own; see when those change upstream.
 
 ## Later
 
-Merge a fork (`git merge-file` on `fork_blob`); propose changes upstream (converting links
-back); tag filters (need file contents); offer to fork or mirror the notes dangling links name;
-warn when a local copy is ahead of its origin; mirror attachments; update mirrors at each check
-if wanted.
+- Merge a fork (`git merge-file` on `fork_blob`)
+- propose changes upstream (converting links back)
+- offer to fork or mirror the notes dangling links name
+- warn when a local copy is ahead of its origin
+- mirror attachments; update mirrors at each check if wanted
+- remote pages in Facets or Pages, from the tag indexes
+- a tag filter across sources
+- tag aliases (spec §7.4)
+- ratings per tag
 
 ## Proposed for the publictext spec
 

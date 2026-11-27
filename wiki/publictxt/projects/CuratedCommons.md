@@ -2,13 +2,6 @@
 bookmark: https://github.com/publictxt/curated-commons
 category:
   - Project
-fork_remote: txt
-fork_repo: https://github.com/jaysen/txt
-fork_path: wiki/Projects/PublicTxt/CuratedCommons.md
-fork_branch: master
-fork_commit: 85f3c01ab408f962ce6ba605e40c96f606e381f9
-fork_blob: 2e50901a3bdeb6409c34dd02627ca4f35487534e
-fork_date: 2026-11-17T21:49:41+02:00
 ---
 _A PublicTxt project post_ - an extension of [Project PublicTxt](../PublicTxt.md) - using human computation to collectively curate the internet and all things.
 #publictxt #km #knowledge-management #social-software #social-bookmarking #metaweb

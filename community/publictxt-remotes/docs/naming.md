@@ -3,9 +3,9 @@ mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/naming.md
 mirror_branch: master
-mirror_commit: e7b2a3ec63d65ba1ee06578e69f3b9032b6a5f5b
-mirror_blob: 09e71df643e7b4f190cd6b1b49fe712896a26130
-mirror_date: 2026-11-25T22:45:40+02:00
+mirror_commit: 640fe2b920aa0feb9165c3d76a834760c8411d5f
+mirror_blob: 0c2a9e4b395e10d4ff4448ad71ea2e7910b6fd02
+mirror_date: 2026-11-27T16:24:15+02:00
 ---
 # Naming
 
@@ -16,7 +16,7 @@ mirror_date: 2026-11-25T22:45:40+02:00
 | Repo | `publictxt/obsidian-publictxt-remotes` |
 | Plugin `id` / name | `publictxt-remotes` / PublicTxt Remotes |
 | View types | `publictxt-check`, `publictxt-upstream` |
-| Command ids | `check-sources`, `open-check-view`, `mirror-file`, `stop-mirroring`, `fork-mirror`, `fork-file`, `compare-fork`, `convert-links`, `match-links`, `update-page-lists` |
+| Command ids | `check-sources`, `open-check-view`, `mirror-file`, `stop-mirroring`, `fork-mirror`, `fork-file`, `compare-fork`, `convert-links`, `match-links`, `fix-links`, `convert-link-at-cursor`, `match-link-at-cursor`, `fix-link-at-cursor`, `update-page-lists` |
 
 ## Vocabulary
 
@@ -41,9 +41,15 @@ mirror_date: 2026-11-25T22:45:40+02:00
 | community folder | Holds each source's **mirror folder** (`communityFolder`; the source's `folder`, else its remote name) |
 | fork folder | Default fork destination (`forkFolder`) |
 | mirror list / fork list | The "Mirrored pages" / "Forked pages" sections in a follow note |
-| convert links | Write a fork's links in the vault's form, paths kept |
+| convert links | Write a note's links in the vault's form: Markdown by a relative path, wikilinks by the shortest |
 | match links | Point broken links at the one note of that name |
+| fix links | Convert and match: broken links matched, the rest converted |
 | check | One pass over the sources: what's new, mirrors, forks |
+| tag filter | Included and excluded tags that narrow what's new and all files |
+| tag index | The tags of a commit's Markdown files, kept in the clone |
+| unread | Of a page: not in the tag index, so its tags aren't known |
+| tag combo | One line of `follow_tags`: tags a page needs all of, and tags with `-` it must not have |
+| followed tags | A source's tag combos; a page matches when any line does |
 | head / blob | The tracked branch's latest commit / a file's git blob SHA |
 
 ## Code layout
@@ -58,7 +64,9 @@ Each feature file in [features/](features/) names its modules. Tests are in
 | `src/check/` | A check and its vault run; file tree; ticks |
 | `src/copy/` | What forks and mirrors share. Imports neither; `fork/` may import `mirror/`, never the reverse |
 | `src/mirror/` | Mirroring, update, stop |
-| `src/fork/` | Fork destination and writing, fork update, lists, fork links |
+| `src/fork/` | Fork destination and writing, fork update, lists |
+| `src/links/` | A note's links: convert, match, fix; the note or the link under the cursor |
+| `src/tags/` | Tags from text, the tag filter, the tag index, tag combos |
 | `src/snapshot/` | Snapshot and make-a-repo from the vault |
 | `src/ui/` | Views, modals, tree rows |
 | `src/util/` | Small helpers |

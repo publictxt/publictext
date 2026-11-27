@@ -11,12 +11,12 @@ mirror_remote: txt
 mirror_repo: https://github.com/jaysen/txt
 mirror_path: wiki/Computer-Science/Knowledge-Management/bliki.md
 mirror_branch: master
-mirror_commit: 85f3c01ab408f962ce6ba605e40c96f606e381f9
-mirror_blob: ca372e4f79839099963cb78158edf4896fba5a47
-mirror_date: 2026-11-25T22:50:40+02:00
+mirror_commit: a66142f6b6bd7cea2716e9f6619ad86534411457
+mirror_blob: cf152a3eb328f6fdadba01cfa4da993540137264
+mirror_date: 2026-11-27T16:34:12+02:00
 ---
 - A blog and wiki hybrid
 	- see [https://martinfowler.com/bliki/WhatIsaBliki.html](https://martinfowler.com/bliki/WhatIsaBliki.html)
-- currently using [PublicTxt-Pages](../../Projects/PublicTxt/PublicTxt-Pages/PublicTxt-Pages.md) for this bliki
+- currently using [PublicTxt-Pages](../../Projects/PublicTxt/Projects/PublicTxt-Pages/PublicTxt-Pages.md) for this bliki
 	- Python Pre-Processing, [Hugo](../../Projects/PublicTxt/Tools/Hugo.md) static site generation, client-side Javascript for dynamic UI
 	- Works well with [Obsidian.md](../Software/Obsidian/Obsidian.md.md) wikis

@@ -14,9 +14,9 @@ mirror_remote: txt
 mirror_repo: https://github.com/jaysen/txt
 mirror_path: wiki/Computer-Science/Knowledge-Management/Wiki.js.md
 mirror_branch: master
-mirror_commit: 85f3c01ab408f962ce6ba605e40c96f606e381f9
+mirror_commit: a66142f6b6bd7cea2716e9f6619ad86534411457
 mirror_blob: 97a478797c6b65a0a9f5ad87e729ff6303f07bc8
-mirror_date: 2026-11-25T22:50:40+02:00
+mirror_date: 2026-11-27T16:34:12+02:00
 ---
 ## Features
 - ### Install anywhere

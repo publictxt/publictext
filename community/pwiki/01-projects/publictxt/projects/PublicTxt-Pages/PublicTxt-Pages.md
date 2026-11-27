@@ -9,33 +9,17 @@ project:
 mirror_remote: pwiki
 mirror_path: 01-projects/publictxt/projects/PublicTxt-Pages/PublicTxt-Pages.md
 mirror_branch: master
-mirror_commit: 06d1c3f941b51c1996858c09b63767ac1dd459d5
-mirror_blob: e11bc9ebcc0fde3a5bb9bc48c0e117b5ada43d99
-mirror_date: 2026-11-25T23:11:51+02:00
+mirror_commit: 56826ea4a52bc5c8ca22097a901f8432b07a767d
+mirror_blob: 508ac081425e185f448bbb2ad73753f2c3b86efa
+mirror_date: 2026-11-26T18:22:44+02:00
 ---
 Statically-hosted web interface for [PublicTxt](https://github.com/publictxt/publictxt-pages/blob/publictxt) repos — deployable to GitHub/GitLab Pages for free, with no backend required.
 Python preprocessing + Hugo build produce the static site; a dynamic client-side layer (Pagefind + JS) adds full-text search and faceted tag/type browsing on top.
 Works directly against a standard Obsidian-style Markdown vault — relative links, inline `#hashtags`, and folder-derived types — with minimal reliance on PublicTxt-specific syntax transforms.
 
 ## Tasks
-### Features:
-- [ ] [[PublicTxt-Pages Process WikiLinks]] #task-publictxt 
-- [x] [[PublicTxt-Pages Index pages by attribute]] #task-publictxt 
-- [ ] Sort by Author
-### Fixes
-
-
-## Archived Tasks
-### Fixes
-- [x] blog dates not working for some where perhaps date in title only and other cases
-- [x] Created/Updated dates are wrong
-- [x] Change back to .Date and .Lastmod (Hugo defaults)
-
-### Features
-- [x] Title only to use H1 on first line of body
-- [-] Convert pages with images and attachments into [[Hugo Content Bundles]] - will fix Images
-- [x] Add Categories
-- [x] Sort by Year/Month/Type/Category
+see [[PublicTxt Todo#PublicTxt-Pages]]:
+![[PublicTxt Todo#PublicTxt-Pages]]
 
 
 ## Early Notes

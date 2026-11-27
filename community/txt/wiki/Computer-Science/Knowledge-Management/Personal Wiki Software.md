@@ -11,9 +11,9 @@ mirror_remote: txt
 mirror_repo: https://github.com/jaysen/txt
 mirror_path: wiki/Computer-Science/Knowledge-Management/Personal Wiki Software.md
 mirror_branch: master
-mirror_commit: 85f3c01ab408f962ce6ba605e40c96f606e381f9
+mirror_commit: a66142f6b6bd7cea2716e9f6619ad86534411457
 mirror_blob: ec7d325047a93b7563d668678553aa655f10b431
-mirror_date: 2026-11-25T22:50:40+02:00
+mirror_date: 2026-11-27T16:34:12+02:00
 ---
 A private, single-user digital repository used to organize, manage, and interlink your personal notes, research, and ideas.
 

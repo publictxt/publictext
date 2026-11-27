@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/SPEC.md
 mirror_branch: main
-mirror_commit: 184a8535c03384a65b94a3ef851e0127c1b99085
-mirror_blob: c17dd4d977d02bbea746c5370f502c2abea55a6c
-mirror_date: 2026-11-25T22:44:54+02:00
+mirror_commit: 67634f146cf95ae6746e1b9ce1eb0dbfb66ac4ff
+mirror_blob: 498e87e2ba6a53946663833c28776cf3e9dfbfbe
+mirror_date: 2026-11-26T18:17:46+02:00
 ---
 # Spec
 
@@ -22,7 +22,7 @@ Items marked **(TBD)** are not built.
   - The sidebar lists sections by folder name, in `params.sectionOrder`. (TBD-ISSUE)
   - Top-level sections list every page of their [collection](#collections), wherever filed.
   - Contents views below a section's index body (server-rendered, not search-indexed):
-    - Folder tree for `treeSections` (default wiki).
+    - Folder tree for `treeSections` (default wiki, community).
     - Timeline by date for `timelineSections` (default blog, posts) once the list spans two or more months.
   - Sections move to specialised Views over Collections (TBD)
     - Blog view: timeline-like, toggling collections (a page's shared timeline already does this for `timelineCollections`).
@@ -53,6 +53,7 @@ Items marked **(TBD)** are not built.
   - Community filters: Source, Source rating — see Sources.
   - Filters: Collection, Category, Tag, Rating (`rating:` 1–5, minimum), and Year/month picked from the timeline.
   - Compact toggle for one-line cards.
+  - Sticky pages (tagged `#sticky`, `stickyTag`) top a list under its default sort and the newest-first date sorts (Newest, Recently updated), with a pin on their cards; other sorts ignore it — oldest-first, title and rating ask a question a pin doesn't answer. Search shows the pin but doesn't sort on it.
 - Search
   - Full-text search via Pagefind.
   - Same facets and sorts as browse lists, usable without a query. Tags past the first 20 fold behind "more", as in lists. Date ranges (TBD).

@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/user/site.md
 mirror_branch: main
-mirror_commit: 184a8535c03384a65b94a3ef851e0127c1b99085
-mirror_blob: 249bcd76848c66407b0ba785293083c8e2cc4ca9
-mirror_date: 2026-11-25T22:44:54+02:00
+mirror_commit: c3c7ed5db95988a7329ae8c75e6ab8c7eed16f84
+mirror_blob: 98426df8479bf9dea159b4b99b395ed8650135f5
+mirror_date: 2026-11-27T16:25:47+02:00
 ---
 # The published site
 
@@ -42,7 +42,7 @@ page, newest first ([`listOrder`](configuration.md#browse-lists)), with the full
 `/blog/`, `/wiki/`, and every sub-folder:
 
 1. The folder's `_index.md` text
-2. For a [tree section](configuration.md#timeline-and-folder-tree) (default `wiki`): its
+2. For a [tree section](configuration.md#timeline-and-folder-tree) (default `wiki`, `community`): its
    sub-folders, one level open
 3. The browse list — for a top-level section, every page in its
    [collection](writing.md#collections), wherever filed; for a sub-folder, only what's
@@ -56,6 +56,7 @@ Home, section and tag lists share one interface.
 
 **Sort**: Newest, Oldest, Title, Recently updated, Top/Lowest rated (unrated counts as
 2.5). Starts at the [configured order](configuration.md#browse-lists).
+[Sticky pages](writing.md#sticky-pages) (📌) lead.
 
 **Show**, beside sort: cards per page — 10, 20, 50 or All, plus the list's own
 [default](configuration.md#browse-lists). Changing it keeps the cards you were looking at
@@ -125,7 +126,7 @@ Below that, **where it sits**:
   [`timelineCollections`](configuration.md#timeline-and-folder-tree) (default `blog`,
   `posts`) share one timeline, with a chip per collection — and per `timelineTags` tag —
   to narrow it.
-- **Folder tree** — for tree sections (default `wiki`): folders then pages, A→Z, open
+- **Folder tree** — for tree sections (default `wiki`, `community`): folders then pages, A→Z, open
   along the page's path. Reference material is read by place, not date.
 
 Root-level pages get neither.

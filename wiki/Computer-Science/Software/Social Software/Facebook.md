@@ -8,10 +8,10 @@ fork_remote: txt
 fork_repo: https://github.com/jaysen/txt
 fork_path: wiki/Computer-Science/Software/Social Software/Facebook.md
 fork_branch: master
-fork_commit: 7b95c242b19930703ed48bba02beba6bb0261c61
-fork_blob: a1df6bc71b109a867eccc1f2feb0e08d5663c77c
-fork_date: 2026-11-17T21:51:24+02:00
+fork_commit: a66142f6b6bd7cea2716e9f6619ad86534411457
+fork_blob: 5c368947b50616bb65a3b753666a9594011dd7d8
+fork_date: 2026-11-27T16:31:23+02:00
 ---
 web::https://facebook.com
 
-[Social Networking](Social%20Software.md) private monopoly. 
+[Social Networking](../../../../home%20page.md) private monopoly. 

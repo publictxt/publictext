@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/user/writing.md
 mirror_branch: main
-mirror_commit: 184a8535c03384a65b94a3ef851e0127c1b99085
-mirror_blob: f374799fc0613c346c4565b185b02e1daffc521a
-mirror_date: 2026-11-25T22:44:54+02:00
+mirror_commit: c3c7ed5db95988a7329ae8c75e6ab8c7eed16f84
+mirror_blob: ee40c8a66db54fbf1ff2d5ea9e3330623184950e
+mirror_date: 2026-11-27T16:25:47+02:00
 ---
 # Writing
 
@@ -145,6 +145,15 @@ rating: 4                       # 1–5
 Categories must be on the [configured list](configuration.md#categories) (else ignored,
 with a build warning). Ratings show as stars and drive *Top rated* sorting and a
 minimum-rating filter.
+
+## Sticky pages
+
+Tag a page `#sticky` (or `tags: [sticky]`) to keep it at the top of every list it's
+in — home, its section, its tags — with a 📌 on its card in place of the `#sticky`
+chip. Sticky pages lead while a list is in its default order, or sorted Newest or
+Recently updated; any other sort a reader picks decides alone. Filters still apply, and
+search ranks them like any other page but shows the pin. The tag is set by
+[`stickyTag`](configuration.md#browse-lists).
 
 ## Links
 

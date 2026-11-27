@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/user/configuration.md
 mirror_branch: main
-mirror_commit: 184a8535c03384a65b94a3ef851e0127c1b99085
-mirror_blob: 776f662c761a6b46b7ebc79de59820bde5fdfa0c
-mirror_date: 2026-11-25T22:44:54+02:00
+mirror_commit: c3c7ed5db95988a7329ae8c75e6ab8c7eed16f84
+mirror_blob: 49defbecaab6ad345149503a5d224310f72373bf
+mirror_date: 2026-11-27T16:25:47+02:00
 ---
 # Configuration
 
@@ -87,6 +87,9 @@ Site-wide defaults for home, every section and every tag list:
 
 `created` and `updated` default newest first, `title` A→Z, `rating` top first.
 
+`stickyTag` (default `"sticky"`) — the tag that makes a page
+[sticky](writing.md#sticky-pages); `""` turns it off.
+
 **Per section**: in a folder's `_index.md` front matter. Applies to that folder and
 every folder below it, unless one sets its own.
 
@@ -139,8 +142,12 @@ logs, or a **folder tree** for reference material. See [The published site](site
   timelineTags = ["journal"]
 
   # Sections whose pages show a folder tree instead of the timeline.
-  treeSections = ["wiki"]
+  treeSections = ["wiki", "community"]
 ```
+
+`treeSections` names top-level folders. The default's `community` is the
+[community folder](#browse-lists): mirrors, browsed by the repo they came from. With
+`communityFolder` nested or `""`, list the top-level folder(s) holding mirrors instead.
 
 ## Categories
 
@@ -263,7 +270,7 @@ title = "Jo's notes"
   sectionOrder = ["blog", "wiki", "bookmarks", "notes"]
   timelineCollections = ["blog"]
   timelineTags = []
-  treeSections = ["wiki"]
+  treeSections = ["wiki", "community"]
   excludeFolders = ["settings/Templates"]
   skipFiles = ["CNAME", ".gitignore", "README.md"]
   pagerSize = 30

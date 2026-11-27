@@ -10,9 +10,9 @@ mirror_remote: txt
 mirror_repo: https://github.com/jaysen/txt
 mirror_path: wiki/Computer-Science/Knowledge-Management/Social Bookmarking.md
 mirror_branch: master
-mirror_commit: 85f3c01ab408f962ce6ba605e40c96f606e381f9
-mirror_blob: ef81565ca0678b246e62c9a3056d3a0e87d1a894
-mirror_date: 2026-11-25T22:50:40+02:00
+mirror_commit: a66142f6b6bd7cea2716e9f6619ad86534411457
+mirror_blob: d2e76eb4b448d7ee18c2dc465b250083a4a3d9fc
+mirror_date: 2026-11-27T16:34:12+02:00
 ---
 Social bookmarking is an online practice where users save, organise, annotate, and share web page links on centralise public or community-driven platforms rather than storing them in a local browser.
 
@@ -20,7 +20,7 @@ A key feature is **Collaborative Tagging**, where users assign descriptive keywo
 
 ## projects
 - [Project PublicTxt](../../../Projects/PublicTxt/Project%20PublicTxt.md)
-- [CuratedCommons](../../../Projects/PublicTxt/CuratedCommons.md)
+- [CuratedCommons](../../Projects/PublicTxt/Projects/CuratedCommons.md)
 ## software / web apps
 - [Hypothes.is](hypothes.is.md)
 - [Raindrop.io](Raindrop.io) 

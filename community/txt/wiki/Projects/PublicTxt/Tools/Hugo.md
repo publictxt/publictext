@@ -4,10 +4,10 @@ mirror_remote: txt
 mirror_repo: https://github.com/jaysen/txt
 mirror_path: wiki/Projects/PublicTxt/Tools/Hugo.md
 mirror_branch: master
-mirror_commit: 85f3c01ab408f962ce6ba605e40c96f606e381f9
-mirror_blob: 548277a744c8ff3db189c0c9469fac71dfb1d566
-mirror_date: 2026-11-25T22:52:10+02:00
+mirror_commit: a66142f6b6bd7cea2716e9f6619ad86534411457
+mirror_blob: c764dbf4f4aa574b9332c5dd978798a6f36340c1
+mirror_date: 2026-11-27T16:36:26+02:00
 ---
 #dev #compsci #publictxt 
 
-used in [Project PublicTxt](../Project%20PublicTxt.md). See [PublicTxt-Pages](../PublicTxt-Pages/PublicTxt-Pages.md)
+used in [Project PublicTxt](../Project%20PublicTxt.md). See [PublicTxt-Pages](../Projects/PublicTxt-Pages/PublicTxt-Pages.md)

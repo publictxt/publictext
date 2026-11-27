@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/wiki/traps.md
 mirror_branch: main
-mirror_commit: 184a8535c03384a65b94a3ef851e0127c1b99085
-mirror_blob: 4ec8e9cf552f3fdebc75efefa2da3041c79752ac
-mirror_date: 2026-11-25T22:44:54+02:00
+mirror_commit: c3c7ed5db95988a7329ae8c75e6ab8c7eed16f84
+mirror_blob: 51502aa6df0cd290eaf253c1e1d4109e7a808aa8
+mirror_date: 2026-11-27T16:25:47+02:00
 ---
 # Traps
 
@@ -38,6 +38,7 @@ search. Add one to both, or search cards go without it. What's still implemented
 | `source-rating` `"none"` on this repo's own pages, in `pagefind-keys.html` | `NO_SOURCE` in `cards.js`; `sourceRatingPasses()` is the lists' rule, `pagefindFilters()` search's |
 | `created`'s `2006-01-…` form in `list-json.html` | `monthOf()` in `timeline.js` reads its digits |
 | Pagefind `month` filter, `"2006-01"`, in `pagefind-keys.html` | `countsTree()` in `timeline.js`, `?year=&month=` → `month` in `search.js` |
+| sticky pages first: `sticky-first.html` (no-JS lists) | `stickyFirst()`, `pinsUnder()` in `sorts.js`; not search (one Pagefind sort key) |
 | `timeline/content.html`: grouping (year, month, newest first, undated out, ≥2 months) and markup (`.tl-*` classes; no sparklines or month bars) | `timeline()`, `monthCount()` and `renderTimeline()` in `timeline.js`; `main.css` styles both |
 
 A nested tag's `/` is `--` in its term key and URL: `term_key()`/`tag_path()` in
