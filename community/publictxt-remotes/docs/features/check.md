@@ -3,9 +3,9 @@ mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/check.md
 mirror_branch: master
-mirror_commit: 640fe2b920aa0feb9165c3d76a834760c8411d5f
-mirror_blob: cb2f5e036b370e58caa424162bc3734ea7df9a0f
-mirror_date: 2026-11-27T16:26:17+02:00
+mirror_commit: e9c65d2ad8b44210dc123077545fd2d64a2d6800
+mirror_blob: 47b71429320cd2c66443393651f50e675baa8b1a
+mirror_date: 2026-11-27T17:48:51+02:00
 ---
 # Check
 
@@ -54,6 +54,8 @@ Under an open header, the error or "nothing new", then actions:
 - **Filter** / **Hide filter**, when there are files ([Filter](#filter)).
 - **Update mirrors (n)**, when mirrors changed.
 - **Mirror selected (n)** / **Fork selected (n)**, when files are ticked.
+- **Update selected forks (n)**, when ticked files have forks changed upstream
+  ([fork-update.md](fork-update.md#update-selected-forks)).
 
 Then lists:
 

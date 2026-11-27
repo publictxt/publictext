@@ -53,4 +53,4 @@ Merge a fork (`git merge-file` on `fork_blob`); propose changes upstream, conver
 ## Links
 
 - [Repository](https://github.com/publictxt/obsidian-publictxt-remotes)
-- Earlier notes: [Obsidian PublicTxt Remotes Plugin](../../../../../community/pwiki/01-projects/publictxt/projects/Obsidian/Obsidian%20PublicTxt%20Remotes%20Plugin.md) (pwiki), [PublicTxt Remotes Local Copies](PublicTxt%20Remotes%20Local%20Copies.md)
+- Earlier notes: [PublicTxt Remotes Local Copies](PublicTxt%20Remotes%20Local%20Copies.md)
