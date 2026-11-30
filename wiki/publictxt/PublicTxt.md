@@ -8,16 +8,6 @@ PublicTxt is an experiment in using Git repositories as an interoperability laye
 
 Desktop and web tools sync between local working copies and one or more Git repositories, **selectively aggregate content from other people's repositories**, and publish to the web with static site generation — all on plain Markdown that outlives the tooling.
 
-## What it is, for now
-
-The differentiator is **selective aggregation across many Git-hosted repositories**: subscribing to other people's PublicTxt repositories and pulling chosen subsets (by tag, path or filter) into a local aggregate view. Markdown in Git, published as a static site, is the substrate; aggregation is the value.
-
-v1 success looks like:
-
-> I can keep my notes and writing in a Git repository, publish them to the web for free via GitHub Pages or similar, and pull selected pages from other people's PublicTxt repos into a local aggregate view I can browse and search.
-
-Community features, browser extensions, federation and graph-database backends may come later. They aren't v1. See the [roadmap](Roadmap.md).
-
 ## Core ideas
 
 - **Plain text first** — Markdown with standard `[text](page.md)` links, readable by any static-site host with no conversion. Tags are front matter `tags:` or inline `#hashtags`.
@@ -33,6 +23,6 @@ Community features, browser extensions, federation and graph-database backends m
 - Research and learning: pull peers' content into a local view
 - Lightweight community wikis, using Git's own collaboration (pull requests, branches, forks)
 
-## Licence and contributing
 
-GPLv3 — see [LICENSE](https://github.com/publictxt/publictext/blob/main/LICENSE). Contributing: [CONTRIBUTING.md](https://github.com/publictxt/publictext/blob/main/CONTRIBUTING.md).
+## from the README 
+![README](../../README.md)

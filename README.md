@@ -4,8 +4,6 @@ PublicTxt is an experiment in using Git repositories as an interoperability laye
 
 At its core is a **format specification**: plaintext conventions that any tool can read and write. Tools built on it sync your repository, follow and aggregate other people's repositories, and publish everything to the web as a static site.
 
-The experiment is in early stages.
-
 ## What PublicTxt is, for now
 
 The differentiator is **selective aggregation across many Git-hosted repositories**: following other people's PublicTxt repos and pulling chosen pages into a local view. Plain-text Markdown in Git, published as a static site, is the *substrate*; aggregation is the *value*. Everything else supports that, or is deferred.
@@ -17,29 +15,28 @@ v1 success looks like:
 ## How it works
 
 - **Plain text.** Markdown with YAML front matter and inline `#tags`, compatible with Obsidian Properties.
-- **Git is the storage.** A repository holds only what its author wrote. Indexes, tag pages and search are rebuilt from Git and never committed.
-- **One author per repository.** A repository is an identity. Multi-author views come from following and aggregating repositories.
-- **Follow, then filter.** You follow whole repositories and filter when reading.
-- **Fork with provenance.** A page copied from another repo records where it came from in its own front matter, so you can see when the source changes.
-- **Tags as written.** Tags stay exactly as the author wrote them. Each reader reconciles vocabulary with their own alias file.
-- **Bookmarks on any page.** A page with a `bookmark: <url>` attribute is a bookmark, whatever its type.
-- **Zero-cost publishing.** Repositories publish as static sites on free Git hosting such as GitHub Pages or GitLab Pages.
-- **Use the editor you have.** Write in Obsidian or any Markdown editor. PublicTxt tooling focuses on following, aggregating and publishing.
+- **Zero-cost storage and hosting** — free Git hosting for storage, distribution and static sites.
+- **Static website generation** — [PublicTxt-Pages](projects/publictxt-pages/PublicTxt-Pages.md): push and you're live, with full-text search and facets. See [Publishing](projects/publictxt-pages/Publishing.md).
+- **Selective aggregation** — pull chosen content from other repositories into a local aggregate. In progress: [Obsidian PublicTxt Remotes](projects/obsidian-plugins/publictxt-remotes/Obsidian-PublicTxt-Remotes.md) follows repos and forks their pages.
+	- **Follow, then filter.** You follow whole repositories and filter when reading.
+	- **Mirror** the pages you want at hand into `community/`
+	- **Fork with provenance.** A page copied from another repo records where it came from in its own front matter, so you can see when the source changes.
+- **Obsidian compatible** — a PublicTxt repository is an Obsidian vault. [Obsidian PublicTxt Facets](projects/obsidian-plugins/publictxt-facets/Obsidian-PublicTxt-Facets.md) brings the site's browsing into the editor, and [Obsidian-PublicTxt-Remotes](wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian-PublicTxt-Remotes.md) handles aggregation from other wikis
 
 ## Status
 
-| Part | State |
-|---|---|
-| [Format specification](wiki/publictxt/docs/spec/publictxt-spec.md) v0.1 and [conformance fixtures](wiki/publictxt/docs/spec/fixtures/) | Draft |
-| [Architecture decisions](wiki/publictxt/docs/adr/) | Recorded; several still proposed |
-| [PublicTxt-Pages](#publictxt-pages): static site | Working: live at [publictxt.github.io/publictext](https://publictxt.github.io/publictext/) |
-| [Obsidian PublicTxt Facets](#obsidian-publictxt-facets): browse a vault by facets | v1.0 released |
-| [Obsidian PublicTxt Remotes](#obsidian-publictxt-remotes): follow repos, fork pages | In progress |
-| [WikiTool](#wikitool) | In progress |
-| [PublicTxt.net](#publictxtnet): .NET implementation | In progress |
-| [CuratedCommons](#curatedcommons) | Specification stage |
-| `ptx` CLI: validate, publish, follow, aggregate | Planned |
-| Desktop and web apps | Deferred ([ADR-0008](wiki/publictxt/docs/adr/0008-obsidian-is-the-editor.md)) |
+| Part                                                                                                                                   | State                                                                                      |
+| -------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| [Format specification](wiki/publictxt/docs/spec/publictxt-spec.md) v0.1 and [conformance fixtures](wiki/publictxt/docs/spec/fixtures/) | Draft                                                                                      |
+| [Architecture decisions](wiki/publictxt/docs/adr/)                                                                                     | Recorded; several still proposed                                                           |
+| [PublicTxt-Pages](#publictxt-pages): static site                                                                                       | Working: live at [publictxt.github.io/publictext](https://publictxt.github.io/publictext/) |
+| [Obsidian-PublicTxt-Facets](#Obsidian-PublicTxt-Facets): browse a vault by facets                                                      | v1.0 released                                                                              |
+| [Obsidian PublicTxt Remotes](#obsidian-publictxt-remotes): follow repos, fork pages                                                    | v0.5 released                                                                              |
+| [WikiTool](#wikitool)                                                                                                                  | In progress                                                                                |
+| [PublicTxt.net](#publictxtnet): .NET implementation                                                                                    | In progress                                                                                |
+| [CuratedCommons](#curatedcommons)                                                                                                      | Specification stage                                                                        |
+| `ptx` CLI: validate, publish, follow, aggregate                                                                                        | Planned                                                                                    |
+| Desktop and web apps                                                                                                                   | Deferred ([ADR-0008](wiki/publictxt/docs/adr/0008-obsidian-is-the-editor.md))              |
 
 ## Components
 
@@ -54,7 +51,7 @@ v1 success looks like:
 
 see [publictxt/publictxt-pages GitHub repo](https://github.com/publictxt/publictxt-pages)
 
-### Obsidian PublicTxt Facets
+### Obsidian-PublicTxt-Facets
 
 [Obsidian PublicTxt Facets](wiki/publictxt/projects/obsidian-plugins/publictxt-facets/Obsidian-PublicTxt-Facets.md): the same faceted browsing inside Obsidian. Offline by design.
 
@@ -62,7 +59,7 @@ see [publictxt/publictxt-pages GitHub repo](https://github.com/publictxt/publict
 
 see [publictxt/obsidian-publictxt-facets GitHub repo](https://github.com/publictxt/obsidian-publictxt-facets)
 
-### Obsidian PublicTxt Remotes
+### Obsidian-PublicTxt-Remotes
 
 [Obsidian PublicTxt Remotes](wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian-PublicTxt-Remotes.md): the pulling half of v1.
 

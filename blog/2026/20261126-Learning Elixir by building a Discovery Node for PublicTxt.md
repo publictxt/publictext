@@ -10,12 +10,19 @@ tags:
   - sticky
   - learning
 rating: "4"
+fork_remote: txt
+fork_repo: https://github.com/jaysen/txt
+fork_path: blog/2026/20261126-Learning Elixir by building a Discovery Node for PublicTxt.md
+fork_branch: master
+fork_commit: 57010186aa2eadbb4b5c6b29af6f2218ac013018
+fork_blob: dfeaefe285403c0aa55ff98e9f2cc9b8761c4c49
+fork_date: 2026-11-30T19:54:28+02:00
 ---
 ## Why Elixir now
 
-[PublicTxt](../../wiki/publictxt/PublicTxt.md) v1 (personal storage and publishing) is now working for me day to day, through [my Obsidian Plugins for PublicTxt](../../wiki/publictxt/projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md) and [PublicTxt-Pages](../../wiki/publictxt/projects/publictxt-pages/PublicTxt-Pages.md) for publishing. Community aggregation has already started: the [Obsidian-PublicTxt-Remotes Plugin](../../wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian-PublicTxt-Remotes.md) pulls in content from subscribed repos on one machine, and community features in [PublicTxt-Pages](../../wiki/publictxt/projects/publictxt-pages/PublicTxt-Pages.md) are coming along. The next step is a hosted aggregator that follows repos at scale.
+[PublicTxt](../../wiki/publictxt/PublicTxt.md) v1 (personal storage and publishing) is now working for me day to day, through [my Obsidian Plugins for PublicTxt](../../wiki/publictxt/projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md) and [PublicTxt-Pages](../../wiki/publictxt/projects/publictxt-pages/PublicTxt-Pages.md) for publishing. Community aggregation has already started: the [Obsidian-PublicTxt-Remotes Plugin](../../wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian-PublicTxt-Remotes.md) pulls in content from subscribed repos on one machine, and community features in PublicTxt-Pages are coming along. The next step is a hosted aggregator that follows repos at scale.
 
-That's also my excuse to learn [Elixir](../../wiki/Computer-Science/Languages/Erlang/Elixir.md) properly, not through toy exercises but through a project that needs what Elixir/Erlang is good at: lots of small, independent, long-lived things that sometimes fail. I started [PublicTxt](../../wiki/publictxt/PublicTxt.md) in [.NET](../../wiki/publictxt/projects/PublicTxt.net.md) because it was the tool at hand. The aggregator's shape is very [Erlang](../../wiki/Computer-Science/Languages/Erlang/Erlang.md)/[Elixir](../../wiki/Computer-Science/Languages/Erlang/Elixir.md)
+That's also my excuse to learn [Elixir](../../wiki/Computer-Science/Languages/Elixir.md) properly, not through toy exercises but through a project that needs what Elixir/Erlang is good at: lots of small, independent, long-lived things that sometimes fail. I started [PublicTxt](../../wiki/publictxt/PublicTxt.md) in [.NET](../../wiki/publictxt/projects/PublicTxt.net.md) because it was the tool at hand. The aggregator's shape is very [Erlang](../../wiki/Computer-Science/Languages/Erlang.md)/[Elixir](../../wiki/Computer-Science/Languages/Elixir.md)
 
 ## The problem
 
