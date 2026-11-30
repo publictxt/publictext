@@ -3,9 +3,9 @@ mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/git.md
 mirror_branch: master
-mirror_commit: 640fe2b920aa0feb9165c3d76a834760c8411d5f
-mirror_blob: 9542b94b24ed82eff6b6fe25222584838c5b1cb1
-mirror_date: 2026-11-27T16:26:18+02:00
+mirror_commit: 54f761498e36b89279a1546cc02dcd21aad22bde
+mirror_blob: 8d2c6b4ca14be2724fd8d188a2c41b70a40e565e
+mirror_date: 2026-11-30T18:47:16+02:00
 ---
 # Git host
 
@@ -38,6 +38,8 @@ re-set before each fetch (`remote set-url`), so a moved folder is followed. No f
 | `tree` | `ls-tree -r -z` of a tree or a commit, blobs only (submodules skipped). Never fetches: one the clone lacks is an error |
 | `changes` | `null` if `base` is unknown or not an ancestor (`cat-file -e`, `merge-base --is-ancestor`); else `diff --name-status -z -M` |
 | `blob` | `cat-file blob`, fetched on demand |
+| `bytes` | `cat-file blob` read as binary, fetched on demand: an attachment |
+| `has` | `cat-file --batch-check`: the blobs the clone holds. Never fetches, so one held was read from upstream once |
 | `blobs` | `cat-file --batch` of what is here, then one `fetch` (200 blobs at a time) and another `cat-file` for the rest. What can't be got is left out |
 | `prefetch` | Several blobs in one `fetch` before a multi-file fork; failure is ignored |
 | `diffStat` | `diff --numstat <from> <to>`; `null` if git fails or the diff is binary |
@@ -45,7 +47,7 @@ re-set before each fetch (`remote set-url`), so a moved folder is followed. No f
 `RemoteError` kinds: `no-git` (git won't start), `git` (a command failed), `not-found` (branch
 or folder missing), `bad-input` (not a canonical URL or SHA; snapshot refusals).
 
-**Not on demand.** `tree` and `blobs` run with `GIT_NO_LAZY_FETCH=1`: otherwise a partial clone asks
+**Not on demand.** `tree`, `blobs` and `has` run with `GIT_NO_LAZY_FETCH=1`: otherwise a partial clone asks
 the remote for each missing object, one at a time.
 
 **The plugin's own files** are in each clone's `publictxt/` ([tags.md](tags.md)).

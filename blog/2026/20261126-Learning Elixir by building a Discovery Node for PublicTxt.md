@@ -8,13 +8,14 @@ tags:
   - design
   - dev/planned
   - sticky
+  - learning
 rating: "4"
 ---
-## Why Erlang, why now
+## Why Elixir now
 
 [PublicTxt](../../wiki/publictxt/PublicTxt.md) v1 (personal storage and publishing) is now working for me day to day, through [my Obsidian Plugins for PublicTxt](../../wiki/publictxt/projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md) and [PublicTxt-Pages](../../wiki/publictxt/projects/publictxt-pages/PublicTxt-Pages.md) for publishing. Community aggregation has already started: the [Obsidian-PublicTxt-Remotes Plugin](../../wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian-PublicTxt-Remotes.md) pulls in content from subscribed repos on one machine, and community features in [PublicTxt-Pages](../../wiki/publictxt/projects/publictxt-pages/PublicTxt-Pages.md) are coming along. The next step is a hosted aggregator that follows repos at scale.
 
-That's also my excuse to learn [Erlang](../../wiki/Computer-Science/Languages/Erlang/Erlang.md) properly, not through toy exercises but through a project that needs what Erlang is good at: lots of small, independent, long-lived things that sometimes fail. I started [PublicTxt](../../wiki/publictxt/PublicTxt.md) in [.NET](../../wiki/publictxt/projects/PublicTxt.net.md) because it was the tool at hand. The aggregator's shape is very Erlang.
+That's also my excuse to learn [Elixir](../../wiki/Computer-Science/Languages/Erlang/Elixir.md) properly, not through toy exercises but through a project that needs what Elixir/Erlang is good at: lots of small, independent, long-lived things that sometimes fail. I started [PublicTxt](../../wiki/publictxt/PublicTxt.md) in [.NET](../../wiki/publictxt/projects/PublicTxt.net.md) because it was the tool at hand. The aggregator's shape is very [Erlang](../../wiki/Computer-Science/Languages/Erlang/Erlang.md)/[Elixir](../../wiki/Computer-Science/Languages/Erlang/Elixir.md)
 
 ## The problem
 
@@ -40,7 +41,7 @@ A few ideas clicked while designing this:
 - **Crashes stay local.** Processes share no memory. Links tie fates together on purpose; monitors just let you watch. A room shouldn't die because one user did.
 - **Single writer beats locks.** One process owning the index means updates are applied one at a time, so they can't conflict. And because an in-memory table dies with its owner, you give it to a stable process, never a fragile one.
 - **Duplicates are a key choice.** Keying bookmarks on a hash of the normalised URL makes repeat updates harmless overwrites, and merging the same resource from many repos is exactly where shared tags start to emerge.
-- **Mailboxes have no ceiling.** If followers fire and forget, a busy index drowns. Making them wait for a reply caps each follower at one message in flight. That's [backpressure](../../wiki/Computer-Science/Languages/Erlang/Erlang%20backpressure.md): slowness flows back to the producers.
+- **Mailboxes have no ceiling.** If followers fire and forget, a busy index drowns. Making them wait for a reply caps each follower at one message in flight. That's backpressure: slowness flows back to the producers.
 
 ## The twist: the index as a discovery node
 
@@ -56,4 +57,27 @@ The trust list itself lives in Git, so others can follow my curation, which make
 
 ## What's next
 
-Theory's done. The first piece of code is a single follower: one [gen_server](Erlang%20gen_server) polling one repo on a timer. Small, but it's the seed of the whole thing.
+Theory's done. The first piece of code is a single follower: one Elixir [GenServer](Erlang%20gen_server) polling one repo on a timer. Small, but it's the seed of the whole thing. Phoenix, for the API and live feeds, comes after the core works.
+
+### An Elixir prototype evaluation sprint
+
+- **Goal:** learn OTP hands-on, test whether Elixir suits [PublicTxt-Web](../../wiki/publictxt/projects/PublicTxt-Web.md), and check how reliable Claude's Elixir output is.
+- **Time-box:** about 5 days.
+- **How:** build it with Claude Code one module at a time, and read and question each module before moving on.
+
+### Scope
+
+1. `mix new follower --sup`: an app with a top supervisor.
+2. A DynamicSupervisor that starts followers.
+3. A follower GenServer that polls a repo on a timer, runs `git fetch` and reports changed files. Test with two repos, one of yours and one Agora garden, each behind its own adapter.
+4. An index GenServer that owns an ETS table keyed by resource_id. Followers use `call`, so you get backpressure.
+5. A committer that writes a JSON snapshot to a local folder on a timer, with no Git push yet.
+6. A crash test: point one follower at a bogus repo, then confirm it restarts while the others carry on.
+
+**Out of scope:** real parsing (only paths and front matter tags), Phoenix, Git pushes and ActivityPub.
+
+### Evaluate at the end
+
+- Was it productive?
+- Could I review and defend the code?
+- Is OTP clicking?

@@ -3,9 +3,9 @@ mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/naming.md
 mirror_branch: master
-mirror_commit: 640fe2b920aa0feb9165c3d76a834760c8411d5f
-mirror_blob: 0c2a9e4b395e10d4ff4448ad71ea2e7910b6fd02
-mirror_date: 2026-11-27T16:24:15+02:00
+mirror_commit: 54f761498e36b89279a1546cc02dcd21aad22bde
+mirror_blob: e916e4c057bf165a5f9b1876ee690dbfa904263e
+mirror_date: 2026-11-30T18:47:16+02:00
 ---
 # Naming
 
@@ -33,6 +33,7 @@ mirror_date: 2026-11-27T16:24:15+02:00
 | snapshot / make a repo | Commit a local folder's changes / `git init` it with a `.gitignore`, then snapshot |
 | clone | A source's bare partial clone under `clonesFolder`. Never a page copy |
 | mirror | Upstream's copy of a page under the community folder, with `mirror_*` keys; overwritten by updates. Also the action |
+| attachment | A file that isn't Markdown a copy links or embeds: a mirror's copied with it (its blob SHA its provenance), a fork's when beside its note |
 | fork | The user's own note made from a source file, with `fork_*` keys |
 | copy | A fork or mirror; for forks, one of the notes from one upstream file |
 | latest | The copy with the newest `fork_date`: the one compared |

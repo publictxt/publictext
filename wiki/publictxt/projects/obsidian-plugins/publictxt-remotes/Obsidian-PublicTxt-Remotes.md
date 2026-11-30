@@ -12,6 +12,9 @@ An Obsidian plugin that follows other people's PublicTxt repos, shows what chang
 - **Fork**: make a page your own, in a folder you choose (a mirrored page moves there), with `fork_*` provenance in its front matter, including the remote's name as `fork_remote` (spec §5.2). Each follow note can list the pages forked from it.
 - **Local sources**: a git repo on your computer, such as another vault, can be a source too. Its follow note holds no path, so it can be published; the folder stays in the plugin's settings. **Snapshot** commits what changed in it; the plugin can make a plain folder a repo.
 - **Local copies**: a repo you follow by URL that is also cloned on your computer stays one source. Set its folder as the source's local copy and the plugin fetches from there, so checks see commits you haven't pushed yet.
+- **Filters**: Check view allows filters by:
+	- Tags
+	- Forks/Mirrors
 
 Desktop only, over the git CLI: any host, your own SSH keys and credential helpers. Clones live in the vault's hidden `.clones/` folder.
 
@@ -38,17 +41,12 @@ In the [repository](https://github.com/publictxt/obsidian-publictxt-remotes)'s `
 | [features/](https://github.com/publictxt/obsidian-publictxt-remotes/tree/master/docs/features) | One file per feature: sources, check, git, local, mirror, fork, fork update, lists, convert links |
 | [history.md](https://github.com/publictxt/obsidian-publictxt-remotes/blob/master/docs/history.md) | Past names and dropped designs: was `obsidian-publictxt`; clones were in `.remotes/`, mirrors and forks in `remotes/<source>/`; `watch` became mirrors |
 
-## Open questions
-
-- Removing a follow leaves its clone: delete it (asking), add a clean-up command, or leave it.
-- `fork_remote` as a link (`[[follows/name]]`): clickable and rename-safe if Obsidian updates links in properties.
-- Obsidian Sync carries `data.json`, so a local folder set on one computer shows on another where it's likely missing.
-- A setting to always create the source's folders on fork.
-- A hosted source with a local copy: when history has been rewritten, check which is ahead.
-
 ## Later
 
-Merge a fork (`git merge-file` on `fork_blob`); propose changes upstream, converting links back; tag filters; offer to fork or mirror the pages a dangling link names; warn when a local copy is ahead of its origin; mirror attachments; update mirrors at each check; per-source link style.
+- Merge a fork (`git merge-file` on `fork_blob`)
+- propose changes upstream, - converting links back; 
+
+- offer to fork or mirror the pages a dangling link names; warn when a local copy is ahead of its origin; mirror attachments; update mirrors at each check; per-source link style.
 
 ## Links
 

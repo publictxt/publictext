@@ -3,9 +3,9 @@ mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/intent.md
 mirror_branch: master
-mirror_commit: 640fe2b920aa0feb9165c3d76a834760c8411d5f
-mirror_blob: 191cb5088a6f57012c7b6415b58e752e6f6db0c0
-mirror_date: 2026-11-27T16:24:15+02:00
+mirror_commit: 54f761498e36b89279a1546cc02dcd21aad22bde
+mirror_blob: 5eda42b49e591f6b3df92cac98a2700b6ad706f7
+mirror_date: 2026-11-30T18:47:16+02:00
 ---
 # Intent
 
@@ -81,7 +81,7 @@ make some my own; see when those change upstream.
 - propose changes upstream (converting links back)
 - offer to fork or mirror the notes dangling links name
 - warn when a local copy is ahead of its origin
-- mirror attachments; update mirrors at each check if wanted
+- a fork's attachments not beside its note (rewriting their links); update mirrors at each check if wanted
 - remote pages in Facets or Pages, from the tag indexes
 - a tag filter across sources
 - tag aliases (spec §7.4)
