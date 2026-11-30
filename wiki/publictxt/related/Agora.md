@@ -11,7 +11,6 @@ tags:
   - freeculture
   - social-software
   - decentralised
-  - sticky
 ---
  - [Agora](https://anagora.org)
 - [about Agora](https://flancia.org/agora/)
