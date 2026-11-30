@@ -2,8 +2,6 @@
 bookmark: https://github.com/publictxt/publictxt-pages
 tags: [publictxt, publictxt-pages, docs]
 ---
-# PublicTxt-Pages
-
 A zero-backend static site for browsing and searching a PublicTxt repository, or any Obsidian / Markdown vault. Formerly Txt-Hugo. This site is built with it — see [Publishing](Publishing.md).
 
 ## What it does

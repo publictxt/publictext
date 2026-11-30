@@ -1,6 +1,6 @@
 #project #dev #issues #publictxt 
 
-- [PublicTxt-Pages](PublicTxt-Pages.md)
+- [PublicTxt Pages](PublicTxt%20Pages.md)
 
 ## issues done
 - [x] [20261102-Fix-PublicTxt-Pages-for-sites-served-from-subpath](../../../../blog/2026/20261102-Fix-PublicTxt-Pages-for-sites-served-from-subpath.md)

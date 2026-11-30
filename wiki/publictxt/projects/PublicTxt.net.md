@@ -6,7 +6,7 @@ tags:
 ---
 # PublicTxt.net
 
-In progress. A .NET implementation of PublicTxt: a library that reads, writes and syncs PublicTxt repositories with Git, and the services and clients built on it.
+In progress. A .NET implementation of [PublicTxt](../PublicTxt.md): a library that reads, writes and syncs PublicTxt repositories with Git, and the services and clients built on it.
 
 The desktop and web apps are deferred until a workflow can't be done with Obsidian, a CLI and the static site ([ADR-0008](../docs/adr/0008-obsidian-is-the-editor.md)). The library is what the planned `ptx` CLI (validate, publish, follow, aggregate) needs.
 
@@ -32,8 +32,6 @@ Since then, decisions have replaced it:
 - **Git is the only source of truth**: the database is a projection keyed by commit, deleted and rebuilt at will, never committed ([ADR-0003](../docs/adr/0003-git-is-the-source-of-truth.md)).
 - **The spec is the product**: the .NET code is a reference implementation of the [format specification](../docs/spec/publictxt-spec.md), checked against its fixtures ([ADR-0002](../docs/adr/0002-format-spec-is-the-product.md)).
 
-## Web app idea
+## Web app 
+[PublicTxt Web](publictxt-web/PublicTxt%20Web.md) - A Blazor WebAssembly client that opens a local folder, imports a vault into a client-side SQLite database, and on the server side connects to other repos and pulls them through a filter.
 
-A Blazor WebAssembly client that opens a local folder, imports a vault into a client-side SQLite database, and on the server side connects to other repos and pulls them through a filter.
-
-- [Repository](https://github.com/publictxt/publictxt.net)

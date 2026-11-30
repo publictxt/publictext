@@ -1,10 +1,15 @@
 ---
 bookmark: https://github.com/publictxt/obsidian-publictxt-remotes
-tags: [publictxt, obsidian, plugin, docs]
+tags:
+  - publictxt
+  - obsidian
+  - plugin
+  - docs
+aliases:
+  - Obsidian-PublicTxt-Remotes
+  - Obsidian PublicTxt Remotes
 ---
-# Obsidian PublicTxt Remotes
-
-An Obsidian plugin that follows other people's PublicTxt repos, shows what changed since you last looked, mirrors the pages you want at hand, and forks the ones you want to make your own. It is the pulling half of PublicTxt's aggregate view; [Obsidian PublicTxt Facets](../publictxt-facets/Obsidian-PublicTxt-Facets.md) is the browsing half.
+An Obsidian plugin that follows other people's PublicTxt repos, shows what changed since you last looked, mirrors the pages you want at hand, and forks the ones you want to make your own. It is the pulling half of PublicTxt's aggregate view; [Obsidian PublicTxt Facets](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) is the browsing half.
 
 - **Follow notes**: one note per repo in `follows/`, named for the remote, with its `url`, `branch` and `include` in front matter and why you follow it in the body (spec §3.2).
 - **Check**: per repo, what's new since you last looked, your mirrors that are behind, and your forks whose original changed. By git blob SHA, so it's the same on every host.

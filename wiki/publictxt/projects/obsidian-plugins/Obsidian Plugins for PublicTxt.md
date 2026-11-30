@@ -10,8 +10,8 @@ aliases:
 
 ## PublicTxt plugins
 
-- [Obsidian PublicTxt Facets](publictxt-facets/Obsidian-PublicTxt-Facets.md): browse the vault by facets, as on the site. Replaces the earlier Obsidian Search Facets plugin.
-- [Obsidian PublicTxt Remotes](publictxt-remotes/Obsidian-PublicTxt-Remotes.md): follow other repos, mirror and fork their pages.
+- [Obsidian PublicTxt Facets](publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md): browse the vault by facets, as on the site. Replaces the earlier Obsidian Search Facets plugin.
+- [Obsidian PublicTxt Remotes](publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md): follow other repos, mirror and fork their pages.
 
 See also [Obsidian Plugins vs PublicTxt project](Obsidian%20Plugins%20vs%20PublicTxt%20project.md).
 

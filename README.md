@@ -16,12 +16,12 @@ v1 success looks like:
 
 - **Plain text.** Markdown with YAML front matter and inline `#tags`, compatible with Obsidian Properties.
 - **Zero-cost storage and hosting** — free Git hosting for storage, distribution and static sites.
-- **Static website generation** — [PublicTxt-Pages](projects/publictxt-pages/PublicTxt-Pages.md): push and you're live, with full-text search and facets. See [Publishing](projects/publictxt-pages/Publishing.md).
-- **Selective aggregation** — pull chosen content from other repositories into a local aggregate. In progress: [Obsidian PublicTxt Remotes](projects/obsidian-plugins/publictxt-remotes/Obsidian-PublicTxt-Remotes.md) follows repos and forks their pages.
+- **Static website generation** — [PublicTxt Pages](wiki/publictxt/projects/publictxt-pages/PublicTxt%20Pages.md): push and you're live, with full-text search and facets. See [Publishing](projects/publictxt-pages/Publishing.md).
+- **Selective aggregation** — pull chosen content from other repositories into a local aggregate. In progress: [Obsidian PublicTxt Remotes](wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md) follows repos and forks their pages.
 	- **Follow, then filter.** You follow whole repositories and filter when reading.
 	- **Mirror** the pages you want at hand into `community/`
 	- **Fork with provenance.** A page copied from another repo records where it came from in its own front matter, so you can see when the source changes.
-- **Obsidian compatible** — a PublicTxt repository is an Obsidian vault. [Obsidian PublicTxt Facets](projects/obsidian-plugins/publictxt-facets/Obsidian-PublicTxt-Facets.md) brings the site's browsing into the editor, and [Obsidian-PublicTxt-Remotes](wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian-PublicTxt-Remotes.md) handles aggregation from other wikis
+- **Obsidian compatible** — a PublicTxt repository is an Obsidian vault. [Obsidian PublicTxt Facets](wiki/publictxt/projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) brings the site's browsing into the editor, and [Obsidian PublicTxt Remotes Plugin](wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md) handles aggregation from other wikis
 
 ## Status
 
@@ -37,12 +37,13 @@ v1 success looks like:
 | [CuratedCommons](#curatedcommons)                                                                                                      | Specification stage                                                                        |
 | `ptx` CLI: validate, publish, follow, aggregate                                                                                        | Planned                                                                                    |
 | Desktop and web apps                                                                                                                   | Deferred ([ADR-0008](wiki/publictxt/docs/adr/0008-obsidian-is-the-editor.md))              |
+| [PublicTxt Web](wiki/publictxt/projects/publictxt-web/PublicTxt%20Web.md)                                                                              | Planned                                                                                    |
 
 ## Components
 
 ### PublicTxt-Pages
 
-[PublicTxt-Pages](wiki/publictxt/projects/publictxt-pages/PublicTxt-Pages.md): zero-backend static site for a PublicTxt repository, or any Obsidian or Markdown wiki.
+[PublicTxt Pages](wiki/publictxt/projects/publictxt-pages/PublicTxt%20Pages.md): zero-backend static site for a PublicTxt repository, or any Obsidian or Markdown wiki.
 
 - Builds with Hugo; deploys to GitHub Pages or any static host.
 - Works on plain Obsidian vaults that use relative Markdown links, with no conversion step.
@@ -53,7 +54,7 @@ see [publictxt/publictxt-pages GitHub repo](https://github.com/publictxt/publict
 
 ### Obsidian-PublicTxt-Facets
 
-[Obsidian PublicTxt Facets](wiki/publictxt/projects/obsidian-plugins/publictxt-facets/Obsidian-PublicTxt-Facets.md): the same faceted browsing inside Obsidian. Offline by design.
+[Obsidian PublicTxt Facets](wiki/publictxt/projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md): the same faceted browsing inside Obsidian. Offline by design.
 
 - Filter notes by combinations of tags; the tag list narrows to tags that co-occur with the selection.
 
@@ -61,7 +62,7 @@ see [publictxt/obsidian-publictxt-facets GitHub repo](https://github.com/publict
 
 ### Obsidian-PublicTxt-Remotes
 
-[Obsidian PublicTxt Remotes](wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian-PublicTxt-Remotes.md): the pulling half of v1.
+[Obsidian PublicTxt Remotes](wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md): the pulling half of v1.
 
 - Follow whole repos, one note per repo in `follows/`; narrow what's shown by folder (`include`).
 - See what changed since you last looked, by git blob SHA.

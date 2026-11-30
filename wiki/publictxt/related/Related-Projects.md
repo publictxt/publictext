@@ -19,7 +19,7 @@ Projects that share part of PublicTxt's aim, and the software it builds on.
 | [Obsidian](https://obsidian.md) | The editor ([ADR-0008](../docs/adr/0008-obsidian-is-the-editor.md)); a PublicTxt repository is an Obsidian vault. Plugins: [community.obsidian.md](https://community.obsidian.md) |
 | [Obsidian Git](https://github.com/Vinzent03/obsidian-git) | Committing and pushing a vault from Obsidian |
 | [Obsidian Web Clipper](https://obsidian.md/clipper) | Saving web pages as Markdown notes: a quick way to make a bookmark page ([spec §8](../docs/spec/publictxt-spec.md)) |
-| [Hugo](https://gohugo.io/) | [PublicTxt-Pages](../projects/publictxt-pages/PublicTxt-Pages.md)' static site build |
+| [Hugo](https://gohugo.io/) | [PublicTxt Pages](../projects/publictxt-pages/PublicTxt%20Pages.md)' static site build |
 | [Pagefind](https://pagefind.app/) | Static full-text search for PublicTxt-Pages, with no server |
 
 ## Possible later

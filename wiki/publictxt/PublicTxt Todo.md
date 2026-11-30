@@ -11,15 +11,15 @@ tags:
 
 #task-publictxt
 
-## [PublicTxt-Pages](projects/publictxt-pages/PublicTxt-Pages.md)
+## [PublicTxt Pages](projects/publictxt-pages/PublicTxt%20Pages.md)
 
 ### Features
 - [x] Sticky Tag
-- [ ] [PublicTxt-Pages Community Facets](PublicTxt-Pages%20Community%20Facets.md)
+- [x] [PublicTxt-Pages Community Facets](PublicTxt-Pages%20Community%20Facets.md)
 - [ ] [PublicTxt-Pages Process WikiLinks](PublicTxt-Pages%20Process%20WikiLinks.md)
 
 ----
-## [Obsidian PublicTxt Facets Plugin](projects/obsidian-plugins/publictxt-facets/Obsidian-PublicTxt-Facets.md)
+## [Obsidian PublicTxt Facets Plugin](projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)
 
 ### Features
 - [ ] [PublicTxt Facets Community Features](PublicTxt%20Facets%20Community%20Features.md)
@@ -27,28 +27,28 @@ tags:
 	- [ ] [PublicTxt Community Forks](PublicTxt%20Community%20Forks.md)
 
 
-## [Obsidian PublicTxt Remotes Plugin](projects/obsidian-plugins/publictxt-remotes/Obsidian-PublicTxt-Remotes.md)
+## [Obsidian PublicTxt Remotes Plugin](projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md)
 
 ### Fixes
 - [x] [PublicTxt Remotes Convert and Match Links](PublicTxt%20Remotes%20Convert%20and%20Match%20Links.md) - done but needs fixing (?)
 - [x] Handle narrow sidebar better - buttons get squished if anything is selected
 
 ### Features
+- [ ] Fork and Mirrors from local vaults can have [[Obsidian]] links to the page in that vault
 - [ ] Remote Tag features
 	- [x] Tag Filters
 	- [x] Tag Subscriptions
 	- [ ] Tag Ratings 
-- [x] Check View - Filter by Forked/Mirrored
 - [ ] Check View Update UI/UX
-- [ ] Push to Remotes 
-	- Push to repos you have access to
-	- create a Pull Request if you don't have access
+- [x] Check View - Filter by Forked/Mirrored
 - [x] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)
 - [x] [PublicTxt Remotes Local Copies](projects/obsidian-plugins/publictxt-remotes/PublicTxt%20Remotes%20Local%20Copies.md)
 - [x] Check view: each remote a collapsible section; show all, scrollable; maybe a folder view
 - [x] Fork update: update forks when changed upstream
 - [x] Forks modal: allow creating a relative folder
-
+- [ ] Push to Remotes 
+	- Push to repos you have access to
+	- create a Pull Request if you don't have access
 
 ### Refactor
 - [ ] `src/ui/check-view.ts` is 324 lines, just over the ~300 guideline.
