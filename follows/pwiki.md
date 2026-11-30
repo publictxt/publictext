@@ -8,7 +8,6 @@ list_forks: true
 
 - [Git Based Wikis](../community/pwiki/01-projects/publictxt/Git%20Based%20Wikis.md)
 - [Git Topic Branches](../community/pwiki/01-projects/publictxt/Git%20Topic%20Branches.md)
-- [Knowledge Graphs as Commons](../community/pwiki/01-projects/publictxt/Knowledge%20Graphs%20as%20Commons.md)
 - [Obsidian Search Facets Plugin](../community/pwiki/01-projects/publictxt/projects/Obsidian/Obsidian%20Search%20Facets%20Plugin.md)
 - [Obsidian Tag Algebra Plugin Idea](../community/pwiki/01-projects/Obsidian-Plugins/Obsidian%20Tag%20Algebra%20Plugin%20Idea.md)
 - [Political Strategies for PublicTxt Projects](../community/pwiki/01-projects/publictxt/Political%20Strategies%20for%20PublicTxt%20Projects.md)
