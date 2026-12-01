@@ -9,6 +9,8 @@ aliases:
   - Obsidian-PublicTxt-Remotes
   - Obsidian PublicTxt Remotes
 ---
+**Adds collaborative features to 'connect' [Obsidian.md](wiki/Computer-Science/Software/Obsidian/Obsidian.md) wikis to other PublicTxt Wikis. Should work well with [Obsidian PublicTxt Facets Plugin](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)** 
+
 An Obsidian plugin that follows other people's PublicTxt repos, shows what changed since you last looked, mirrors the pages you want at hand, and forks the ones you want to make your own. It is the pulling half of PublicTxt's aggregate view; [Obsidian PublicTxt Facets](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) is the browsing half.
 
 - **Follow notes**: one note per repo in `follows/`, named for the remote, with its `url`, `branch` and `include` in front matter and why you follow it in the body (spec §3.2).

@@ -10,13 +10,6 @@ tags:
   - sticky
   - learning
 rating: "4"
-fork_remote: txt
-fork_repo: https://github.com/jaysen/txt
-fork_path: blog/2026/20261126-Learning Elixir by building a Discovery Node for PublicTxt.md
-fork_branch: master
-fork_commit: 57010186aa2eadbb4b5c6b29af6f2218ac013018
-fork_blob: dfeaefe285403c0aa55ff98e9f2cc9b8761c4c49
-fork_date: 2026-11-30T19:54:28+02:00
 ---
 # 20261126-Learning Elixir by building a Discovery Node for PublicTxt
 ## Why Elixir now
@@ -29,18 +22,20 @@ That's also my excuse to learn [Elixir](../../wiki/Computer-Science/Languages/El
 
 PublicTxt is a decentralised, Git-backed knowledge platform. Each person keeps their notes and bookmarks as plain Markdown in their own Git repo. [CuratedCommons](../../wiki/publictxt/projects/CuratedCommons.md) is the curation layer on top: social bookmarking across many repos.
 
-The stack is free. But following hundreds or thousands of repos, keeping an index fresh and pushing updates to readers is work someone has to run. That's where [PublicTxt Web](../../wiki/publictxt/projects/publictxt-web/PublicTxt%20Web.md) comes in: a hosted service that aggregates, indexes and, potentially, offers convenient paid hosting, without locking anyone in.
+The stack is free. But following hundreds or thousands of repos, keeping an index fresh and pushing updates to readers is work someone has to run. That's where [PublicTxt Web](../../wiki/publictxt/projects/publictxt-web/PublicTxt%20Web.md) comes in: [a hosted service](../../wiki/publictxt/projects/publictxt-web/PublicTxt%20Web%20Hosting.md) that aggregates, indexes and, potentially, offers convenient paid hosting, without locking anyone in.
 
 ## The shape of the solution
 
-In Erlang, every followed repo gets its own process. Each one wakes on a timer, fetches, parses what changed and reports back. If a repo is broken, slow or gone, only its own process crashes, and a supervisor restarts it. Everything else carries on. In most stacks you'd hand-build that isolation; in Erlang it's the default.
+In Elixir, every followed repo gets its own process. Each one wakes on a timer, fetches, parses what changed and reports back. If a repo is broken, slow or gone, only its own process crashes, and a supervisor restarts it. Everything else carries on. In most stacks you'd hand-build that isolation; in Elixir/Erlang it's the default.
 
 The pieces:
 
 - **Followers**, one per repo, under a supervisor that restarts them independently.
-- **An index process**: the only writer to a fast in-memory table. Readers query the table directly; only writes queue.
+- **An index process**: the only writer to a fast in-memory table. Readers query the table directly; only writes queue. 
 - **A committer** that periodically snapshots the index into a public Git repo.
 - **An API and feed layer** for queries and live updates.
+
+see [PublicTxt Aggregator](../../wiki/publictxt/projects/publictxt-web/PublicTxt%20Aggregator.md), [PublicTxt Aggregator - Elixir Design Log](../../wiki/publictxt/projects/publictxt-web/PublicTxt%20Aggregator%20-%20Elixir%20Design%20Log.md)
 
 ## Lessons along the way
 
@@ -56,6 +51,8 @@ A few ideas clicked while designing this:
 The in-memory index is for speed. But committing a snapshot to a public Git repo turns it into something more: a free, persistent discovery layer. Anyone can clone it and find PublicTxt repos without my server existing at all.
 
 That makes each server just one node. Nodes can follow each other's index repos and trust lists, and discovery spreads without a central registry.
+
+see [PublicTxt Index Repository](../../wiki/publictxt/projects/publictxt-web/PublicTxt%20Index%20Repository.md) and [discovery-index](../../wiki/publictxt/projects/publictxt-web/discovery-index.md)
 
 ## Consent and trust
 

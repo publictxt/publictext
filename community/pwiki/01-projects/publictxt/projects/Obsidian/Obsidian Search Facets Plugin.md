@@ -15,6 +15,6 @@ mirror_date: 2026-11-27T16:38:39+02:00
 worked on it using Claude Fable - free credits
 - [[Obsidian Plugins for PublicTxt]]
 - [[PublicTxt]]
-- [[Obsidian Plugin Development]]
+- [[../../../../../../wiki/publictxt/projects/obsidian-plugins/Obsidian Plugin Development]]
 
 Replaced by [[Obsidian PublicTxt Facets Plugin]]

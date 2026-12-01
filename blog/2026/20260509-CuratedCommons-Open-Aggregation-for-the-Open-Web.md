@@ -14,9 +14,9 @@ fork_remote: txt
 fork_repo: https://github.com/jaysen/txt
 fork_path: blog/2026/20260509-CuratedCommons-Open-Aggregation-for-the-Open-Web.md
 fork_branch: master
-fork_commit: 7b95c242b19930703ed48bba02beba6bb0261c61
-fork_blob: 25b0e1db2d3ea47e7bb71ba114ddbe14831a90d1
-fork_date: 2026-11-17T21:31:18+02:00
+fork_commit: fc15dd6a0c4d1d50d7ace8cfb9345792a49731b8
+fork_blob: dd2e0d85b9b2ffaf7918357bbe9070039f5e07ea
+fork_date: 2026-12-01T16:11:35+02:00
 ---
 # Curated Commons: Open Aggregation for the Open Web
 
@@ -57,9 +57,9 @@ This isn't incidental. It's the whole point. When infrastructure is free and ope
 
 ## Reputation and Trust Without Gatekeepers
 
-Decentralised curation raises a real question: how do you know whose curation to trust?
+Decentralized curation raises a real question: how do you know whose curation to trust?
 
-[PublicTxt](../../wiki/publictxt/PublicTxt.md)'s community features build reputation from transparent contribution history stored in Git. Every annotation, every edit, every curated collection is versioned and attributable. Reputation emerges from the record of what someone has contributed, not from a score assigned by an algorithm. Communities can weight voices according to their own standards - peer review for research communities, editorial judgement for journalism, consensus mechanisms for open collectives.
+[PublicTxt](../../wiki/publictxt/PublicTxt.md)'s community features build reputation from transparent contribution history stored in Git. Every annotation, every edit, every curated collection is versioned and attributable. Reputation emerges from the record of what someone has contributed, not from a score assigned by an algorithm. Communities can weight voices according to their own standards - peer review for research communities, editorial judgment for journalism, consensus mechanisms for open collectives.
 
 No central authority decides whose voice matters. The community does.
 

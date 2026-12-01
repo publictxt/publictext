@@ -15,6 +15,7 @@ tags:
 
 ### Features
 - [x] Sticky Tag
+- [ ] [Subscribe to Tags via RSS](projects/publictxt-pages/Subscribe%20to%20Tags%20via%20RSS.md)
 - [x] [PublicTxt-Pages Community Facets](PublicTxt-Pages%20Community%20Facets.md)
 - [ ] [PublicTxt-Pages Process WikiLinks](PublicTxt-Pages%20Process%20WikiLinks.md)
 
