@@ -14,11 +14,12 @@ tags:
 ## [PublicTxt Pages](projects/publictxt-pages/PublicTxt%20Pages.md)
 
 ### Features
-- [ ] [PublicTxt Content Licensing](PublicTxt%20Content%20Licensing.md) - add License to footer
-- [x] Sticky Tag
+- [ ] Back-links feature
 - [ ] [Subscribe to Tags via RSS](projects/publictxt-pages/Subscribe%20to%20Tags%20via%20RSS.md)
-- [x] [PublicTxt-Pages Community Facets](PublicTxt-Pages%20Community%20Facets.md)
 - [ ] [PublicTxt-Pages Process WikiLinks](PublicTxt-Pages%20Process%20WikiLinks.md)
+- [x] [PublicTxt-Pages Community Facets](PublicTxt-Pages%20Community%20Facets.md)
+- [x] [PublicTxt Content Licensing](PublicTxt%20Content%20Licensing.md) - add License to footer
+- [x] Sticky Tag
 
 ----
 ## [Obsidian Plugins for PublicTxt](projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md)

@@ -3,9 +3,9 @@ mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/compare.md
 mirror_branch: master
-mirror_commit: 1e8427107def9756b7e5b0855898fb3217db32c7
-mirror_blob: 676102aad41986a3d993ebe6925e11a38e6b6d4e
-mirror_date: 2026-12-04T19:30:49+02:00
+mirror_commit: f16738d34418facac5560ea8bc1425b7e9d66d91
+mirror_blob: e2e82d8c571fbaa1d864bde9023beffdb13211a6
+mirror_date: 2026-12-04T20:12:56+02:00
 ---
 # Compare
 
@@ -14,7 +14,7 @@ changed, whether the copy is edited, and what to do about it.
 
 ## Open
 
-**Compare** (check view: the latest copy, at the check's head; Preview view: the latest copy, or
+**Compare** (check view: the latest copy, or the mirror under **Mirrors changed upstream**, at the check's head; Preview view: the latest copy, or
 the mirror with **Compare mirror**, at the preview's head) or **Compare this fork with
 upstream** (active note; reads head itself; "Nothing new upstream." only when `fork_blob` is
 head's blob, so a version merely seen is still compared). One layout, whichever way in: the note
@@ -48,7 +48,7 @@ Rendered safely, with alerts, and cut when too long, as a preview is ([preview.m
 ## Code
 
 Pure: `src/compare/compare.ts` (what a compare is of, the header's sentences), `src/copy/edited.ts`.
-Vault: `src/compare/run.ts` (opening it, reading what it shows). Its entry points: `src/fork/compare-run.ts`
-(check view, command), `src/ui/preview-view.ts`. Its actions: `src/fork/update-run.ts`,
+Vault: `src/compare/run.ts` (opening it, reading what it shows). Its entry points: `compareChange()`
+there (check view), `src/fork/compare-run.ts` (command), `src/ui/preview-view.ts`. Its actions: `src/fork/update-run.ts`,
 `src/mirror/update-run.ts`. UI: `src/ui/upstream-view.ts` on `src/ui/file-view.ts` (shared with
 the Preview view). `compare/` imports neither `fork/` nor `mirror/`: the view joins them.

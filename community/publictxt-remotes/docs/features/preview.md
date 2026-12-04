@@ -3,9 +3,9 @@ mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/preview.md
 mirror_branch: master
-mirror_commit: 1e8427107def9756b7e5b0855898fb3217db32c7
-mirror_blob: 4c5a06b23a8e77734bee60ffa02f861eb8349cd2
-mirror_date: 2026-12-04T19:30:49+02:00
+mirror_commit: f16738d34418facac5560ea8bc1425b7e9d66d91
+mirror_blob: f275d3728d8a54c1c02c63646d1072368e4868bb
+mirror_date: 2026-12-04T20:13:28+02:00
 ---
 # Preview
 
@@ -14,7 +14,8 @@ Read an upstream page before copying it: rendered, read-only, nothing written to
 ## Open
 
 - In the check view, a Markdown file's name, in **What's new** or **All files**, previews it at
-  the head the check saw. Only rows that can be mirrored or forked have one.
+  the head the check saw. Only rows that can be mirrored or forked have one. So does the name of
+  a file changed (not gone) in **Mirrors changed upstream** or **Forks changed upstream**.
 - **Preview a file from a source**: pick source (skipped if one), fetch head, pick file, as
   **Mirror a file from a source** does.
 

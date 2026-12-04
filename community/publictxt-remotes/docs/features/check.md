@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/check.md
-mirror_branch: feat/whats-new-up-to-date
-mirror_commit: 9c86d72aa7998f816bbec285021d78c9417f54e0
-mirror_blob: 30e00c07d2e1d3a0daa8aab5d43b588eabeb61e6
-mirror_date: 2026-12-04T19:39:28+02:00
+mirror_branch: master
+mirror_commit: f16738d34418facac5560ea8bc1425b7e9d66d91
+mirror_blob: eb139cff5b7bcc840e5d14bd70befc4650741c5d
+mirror_date: 2026-12-04T20:12:34+02:00
 ---
 # Check
 
@@ -71,10 +71,12 @@ Then lists:
   With followed tags ([tags.md](tags.md#followed-tags)), only the changes that match; the rest
   are under **Other changes (n)**, closed until opened, with folders of their own. Folded, not
   hidden: **Mark as seen** covers them too.
-- **Mirrors changed upstream**: a row per `mirror_path`, then each stale mirror. Changed:
-  **Update**. Gone: **Remove**, **Fork**.
+- **Mirrors changed upstream**: a row per `mirror_path`, then each stale mirror. Changed: the
+  name previews the file at head, **Compare** (the mirror, [compare.md](compare.md)), **Update**.
+  Gone: **Remove**, **Fork**.
 - **Forks changed upstream**: a row per `fork_path`, then each copy latest first (the first
-  marked "latest" when several). Changed: **Compare** (latest copy). Gone: **Detach**,
+  marked "latest" when several). Changed: the name previews the file at head, **Compare** (latest
+  copy). Gone: **Detach**,
   **Keep**.
 - **All files (n)**, while browsing: every file at head within `include`, seen or not: the way
   back after **Mark as seen**. Folders start closed. Browsing changes no state and stays on

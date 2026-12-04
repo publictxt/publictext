@@ -3,9 +3,9 @@ mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/fork-update.md
 mirror_branch: master
-mirror_commit: 1e8427107def9756b7e5b0855898fb3217db32c7
-mirror_blob: 52b5ed2c184cb64a66e04117229111b3b7f1bd23
-mirror_date: 2026-12-04T19:13:18+02:00
+mirror_commit: f16738d34418facac5560ea8bc1425b7e9d66d91
+mirror_blob: 918127c5531474520c7caa462f9907c0aab961d6
+mirror_date: 2026-12-04T20:12:56+02:00
 ---
 # Fork update
 
@@ -62,4 +62,4 @@ left and what failed (sticky if any). The updated notes' links are converted.
 ## Code
 
 Pure: `src/fork/update.ts`; `isSettled()`, `latestFirst()` in `src/check/check.ts`; `selectedForks()` in `src/check/selection.ts`. Vault:
-`src/fork/update-run.ts` (the actions), `src/fork/compare-run.ts` (**Compare** from the check view, and the command).
+`src/fork/update-run.ts` (the actions), `src/fork/compare-run.ts` (the command); **Compare** from the check view is `compareChange()` in `src/compare/run.ts`.
