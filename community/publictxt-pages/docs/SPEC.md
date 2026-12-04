@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/SPEC.md
 mirror_branch: main
-mirror_commit: 67634f146cf95ae6746e1b9ce1eb0dbfb66ac4ff
-mirror_blob: 498e87e2ba6a53946663833c28776cf3e9dfbfbe
-mirror_date: 2026-11-26T18:17:46+02:00
+mirror_commit: f4e385c68dcaf94d833aeb0117632dd9a192ce9d
+mirror_blob: 7a5afff62457384544a69b655170ea62f662ffa7
+mirror_date: 2026-12-04T19:13:08+02:00
 ---
 # Spec
 
@@ -58,6 +58,7 @@ Items marked **(TBD)** are not built.
   - Full-text search via Pagefind.
   - Same facets and sorts as browse lists, usable without a query. Tags past the first 20 fold behind "more", as in lists. Date ranges (TBD).
 - Breadcrumbs on all pages but home, from folder names.
+- Content licence: `[params.license]` (the site's own, e.g. CC BY-SA) — a footer link and `<link rel="license">` on every page. A mirror shows its source's instead: its own `license:`, else its follow's, else none — never the site's. A fork keeps the site's; per-page licences on own pages (a quoted note) (TBD).
 - Bookmarks
   - A page with a `bookmark:`/`bookmarks:` URL is a bookmark wherever it lives; pages under `bookmarks/` are too.
 - "Posted on" links

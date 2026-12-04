@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/user/setup.md
 mirror_branch: main
-mirror_commit: 184a8535c03384a65b94a3ef851e0127c1b99085
-mirror_blob: ba88c3afd613a6678a30b87b2c3967744e88dfaa
-mirror_date: 2026-11-25T22:44:54+02:00
+mirror_commit: f4e385c68dcaf94d833aeb0117632dd9a192ce9d
+mirror_blob: 8cf9378767c3356daa159fcfe86c24ef255b41fe
+mirror_date: 2026-12-04T19:12:53+02:00
 ---
 # Setup
 
@@ -121,7 +121,8 @@ env:
 
 - `HUGO_BASEURL` — `https://<you>.github.io/<repo>/`, or your custom domain.
 - `HUGO_PARAMS_EDITURL` — leave as is: it adds an "Improve this page" link to your
-  repo. Set to `""` to hide it.
+  repo. Set to `""` to hide it. A local `build.py` fills it in from your repo's `origin`
+  remote and branch (or `--edit-url`).
 - Leave `fetch-depth: 0` alone: page dates come from Git history.
 - `ref: main` builds with the latest publictxt-pages. Pin a tag or commit if you want
   builds that don't change under you.

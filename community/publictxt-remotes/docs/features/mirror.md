@@ -3,9 +3,9 @@ mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/mirror.md
 mirror_branch: master
-mirror_commit: 54f761498e36b89279a1546cc02dcd21aad22bde
-mirror_blob: 32a08ea60f7ef9b9466c834da218fb4a1b961d8f
-mirror_date: 2026-11-30T18:47:16+02:00
+mirror_commit: 1e8427107def9756b7e5b0855898fb3217db32c7
+mirror_blob: 7beb7dea6d5a3037a48c25a08bd6f63a90835335
+mirror_date: 2026-12-04T19:13:19+02:00
 ---
 # Mirror
 
@@ -38,7 +38,7 @@ pick file). Markdown only; its attachments come with it ([Attachments](#attachme
 - Already mirrored anywhere: left alone, but gets any attachments it lacks, from the version it
   holds. So mirroring again brings a mirror's attachments.
 - Its place taken by something else: skipped, reported.
-- Otherwise: blob fetched, note created, `mirror_*` keys added. Upstream front matter that isn't
+- Otherwise: blob fetched, checked ([copy-safety.md](copy-safety.md)), note created, `mirror_*` keys added. Upstream front matter that isn't
   valid YAML is refused before writing.
 
 One notice (sticky on failure); the note isn't opened.
@@ -80,7 +80,9 @@ A notice line says how many were copied and updated; one left or failed makes it
 ## Update
 
 **Update** on a file, or **Update mirrors (n)**, overwrites with upstream at the head the check
-saw and rewrites `mirror_*`, then copies its attachments. No compare. Its mirrors are looked up again, so one moved by hand
+saw and rewrites `mirror_*`, then copies its attachments. The new versions are checked first
+([copy-safety.md](copy-safety.md)). The Preview view's **Compare mirror** shows a version beside
+the mirror first ([compare.md](compare.md)). Its mirrors are looked up again, so one moved by hand
 since the check is updated where it is.
 
 A mirror isn't overwritten unasked (`mirrorState()`) when it is edited

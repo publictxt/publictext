@@ -7,13 +7,14 @@ aliases:
 tags:
   - software
   - social-software
+is-folder-index: true
 fork_remote: txt
 fork_repo: https://github.com/jaysen/txt
 fork_path: wiki/Computer-Science/Software/Social Software/Social Software.md
-fork_branch: master
-fork_commit: a66142f6b6bd7cea2716e9f6619ad86534411457
-fork_blob: 4422163a1ec2c22f38cffbb026427df54a998714
-fork_date: 2026-11-27T16:31:29+02:00
+fork_branch: tests/unsafe-pages
+fork_commit: 578762ac39d4c145cc64d149061e1eba788f5e38
+fork_blob: 490264164612d3d723c3078872a694fdde8a3b30
+fork_date: 2026-12-04T19:14:53+02:00
 ---
 # Social Software
 #social-software 
@@ -43,8 +44,8 @@ fork_date: 2026-11-27T16:31:29+02:00
 
 ## working on
 
-- [Project PublicTxt](../../../Projects/PublicTxt/Project%20PublicTxt.md)
-- [CuratedCommons](../../../Projects/PublicTxt/Projects/CuratedCommons.md)
+- [PublicTxt](../../../publictxt/PublicTxt.md)
+- [CuratedCommons](../../../publictxt/projects/CuratedCommons.md)
 
 
 

@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/user/writing.md
 mirror_branch: main
-mirror_commit: c3c7ed5db95988a7329ae8c75e6ab8c7eed16f84
-mirror_blob: ee40c8a66db54fbf1ff2d5ea9e3330623184950e
-mirror_date: 2026-11-27T16:25:47+02:00
+mirror_commit: f4e385c68dcaf94d833aeb0117632dd9a192ce9d
+mirror_blob: af581a79455749b9cd77225cd93439c0fc0a90d2
+mirror_date: 2026-12-04T19:12:53+02:00
 ---
 # Writing
 
@@ -265,7 +265,8 @@ fork pages from them; the site reads what they write.
 - **A follow** is a note in `follows/` with the repo's `url` (or `local: true`, for a
   repo with no public URL). The file name is the follow's name; its `rating` is your
   rating of that repo — the [source rating](site.md#community) of every page mirrored or forked from it —
-  and its `description` a line about it. The note's page shows the repository, the
+  and its `description` a line about it. Its `license` is that repo's content licence
+  (below). The note's page shows the repository, the
   rating and links to its mirrored and forked pages; the note itself counts as unrated.
 - **A mirror** is a page from a repo you follow, kept as its author wrote it, with
   `mirror_*` keys saying where it came from. Mirrors live in the community folder
@@ -273,6 +274,8 @@ fork pages from them; the site reads what they write.
   mirror folder: its `folder:`, else its name. It shows **From** — the follow's name, linked to its note — and
   **↗ original**, as a fork does. Its `rating`, if it has one, is its author's. Mirrors are
   [left out of lists and search](site.md#community) until a reader asks for them.
+  Its footer shows its own licence, not yours: its `license:` if its author set one, else
+  the follow's, else none at all.
 - **A fork** is your own page, made from one in a repo you follow, with `fork_*` keys saying where it was copied from. It shows
   **Forked from** — the follow's name, linked to its note — and **↗ original**: the file
   it was forked from on GitHub, GitLab or Codeberg; elsewhere the repo; for a local
@@ -284,6 +287,7 @@ fork pages from them; the site reads what they write.
 url: https://github.com/ann/notes
 rating: 4
 description: Ann's wiki on federation.
+license: CC-BY-4.0
 ---
 Why I follow Ann, and what to read there.
 ```
@@ -296,6 +300,12 @@ The mirroring tool points a mirror's links at where each linked page's mirror is
 be, by full path (`[b](community/ann-notes/cs/b.md)`). A link to a page that wasn't
 mirrored goes to the original instead: at the commit the linking page came from, else
 the follow's `branch:`, else the repo. A local follow's stay as written.
+
+A `license` is a Creative Commons SPDX id (`CC-BY-SA-4.0`, `CC-BY-NC-4.0`, `CC0-1.0`, …),
+shown by its name and linked to its deed; a URL, linked; or any other text, shown as is.
+A fork is your own page, so it keeps your site's licence
+([`params.license`](configuration.md)) — if the original's licence is share-alike, that
+has to be the same licence or one compatible with it.
 
 A fork whose `fork_remote` names no follow — the follow was renamed or removed — gets a
 build warning (a mirror's `mirror_remote` likewise), and shows that name unlinked.
@@ -333,7 +343,8 @@ All optional.
 | `facebook`, `mastodon`, … | URL or list | "Posted on" links |
 | `fork_remote`, `fork_repo`, `fork_path`, … | written by the forking tool | A fork — see [Follows and forks](#follows-and-forks) |
 | `mirror_remote`, `mirror_repo`, `mirror_path`, … | written by the mirroring tool | A mirror — see [Follows and forks](#follows-and-forks) |
-| `url`, `local`, `rating` in `follows/` | repo URL, `true`, 1–5 | A follow, and your rating of it |
+| `url`, `local`, `rating`, `license` in `follows/` | repo URL, `true`, 1–5, licence | A follow, your rating of it, its content licence |
+| `license` | SPDX id, URL or text | On a mirror: its licence, over the follow's — see [Follows and forks](#follows-and-forks) |
 | `publish` | `off` | Keep off the site |
 | `is-folder-index` | `true` | This note is its folder's page, in place of `_index.md` — see [Folders and sections](#folders-and-sections) |
 | `description` | text | The page's meta description (search engines, link previews) |
@@ -342,4 +353,4 @@ All optional.
 
 Any other key is kept and ignored — your own Dataview fields are safe. The site
 computes `source_name`, `source_rating`, `source_follow`, `source_original`,
-`follow_name` and `follow_url` itself: written in a note, they are dropped.
+`license_name`, `license_url`, `follow_name` and `follow_url` itself: written in a note, they are dropped.

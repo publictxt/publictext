@@ -10,7 +10,7 @@ PublicTxt is an experiment in using Git repositories as an interoperability laye
 This site is itself a PublicTxt repository ([publictxt/publictext](https://github.com/publictxt/publictext)), built by [PublicTxt Pages](wiki/publictxt/projects/publictxt-pages/PublicTxt%20Pages.md).
 
 - [Project README](README.md) - status, components and how to get involved
-- [Project documentation](wiki/publictxt/_index.md)
+- [Project documentation](wiki/publictxt/PublicTxt%20Project%20home.md)
 	- [Overview](wiki/publictxt/PublicTxt.md)
 	- [Repository structure](wiki/publictxt/Repository-Structure.md)
 	- [Publishing a PublicTxt site](wiki/publictxt/projects/publictxt-pages/Publishing.md)

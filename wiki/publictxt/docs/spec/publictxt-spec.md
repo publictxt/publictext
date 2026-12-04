@@ -1,6 +1,6 @@
 # PublicTxt Format Specification
 
-**Version:** 0.1.0-draft · **Date:** 2026-11-13
+**Version:** 0.1.0-draft · **Date:** 2026-12-04
 
 Defines how a Git repository stores PublicTxt content so that independent tools can read, validate, aggregate and publish it. Rendering, UI, search and indexing are out of scope.
 
@@ -293,6 +293,17 @@ Its copy:
 - [P] A mirror's source and source rating are computed as a fork's are, and its copy is `mirrored` (§5.4).
 - [P] Like `fork_*`, these are authored facts, not derived data (ADR-0003): which documents an author mirrors is their choice, and can't be recomputed from the repo.
 
+### 5.6 Notifying the source
+
+[P] A fork or mirror is public, and links to its source. A tool MAY also tell the source's author about it, using [Webmention](https://www.w3.org/TR/webmention/): the published copy's URL is the source, the source document's published URL the target. It is a notice, not a request ([licensing](../licensing.md)):
+
+- [P] Nothing waits on it. A copy needs no reply, and a target that accepts no Webmentions changes nothing.
+- [P] It is sent when the copy is published, not when it is written: the copy's URL must exist.
+- [P] Whether a notice was sent is the tool's state, not the document's: nothing is written to its front matter (ADR-0003).
+- [P] A repo's own published pages MAY advertise an endpoint to receive them (`<link rel="webmention">`).
+- [O] How a tool finds a source document's published URL: the repo URL (§3.1) is not its site's (§13).
+- [O] Receiving on a static site needs an endpoint somebody runs (§13).
+
 ## 6. Title
 
 [P] First match wins:
@@ -458,6 +469,8 @@ This is the Reader's output and the shape of every fixture's `expected.json`. Do
 17. Reputation beyond this author's own rating of a follow: other people's ratings, weighting, consensus (§5.4, [IDEAS.md](../IDEAS.md))
 18. Links in mirrors: a link to a document that isn't mirrored is `unresolved-link`, and a root-relative link resolves against this repo, not the source. Whether a Reader should resolve a mirror's links against its source's layout, or stay silent about them (§5.5, §9)
 19. Attachments of mirrors: whether a mirrored document's images and other embeds are mirrored with it (§5.5)
+20. Webmention targets: how a tool finds a source document's published URL. A `site` URL in the manifest (§3), or Webmention's own discovery, which needs a page URL to start from (§5.6)
+21. Receiving Webmentions without a backend: a third-party endpoint, or one the aggregator runs; where received mentions are kept, if anywhere (§5.6)
 
 ## Appendix A. Changes from the README layout
 
@@ -486,3 +499,7 @@ This is the Reader's output and the shape of every fixture's `expected.json`. Do
 - Writing a fork removes `mirror_*` keys (§5.2).
 - A hosted follow with a copy on the author's computer is still one follow, with nothing of the copy in it (§3.2, ADR-0018).
 - obsidian-publictxt-remotes' own follow keys are `folder`, `list_mirrors` and `list_forks`; `watch` is gone (§3.2).
+
+## Appendix D. Changes from the 2026-11-13 draft
+
+- Notifying a fork's or mirror's source by Webmention added, optional (§5.6).

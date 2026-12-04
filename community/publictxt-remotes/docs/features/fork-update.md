@@ -3,9 +3,9 @@ mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/fork-update.md
 mirror_branch: master
-mirror_commit: e9c65d2ad8b44210dc123077545fd2d64a2d6800
-mirror_blob: bf2b79fddc299d659d49704f62e528591ab28aa2
-mirror_date: 2026-11-27T17:48:51+02:00
+mirror_commit: 1e8427107def9756b7e5b0855898fb3217db32c7
+mirror_blob: 52b5ed2c184cb64a66e04117229111b3b7f1bd23
+mirror_date: 2026-12-04T19:13:18+02:00
 ---
 # Fork update
 
@@ -14,24 +14,8 @@ off. No merge.
 
 ## Compare
 
-**Compare** (check view: the latest copy, at the check's head) or **Compare this fork with
-upstream** (active note; reads head itself; "Nothing new upstream." only when `fork_blob` is
-head's blob, so a version merely seen is still compared). Opens the note with the **Upstream**
-view (`publictxt-upstream`) to its right, read-only; one Upstream pane is reused.
-
-The view's header: source, branch, the note, then
-
-- **What changed**: "12 lines added, 3 removed since you forked." (`diffStat` from `fork_blob`
-  to head), or that the forked version is gone upstream.
-- **Edited?** kept current as the note saves: edited / as forked / can't tell (forked blob
-  unreadable).
-
-**Edited** (`isEdited()`, mirrors too): the body differs, ignoring leading blank lines, line
-endings, and links showing the same words to the same subpath (`matchesExceptLinks()`: converting
-a link, or Obsidian updating one whose target moved, is no edit); or the parsed front matter
-differs, `fork_*` and `mirror_*` aside (parsed, because Obsidian rewrites the YAML).
-
-Below the header: upstream rendered, front matter hidden; **Show source** toggles raw text.
+**Compare** shows upstream's version beside the fork: [compare.md](compare.md). Its actions are
+below.
 
 ## Actions
 
@@ -71,10 +55,11 @@ Every copy of each file, the check's and any found now, settled ones aside, is j
 own `fork_blob`: not edited, it is overwritten as **Overwrite** does; edited, or can't tell, it is
 left. Nothing gets `fork_seen`. A file leaves the list, and its tick clears, once all its copies
 are settled; with one left, **Compare** is the way on. The versions are read in one go
-(`blobs()`): those in the clone already, the rest fetched. One notice: the count, then what was
+(`blobs()`): those in the clone already, the rest fetched. Head's versions are checked, and
+asked about once, before any is written ([copy-safety.md](copy-safety.md)). One notice: the count, then what was
 left and what failed (sticky if any). The updated notes' links are converted.
 
 ## Code
 
-Pure: `src/fork/update.ts`, `src/copy/edited.ts`; `isSettled()`, `latestFirst()` in `src/check/check.ts`; `selectedForks()` in `src/check/selection.ts`. Vault:
-`src/fork/update-run.ts`, `compare-run.ts`. UI: `src/ui/upstream-view.ts`.
+Pure: `src/fork/update.ts`; `isSettled()`, `latestFirst()` in `src/check/check.ts`; `selectedForks()` in `src/check/selection.ts`. Vault:
+`src/fork/update-run.ts` (the actions), `src/fork/compare-run.ts` (**Compare** from the check view, and the command).

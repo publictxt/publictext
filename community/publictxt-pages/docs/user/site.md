@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/user/site.md
 mirror_branch: main
-mirror_commit: c3c7ed5db95988a7329ae8c75e6ab8c7eed16f84
-mirror_blob: 98426df8479bf9dea159b4b99b395ed8650135f5
-mirror_date: 2026-11-27T16:25:47+02:00
+mirror_commit: f4e385c68dcaf94d833aeb0117632dd9a192ce9d
+mirror_blob: b177298716e72d1a5b366d871c1e407ca5c01dcf
+mirror_date: 2026-12-04T19:12:53+02:00
 ---
 # The published site
 
@@ -131,8 +131,11 @@ Below that, **where it sits**:
 
 Root-level pages get neither.
 
-Footer: **Improve this page** opens the note in your repo's GitHub editor (if the
-workflow sets `HUGO_PARAMS_EDITURL`).
+Footer: your content licence, if set ([`params.license`](configuration.md)) — on a
+mirror, its source's; **Improve
+this page** opens the note in your repo's GitHub editor. The deploy workflow sets where
+(`HUGO_PARAMS_EDITURL`); a local `build.py` works it out from your repo's `origin` remote
+and branch.
 
 ## Tags
 

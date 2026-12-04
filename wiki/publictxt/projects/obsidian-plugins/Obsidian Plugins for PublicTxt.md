@@ -21,6 +21,12 @@ See also [Obsidian Plugins vs PublicTxt project](Obsidian%20Plugins%20vs%20Publi
 
 Developing them: [Obsidian Plugin Development](../../../Computer-Science/Software/Obsidian/Obsidian%20Plugin%20Development.md), [CodeMirror](../../../Computer-Science/Software/Obsidian/CodeMirror.md).
 
+
+## Combined Plugin - Planned
+- [Obsidian PublicTxt Complete Plugin](Obsidian%20PublicTxt%20Complete%20Plugin.md)
+
+
+
 ## Community plugins used with PublicTxt
 
 - [Obsidian Git](https://github.com/Vinzent03/obsidian-git): commit and push the vault from Obsidian

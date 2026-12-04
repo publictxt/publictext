@@ -3,9 +3,9 @@ mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/fork.md
 mirror_branch: master
-mirror_commit: 54f761498e36b89279a1546cc02dcd21aad22bde
-mirror_blob: ec4d1b96ee23bcc9d35a5e182da94b516afdf224
-mirror_date: 2026-11-30T18:47:16+02:00
+mirror_commit: 1e8427107def9756b7e5b0855898fb3217db32c7
+mirror_blob: 47c926c5dd3b123d420faef22e8299e814da3dcc
+mirror_date: 2026-12-04T19:13:18+02:00
 ---
 # Fork
 
@@ -26,6 +26,7 @@ Flat front matter keys, so Properties can show them. Upstream front matter is ke
 | `fork_blob` | Blob at fork time: change marker and merge base |
 | `fork_date` | ISO datetime with offset |
 | `fork_seen` | Upstream blob dealt with without taking it, or `gone`. Absent until then |
+| `fork_review` | `true`: the text is wrapped for review ([copy-safety.md](copy-safety.md#fork-for-review)). Not provenance |
 
 A note is a fork when `fork_path` and `fork_blob` are valid and it has a valid `fork_remote` or
 `fork_repo`. Writing a fork sets these and removes other `fork_*` and all `mirror_*` keys, so a
@@ -61,8 +62,9 @@ One modal for one file or several.
 
 Opens on **Same folder as in the source** when `matchFolders` is on and any file has a folder;
 else **Into the folder**. **Folder** starts as `forkFolder`. The modal says so until edited. The
-typed folder survives switching choices. The modal doesn't stop a fork going under the community
-folder.
+typed folder survives switching choices. A fork can't go in `follows/`, the clones folder, or a
+source's mirror folder ([copy-safety.md](copy-safety.md#where-a-copy-may-go)): the modal says so.
+The community folder around the mirror folders is fine.
 
 **One file** also has **Name** (no `.md`): the source name, or the first free `<name> 1`, `2`, …
 with a note saying so. It follows the destination until typed in; then it must be free. Empty,
@@ -78,8 +80,9 @@ overwritten.
 
 ## Writing
 
-Per unmirrored file: fetch blob, create note, add keys (`processFrontMatter`). Invalid upstream
-YAML is refused before writing.
+Per unmirrored file: fetch blob, create note, add keys (`processFrontMatter`). The blobs are all
+read once the modal is answered, and checked before any is written ([copy-safety.md](copy-safety.md)).
+Invalid upstream YAML is refused before writing.
 
 - One file: notice, the note opens. Failure shows in the modal, which stays open.
 - Several: each in turn, continuing past failures; one notice (sticky if any failed); nothing

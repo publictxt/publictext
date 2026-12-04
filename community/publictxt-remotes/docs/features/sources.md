@@ -3,9 +3,9 @@ mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/sources.md
 mirror_branch: master
-mirror_commit: 640fe2b920aa0feb9165c3d76a834760c8411d5f
-mirror_blob: e90619e918d5f946b9525dd477b55a82cc650301
-mirror_date: 2026-11-27T16:26:18+02:00
+mirror_commit: 1e8427107def9756b7e5b0855898fb3217db32c7
+mirror_blob: f69ecc8b553c0cf4dd3b09c7d6456d0727eb0ac9
+mirror_date: 2026-12-04T19:13:19+02:00
 ---
 # Sources and data
 
@@ -24,7 +24,9 @@ mirror_date: 2026-11-27T16:26:18+02:00
 | `checkFrom` | `{}` | Remote name → `local` / `remote` for a hosted source with a local copy. Absent: `local`. Kept only for names in `localPaths` |
 | `state` | `{}` | Source key → cache (below) |
 
-`normalizeData()` turns anything loaded into valid data.
+`normalizeData()` turns anything loaded into valid data. A folder, here or a follow note's `folder`,
+must be a vault folder (`vaultFolderInput()`, `src/util/validate.ts`): no empty, `.` or `..` part and
+no backslash, so nothing goes outside the vault. One that isn't takes the default.
 
 ### State
 
@@ -78,7 +80,8 @@ else is invalid, `file:` included.
 Lists each source (name; URL, or local folder or "none here"; branch, include,
 `mirrors to: community/txt`, list switches when set; note path), duplicate and invalid notes,
 and **Add source**. Redraws when a note in `follows/` changes. Folder fields (**Community
-folder**, **Fork folder**, the form's **Mirror folder**) suggest vault folders. In the form,
+folder**, **Fork folder**, the form's **Mirror folder**) suggest vault folders; one that isn't a
+vault folder isn't saved, and the field says so (**Clones folder** too). In the form,
 lists are one path per line, **Followed tags** one combo per line; **Mirror list** / **Fork list** are Default, On, Off.
 
 - **Add**: **Name**, **Repo URL**, **Local path**; at least one of the last two. A URL makes a

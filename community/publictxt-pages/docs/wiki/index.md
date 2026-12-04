@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/wiki/index.md
 mirror_branch: main
-mirror_commit: 67634f146cf95ae6746e1b9ce1eb0dbfb66ac4ff
-mirror_blob: 987e3bfe8d9a8dd828e5bc87c88d2a098b9c7e64
-mirror_date: 2026-11-26T18:17:46+02:00
+mirror_commit: f4e385c68dcaf94d833aeb0117632dd9a192ce9d
+mirror_blob: af5cdf1cdd8d92eb6472918b604ecaecb7e57e42
+mirror_date: 2026-12-04T19:12:53+02:00
 ---
 # Map
 
@@ -26,11 +26,13 @@ scripts/sync_content.py     source repo -> build/content: titles, dates,
                             hashtags, source_path, folder notes (`is-folder-index`) -> _index.md, skips (incl. `publish: off`, `params.excludeFolders`, `params.skipFiles`);
                             reads `params.titleFromHeading`; a fork's or a mirror's source_* keys, a follow's `follow_name` and `url` -> `follow_url`;
                             `in_community` (`params.communityFolder`); links to pages not mirrored -> the original
-scripts/sources.py          follows, forks, mirrors and the join: a fork's or a mirror's source, source rating, link to the original;
+scripts/sources.py          follows, forks, mirrors and the join: a fork's or a mirror's source, source rating, licence, link to the original;
                             follows' mirror folders
+scripts/licenses.py         a `license:` value (CC SPDX id, URL, text) -> name + URL, for a mirror's licence
 scripts/dates.py            created/updated ladders, one git log pass, sort_key
 scripts/hashtags.py         HASHTAG_RE; linkify (body), merge_tags (front matter `tags`); nested tags + parents, flat keys
-scripts/build.py            full pipeline, any OS, + search index check; docstring has usage
+scripts/build.py            full pipeline, any OS, + search index check; editURL from the source's
+                            git remote when unset; docstring has usage
 scripts/build.sh            shim -> build.py, for deploy workflows copied before it
 scripts/cloud-setup.sh      installs latest standard Hugo + pinned Pagefind on Linux (cloud env setup script)
 scripts/map_lint.py         this map vs the tree; docstring: how it reads the map
@@ -46,9 +48,10 @@ tests/test_title.py         derive_title: the H1 on the first line only; titleFr
 tests/test_folder_index.py  `is-folder-index: true`: a note as its folder's _index.md; links to it rewritten
 tests/test_exclude.py       params.excludeFolders (whole subtrees) and params.skipFiles, left out of sync
 tests/test_sources.py       sources.py: canonical URLs, follows, the join; what sync writes from it
+tests/test_licenses.py      licenses.resolve: CC ids and URLs, free text
 tests/test_hashtags.py       merge_tags: a `#` already in front matter `tags` is dropped; nested tags
 tests/test_site.py          that content through Hugo: index.json vs tests/golden/, Pagefind keys on every page (needs hugo)
-tests/test_build.py         build.py's search index check, on made-up public/ trees
+tests/test_build.py         build.py's search index check, on made-up public/ trees; edit_url_for
 tests/test_map_lint.py      map_lint.py's reading of the map: folder headings, namesakes
 tests/js/facets.test.mjs    facets.js + sorts.js: URL spelling, chip presses, lists = search
 tests/js/cards.test.mjs     cards.js: remembered density, storage that throws
@@ -72,12 +75,13 @@ layouts/search.html               search UI shell, filters in its aside; search.
 layouts/404.html
 
 layouts/_partials/
-  head.html             title, description, favicon, Mastodon rel="me", stylesheet, nav.js
+  head.html             title, description, favicon, Mastodon rel="me", rel="license", stylesheet, nav.js
   sidebar.html          left nav: sections / categories / tag cloud
   page-meta.html        "This page": a page's meta, in its right column
   page-timeline.html    below it: a timeline with titles — timelineCollections', or the section's; timelineTags
   breadcrumbs.html      .Ancestors trail
-  footer.html           [params.footer] wording; edit-in-repo link
+  footer.html           [params.footer] wording; the page's licence link; edit-in-repo link
+  license.html          a page's licence: the site's, or a mirror's source's (returns name, url)
   crumb-label.html      a page's short label; every folder label: its name, as cased
   sections.html         top-level sections in sectionOrder   (partialCached)
   recent.html           the one "recently updated first"

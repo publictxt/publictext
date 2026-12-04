@@ -14,12 +14,17 @@ tags:
 ## [PublicTxt Pages](projects/publictxt-pages/PublicTxt%20Pages.md)
 
 ### Features
+- [ ] [PublicTxt Content Licensing](PublicTxt%20Content%20Licensing.md) - add License to footer
 - [x] Sticky Tag
 - [ ] [Subscribe to Tags via RSS](projects/publictxt-pages/Subscribe%20to%20Tags%20via%20RSS.md)
 - [x] [PublicTxt-Pages Community Facets](PublicTxt-Pages%20Community%20Facets.md)
 - [ ] [PublicTxt-Pages Process WikiLinks](PublicTxt-Pages%20Process%20WikiLinks.md)
 
 ----
+## [Obsidian Plugins for PublicTxt](projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md)
+- Possible [Obsidian PublicTxt Complete Plugin](projects/obsidian-plugins/Obsidian%20PublicTxt%20Complete%20Plugin.md)
+	- can reuse UI in facets for Remote Check view (possibly)
+
 ## [Obsidian PublicTxt Facets Plugin](projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)
 
 ### Features
@@ -33,13 +38,16 @@ tags:
 ### Fixes
 - [x] [PublicTxt Remotes Convert and Match Links](PublicTxt%20Remotes%20Convert%20and%20Match%20Links.md) - done but needs fixing (?)
 - [x] Handle narrow sidebar better - buttons get squished if anything is selected
+- [ ] Upstream font size doesn't match - so harder to compare than required
 
 ### Features
-- [ ] Fork and Mirrors from local vaults can have [[Obsidian]] links to the page in that vault
+- [ ] Preview Remote pages
+- [ ] Fork and Mirrors from local vaults can have [Obsidian](../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault
 - [ ] Remote Tag features
 	- [x] Tag Filters
 	- [x] Tag Subscriptions
 	- [ ] Tag Ratings 
+- [ ] Proper Diff Compares (?)
 - [ ] Check View Update UI/UX
 - [x] Check View - Filter by Forked/Mirrored
 - [x] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)

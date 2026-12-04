@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/check.md
-mirror_branch: master
-mirror_commit: e9c65d2ad8b44210dc123077545fd2d64a2d6800
-mirror_blob: 47b71429320cd2c66443393651f50e675baa8b1a
-mirror_date: 2026-11-27T17:48:51+02:00
+mirror_branch: feat/whats-new-up-to-date
+mirror_commit: 9c86d72aa7998f816bbec285021d78c9417f54e0
+mirror_blob: 30e00c07d2e1d3a0daa8aab5d43b588eabeb61e6
+mirror_date: 2026-12-04T19:39:28+02:00
 ---
 # Check
 
@@ -25,6 +25,12 @@ Per source, against the tracked branch's head:
 
 **Mark as seen** moves `seenCommit` to head. Mirrors and forks are dealt with per file, since
 their state is their front matter. A check writes nothing into notes.
+
+A change is **up to date** (`isUpToDate()`) when the file is still upstream, you have a copy of
+it, and none is behind head: no stale mirror, no unsettled fork. It stays in **What's new**,
+faded and marked "up to date", until **Mark as seen**: updating a mirror, perhaps with **Update
+mirrors**, is not reading the change. Nothing is stored for it; mirroring, updating, forking or
+**Keep mine** from the view marks it at once.
 
 Details: a rename is in `include` if either path is. A mirror is listed whatever `include` says,
 until updated, forked or removed. Forks compare with the tracked branch whatever their
@@ -74,7 +80,8 @@ Then lists:
   back after **Mark as seen**. Folders start closed. Browsing changes no state and stays on
   across checks.
 
-**File rows** in What's new and All files. Markdown files not removed have a tick box and:
+**File rows** in What's new and All files. Markdown files not removed have a tick box, a name
+that previews the file ([preview.md](preview.md)), and:
 
 | File | Row has |
 |---|---|
@@ -82,6 +89,7 @@ Then lists:
 | Mirrored | "mirrored" (opens it), **Stop**, **Fork** (moves the mirror) |
 | Forked, unsettled | Also **Compare** |
 | Forked, settled | Also "forked" |
+| Up to date | Faded, "up to date" after the name; the rest as above. The list's heading counts them: "What's new (5, 2 up to date)". A closed source's **New** and **Other** leave them out. |
 
 ## Filter
 
@@ -106,4 +114,4 @@ lists, persist like open folders, and don't count files a later check doesn't li
 
 Pure: `src/check/check.ts`, `file-tree.ts`, `selection.ts`, `filter.ts`. Vault: `src/check/run.ts`. UI:
 `src/ui/check-view.ts`, `check-source.ts`, `file-rows.ts`, `source-ui.ts`, `check-actions.ts`,
-`fork-change.ts`, `tree.ts`, `filter-panel.ts`.
+`fork-change.ts`, `tree.ts`, `filter-panel.ts`. Preview: [preview.md](preview.md).
