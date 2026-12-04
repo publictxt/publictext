@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/links.md
-mirror_branch: feat/update-forks
-mirror_commit: 640fe2b920aa0feb9165c3d76a834760c8411d5f
-mirror_blob: 02a845b463fcfaddf09e9b341a3403a49b985f90
-mirror_date: 2026-11-27T17:44:21+02:00
+mirror_branch: feat/compare-diff
+mirror_commit: ab3cd33b5167ea104d7d84a48d352e7f3eaa6d8e
+mirror_blob: 0cd625d0aa2a0eebfecebb49a67c63a3c48c292d
+mirror_date: 2026-12-04T22:09:10+02:00
 ---
 # Links
 
@@ -74,6 +74,21 @@ meant. A link that works is never touched.
   says how many were matched, and how many have no note of their name. Fixing matches the broken
   links and converts the rest.
 
+## Every fork or mirror
+
+**Fix links in all forks (convert and match)** (`fix-fork-links`) fixes, as **Fix links in this
+note** does, every note that is a fork ([fork.md](fork.md)); **Fix links in all mirrors (convert
+and match)** (`fix-mirror-links`) every mirror ([mirror.md](mirror.md)). Neither touches the
+other kind. Each asks first, naming how many (for mirrors, that the next update writes their
+links back as upstream wrote them), then does each note in turn behind a progress notice,
+carrying on past one it can't do. A modal reports it: one line for them all (links fixed, in
+how many notes, how many by matching; broken links left; notes left), then each note with
+something to say, by path, which opens it: links fixed, the broken links no note has the name
+of, as written, or why it was left. Notes with nothing to fix aren't listed. **Open in tab** moves
+the report to a tab of its own (`publictxt-link-report`), kept with the workspace until closed;
+notes opened from it open in a new tab, beside it. Nothing is written to the vault. A fork for review
+has its links in a fence, so none.
+
 A note is written once (`vault.process`), only if a link changed, and not at all if a cached link
 position no longer matches the text. The link under the cursor is rewritten in the editor, so it
 can be undone; it counts only if the cache still has it where the editor does, and a notice says
@@ -84,3 +99,4 @@ don't count as edits ([fork-update.md](fork-update.md)).
 
 Pure: `src/links/links.ts`, `src/copy/link-text.ts`. Vault: `src/links/rewrite-run.ts` (what a link becomes),
 `src/links/run.ts` (the note, after a fork), `src/links/cursor-run.ts` (the link under the cursor).
+Every fork or mirror: `src/links/report.ts` (pure), `src/links/all-run.ts`, `src/ui/link-report.ts`.

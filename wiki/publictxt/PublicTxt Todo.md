@@ -39,16 +39,16 @@ tags:
 ### Fixes
 - [x] [PublicTxt Remotes Convert and Match Links](PublicTxt%20Remotes%20Convert%20and%20Match%20Links.md) - done but needs fixing (?)
 - [x] Handle narrow sidebar better - buttons get squished if anything is selected
-- [ ] Upstream font size doesn't match - so harder to compare than required
+- [x] Upstream font size doesn't match - so harder to compare than required
 
 ### Features
-- [ ] Preview Remote pages
+- [x] Proper Diff Compares (?)
+- [x] Preview Remote pages
 - [ ] Fork and Mirrors from local vaults can have [Obsidian](../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault
 - [ ] Remote Tag features
 	- [x] Tag Filters
 	- [x] Tag Subscriptions
 	- [ ] Tag Ratings 
-- [ ] Proper Diff Compares (?)
 - [ ] Check View Update UI/UX
 - [x] Check View - Filter by Forked/Mirrored
 - [x] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)

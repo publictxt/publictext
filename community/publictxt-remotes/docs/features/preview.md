@@ -3,9 +3,9 @@ mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/preview.md
 mirror_branch: master
-mirror_commit: f16738d34418facac5560ea8bc1425b7e9d66d91
-mirror_blob: f275d3728d8a54c1c02c63646d1072368e4868bb
-mirror_date: 2026-12-04T20:13:28+02:00
+mirror_commit: dad441e0566a96516bb56f45cb0d6c32c70282fc
+mirror_blob: 28c887ae3ea3e15a2f1e30ad59768818d091fbf9
+mirror_date: 2026-12-04T22:25:05+02:00
 ---
 # Preview
 
@@ -50,8 +50,9 @@ metadata cache. Then:
 
 None of them asks about content that runs ([copy-safety.md](copy-safety.md)): the alert was on
 screen.
-- **Show source** / **Show rendered**: the text as it is, front matter included.
-  Rendered, it is made safe first ([Safety](#safety)).
+- **Rendered** / **Source**, above the text: the text as it is, front matter included, or
+  rendered, made safe first ([Safety](#safety)). The Upstream view adds **Changes**
+  ([compare.md](compare.md#changes)).
 
 Rendered, front matter is left out and links resolve from the path its mirror has or would have,
 so links to mirrored pages work. The tab closes once **Mirror** or **Update** has run (its notice
@@ -97,7 +98,7 @@ isn't rewritten. A sentence each:
 
 Then: here none of it runs or loads, rendered or not; mirrored or forked, it is an ordinary note,
 where it can. With an alert, the view opens on the source, so what is there is seen as it is;
-**Show rendered** renders it defused. Without, it opens rendered.
+**Rendered** renders it defused. Without, it opens rendered.
 
 Source view shows the text as is: it is never parsed. Over 500,000 characters (`RENDER_LIMIT`),
 nothing is rendered: the source shows, cut there, and the header says so. The blob is still
