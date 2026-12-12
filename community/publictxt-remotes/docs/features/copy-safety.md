@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/copy-safety.md
-mirror_branch: master
-mirror_commit: 1e8427107def9756b7e5b0855898fb3217db32c7
-mirror_blob: f3d6a30c24aa58e72cd8932897a4f59fe0b75202
-mirror_date: 2026-12-04T19:30:49+02:00
+mirror_branch: refactor/plugin-standard
+mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
+mirror_blob: 55825db770045190a9b173448f24ef022ae5b9fa
+mirror_date: 2026-12-12T13:39:41+02:00
 ---
 # Copy safety
 
@@ -22,7 +22,7 @@ this is for what is written, which nobody may have seen.
 
 ## What is asked about
 
-What runs once it is a note (`runs()`, `src/copy/risk.ts`): code blocks a plugin runs, inline
+What runs once it is a note (`runs()`, `src/core/copy/risk.ts`): code blocks a plugin runs, inline
 JavaScript, Templater commands, HTML that runs or embeds, event handlers. That is the preview's
 `Found` less `web`. A page longer than `SCAN_LIMIT` asks too: the rest wasn't looked through.
 Web images and embeds alone ask nothing; the notice afterwards names the pages that have them.
@@ -36,12 +36,12 @@ zero-width spaces are invisible, and in a note they would break queries and copi
 
 Never outside the vault, nor in its config folder (`Vault#configDir`) or any hidden file or folder,
 which Obsidian neither shows nor indexes, so a file already there would go unseen
-(`vaultPathProblem()`, `src/util/validate.ts`). Every note and attachment written by mirror,
+(`vaultPathProblem()`, `src/core/validate.ts`). Every note and attachment written by mirror,
 fork or update, and a mirror moved to become a fork, is checked first (`needVaultPath()`); one
 that fails isn't written, and the notice says why.
 
-Nor in the plugin's own folders (`placeProblem()`, `src/copy/place.ts`; `needCopyPath()`,
-`src/copy/place-run.ts`): nothing in `follows/` or the clones folder, and no fork in a followed
+Nor in the plugin's own folders (`placeProblem()`, `src/core/copy/place.ts`; `needCopyPath()`,
+`src/vault/copy/place.ts`): nothing in `follows/` or the clones folder, and no fork in a followed
 source's mirror folder (`mirrorFolderOf()`), where it would pass for upstream's. The community
 folder around them takes forks. The fork modal checks the plan first (`VaultLook.refused`), so it
 says why before writing. Upstream's paths are made safe before this
@@ -81,7 +81,7 @@ open, saying nothing was forked. Pages left out are named in the notice.
 ## Fork for review
 
 The page written whole inside a fence, exactly as upstream wrote it (`wrap()`,
-`src/copy/review.ts`), and `fork_review: true` added:
+`src/core/copy/review.ts`), and `fork_review: true` added:
 
 ````text
 ---
@@ -137,9 +137,9 @@ Worth it if the questions nag:
 
 ## Code
 
-Pure: `src/copy/risk.ts` on `src/copy/safe.ts`. Vault: `src/copy/risk-run.ts`
-(`checkBeforeCopy()`), called from `mirrorFiles()` (`src/mirror/run.ts`) and `startFork()`
-(`src/fork/run.ts`), each with a `checked` option the Preview view sets; `updateMirror()`,
-`updateMirrors()` (`src/mirror/update-run.ts`); `updateForks()` (`src/fork/update-run.ts`).
-Fork for review: pure `src/copy/review.ts`; the command `src/fork/review-run.ts`. UI:
+Pure: `src/core/copy/risk.ts` on `src/core/copy/safe.ts`. Vault: `src/vault/copy/risk.ts`
+(`checkBeforeCopy()`), called from `mirrorFiles()` (`src/vault/mirror/mirror.ts`) and `startFork()`
+(`src/vault/fork/fork.ts`), each with a `checked` option the Preview view sets; `updateMirror()`,
+`updateMirrors()` (`src/vault/mirror/update.ts`); `updateForks()` (`src/vault/fork/update.ts`).
+Fork for review: pure `src/core/copy/review.ts`; the command `src/vault/fork/review.ts`. UI:
 `src/ui/copy-question.ts`.

@@ -3,9 +3,9 @@ fork_remote: txt
 fork_repo: https://github.com/jaysen/txt
 fork_path: wiki/Projects/Obsidian Plugins/Obsidian Plugin Development.md
 fork_branch: master
-fork_commit: fc15dd6a0c4d1d50d7ace8cfb9345792a49731b8
-fork_blob: b87e893bae0a91538adc6d9927f8e9d208cd05a1
-fork_date: 2026-12-01T16:15:51+02:00
+fork_commit: 2a1fb4b689c47236c4a71eb1afd5d5c7772d13cd
+fork_blob: d46330b67dae763d10b19a380ce601489f4f9ac0
+fork_date: 2026-12-12T13:46:41+02:00
 ---
 #obsidian #plugin #dev 
 

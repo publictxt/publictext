@@ -8,6 +8,6 @@ mirror_date: 2026-11-27T16:38:39+02:00
 ---
 #PKM #obsidian #publictxt #git 
 
-using [[Obsidian Git plugin]]
+using [Obsidian Git plugin](../../../../wiki/Computer-Science/Software/Obsidian/Plugins/Obsidian%20Git%20Plugin.md)
 
-cloned [[txt]]
+cloned [txt](txt.md)

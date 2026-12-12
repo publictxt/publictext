@@ -10,9 +10,9 @@ fork_remote: txt
 fork_repo: https://github.com/jaysen/txt
 fork_path: wiki/Computer-Science/Knowledge-Management/Social Bookmarking.md
 fork_branch: master
-fork_commit: fc15dd6a0c4d1d50d7ace8cfb9345792a49731b8
-fork_blob: e9aca118fd14e56ea6634ad52424235bd5f76c83
-fork_date: 2026-12-01T16:18:13+02:00
+fork_commit: 2a1fb4b689c47236c4a71eb1afd5d5c7772d13cd
+fork_blob: cc5942553ffb9c4fb7525b07eaf59ecd0d9f2e44
+fork_date: 2026-12-12T13:44:09+02:00
 ---
 Social bookmarking is an online practice where users save, organise, annotate, and share web page links on centralise public or community-driven platforms rather than storing them in a local browser.
 

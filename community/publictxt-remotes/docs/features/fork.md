@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/fork.md
-mirror_branch: master
-mirror_commit: 1e8427107def9756b7e5b0855898fb3217db32c7
-mirror_blob: 47c926c5dd3b123d420faef22e8299e814da3dcc
-mirror_date: 2026-12-04T19:13:18+02:00
+mirror_branch: refactor/plugin-standard
+mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
+mirror_blob: 340893dccbefa8c50306f500aea702ab39c285b5
+mirror_date: 2026-12-12T13:39:41+02:00
 ---
 # Fork
 
@@ -108,6 +108,6 @@ user's: Compare, overwrite and write alongside don't touch them, and nothing tra
 
 ## Code
 
-Pure: `src/fork/destination.ts`, `fork.ts`, `src/copy/copy.ts`, `attachments.ts`, `src/sources/fork-meta.ts`,
-`src/check/selection.ts`. Vault: `src/fork/run.ts`, `attachments-run.ts`, `command.ts`, `src/copy/run.ts`,
-`src/sources/forks.ts`. UI: `src/ui/fork-modal.ts`, `fork-preview.ts`, `folder-suggest.ts`.
+Pure: `src/core/fork/destination.ts`, `fork.ts`, `src/core/copy/copy.ts`, `attachments.ts`, `src/core/sources/fork-meta.ts`,
+`src/core/check/selection.ts`. Vault: `src/vault/fork/fork.ts`, `attachments.ts`, `src/vault/copy/copy.ts`,
+`src/vault/sources/forks.ts`. UI: `src/ui/fork-modal.ts`, `fork-preview.ts`, `folder-suggest.ts`, `pick-source.ts` (commands).

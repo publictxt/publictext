@@ -54,7 +54,7 @@ These keep links working in Obsidian, on GitHub, and on the site.
 
 | Setting | Value | Why |
 |---|---|---|
-| Use [[Wikilinks]] | **Off** | The site reads Markdown links `[text](page.md)`; `[[wikilinks]]` show as plain text |
+| Use [Wikilinks](../plans/wikilinks.md) | **Off** | The site reads Markdown links `[text](page.md)`; `[[wikilinks]]` show as plain text |
 | New link format | **Relative path to file** | Links resolve the same everywhere, without a vault root |
 | Default location for new attachments | **Same folder as current file** (or *In subfolder under current folder*) | The site finds images beside the note, or in a top-level folder like `media/` |
 | Automatically update internal links | **On** | Renames don't break links |

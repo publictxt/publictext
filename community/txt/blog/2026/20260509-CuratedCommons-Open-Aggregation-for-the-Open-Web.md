@@ -14,9 +14,9 @@ mirror_remote: txt
 mirror_repo: https://github.com/jaysen/txt
 mirror_path: blog/2026/20260509-CuratedCommons-Open-Aggregation-for-the-Open-Web.md
 mirror_branch: master
-mirror_commit: fc15dd6a0c4d1d50d7ace8cfb9345792a49731b8
-mirror_blob: dd2e0d85b9b2ffaf7918357bbe9070039f5e07ea
-mirror_date: 2026-12-01T16:12:04+02:00
+mirror_commit: 2a1fb4b689c47236c4a71eb1afd5d5c7772d13cd
+mirror_blob: dd325e93f1b646ac7b011e1afff60979be600a8e
+mirror_date: 2026-12-12T13:42:24+02:00
 ---
 # Curated Commons: Open Aggregation for the Open Web
 
@@ -59,7 +59,7 @@ This isn't incidental. It's the whole point. When infrastructure is free and ope
 
 Decentralized curation raises a real question: how do you know whose curation to trust?
 
-[[../../wiki/Projects/PublicTxt/PublicTxt]]'s community features build reputation from transparent contribution history stored in Git. Every annotation, every edit, every curated collection is versioned and attributable. Reputation emerges from the record of what someone has contributed, not from a score assigned by an algorithm. Communities can weight voices according to their own standards - peer review for research communities, editorial judgment for journalism, consensus mechanisms for open collectives.
+[PublicTxt](../../../../wiki/publictxt/PublicTxt.md)'s community features build reputation from transparent contribution history stored in Git. Every annotation, every edit, every curated collection is versioned and attributable. Reputation emerges from the record of what someone has contributed, not from a score assigned by an algorithm. Communities can weight voices according to their own standards - peer review for research communities, editorial judgment for journalism, consensus mechanisms for open collectives.
 
 No central authority decides whose voice matters. The community does.
 

@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/fork-update.md
-mirror_branch: master
-mirror_commit: f16738d34418facac5560ea8bc1425b7e9d66d91
-mirror_blob: 918127c5531474520c7caa462f9907c0aab961d6
-mirror_date: 2026-12-04T20:12:56+02:00
+mirror_branch: refactor/plugin-standard
+mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
+mirror_blob: 4fc5f179458656e14269cb2c6556d89365a2f35e
+mirror_date: 2026-12-12T13:39:41+02:00
 ---
 # Fork update
 
@@ -61,5 +61,5 @@ left and what failed (sticky if any). The updated notes' links are converted.
 
 ## Code
 
-Pure: `src/fork/update.ts`; `isSettled()`, `latestFirst()` in `src/check/check.ts`; `selectedForks()` in `src/check/selection.ts`. Vault:
-`src/fork/update-run.ts` (the actions), `src/fork/compare-run.ts` (the command); **Compare** from the check view is `compareChange()` in `src/compare/run.ts`.
+Pure: `src/core/fork/update.ts`; `isSettled()`, `latestFirst()` in `src/core/check/check.ts`; `selectedForks()` in `src/core/check/selection.ts`. Vault:
+`src/vault/fork/update.ts` (the actions), `src/vault/fork/compare.ts` (the command); **Compare** from the check view is `compareChange()` in `src/vault/compare/compare.ts`.

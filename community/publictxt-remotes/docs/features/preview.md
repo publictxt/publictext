@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/preview.md
-mirror_branch: master
-mirror_commit: dad441e0566a96516bb56f45cb0d6c32c70282fc
-mirror_blob: 28c887ae3ea3e15a2f1e30ad59768818d091fbf9
-mirror_date: 2026-12-04T22:25:05+02:00
+mirror_branch: refactor/plugin-standard
+mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
+mirror_blob: cfe711c3707486eed3034ddf2692ce15311f2786
+mirror_date: 2026-12-12T13:39:41+02:00
 ---
 # Preview
 
@@ -106,5 +106,5 @@ fetched whole: its size isn't known before.
 
 ## Code
 
-Pure: `src/preview/preview.ts`, `src/copy/safe.ts` (shared with copying). Vault: `src/preview/run.ts`. UI: `src/ui/preview-view.ts` on `src/ui/file-view.ts` (shared with the Upstream view), the
-row link in `src/ui/file-rows.ts`. Command: `src/fork/command.ts`.
+Pure: `src/core/preview/preview.ts`, `src/core/copy/safe.ts` (shared with copying). Vault: `src/vault/preview/preview.ts`. UI: `src/ui/preview-view.ts` on `src/ui/file-view.ts` (shared with the Upstream view), the
+row link in `src/ui/file-rows.ts`. Command: `src/ui/pick-source.ts`.

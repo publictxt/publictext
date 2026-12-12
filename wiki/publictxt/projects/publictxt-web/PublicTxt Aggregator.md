@@ -23,7 +23,7 @@ content repos ──git fetch──► Aggregator (followers → in-memory index
 - Parse changed files into index records using the [spec's](../../docs/spec/publictxt-spec.md) Document model: paths, front matter, tags, links and bookmarks.
 - Merge records from many repos by `resource_id`. Shared tags emerge here.
 - Serve queries and live feeds to clients.
-- Commit snapshots in the [Discovery Index](../../spec/discovery-index.md) format.
+- Commit snapshots in the [Discovery Index](discovery-index.md) format.
 - Enforce consent: opt-in, the trust list and opt-out flags.
 
 **Not its job:** hosting or editing user content, or republishing full page bodies (metadata, links and tags only, unless the licence and consent allow more).
@@ -41,7 +41,7 @@ One process per followed repo. Failures stay local. A single writer owns the ind
 | Committer | On a timer, writes a deterministic snapshot and commits it if anything changed | No diff, no commit |
 | API / feeds | Phoenix: query API, live updates, later ActivityPub | After the core works; format-neutral JSON so any client can use it |
 
-Detail and reasoning: [design log](design-log/README.md).
+Detail and reasoning: [design log](../../../../README.md).
 
 ## Sources
 
@@ -54,7 +54,7 @@ Detail and reasoning: [design log](design-log/README.md).
 
 - Inclusion is **opt-in**, or the repo appears on the trust list (already-public repos the operator vouches for).
 - The aggregator honours an **opt-out flag** in the source repo (format: `spec/consent-and-trust.md`, todo) and respects licences.
-- The trust list is published in the index repo, so others can follow the curation ([CuratedCommons](../../projects/CuratedCommons.md) for repos).
+- The trust list is published in the index repo, so others can follow the curation ([CuratedCommons](../CuratedCommons.md) for repos).
 - Transitive following stops after 1–2 hops.
 
 ## Constraints (to quantify)
@@ -65,7 +65,7 @@ Detail and reasoning: [design log](design-log/README.md).
 
 ## Open questions
 
-- [ ] Finalise the [Discovery Index](../../spec/discovery-index.md) format before building the committer.
+- [ ] Finalise the [Discovery Index](discovery-index.md) format before building the committer.
 - [ ] Opt-out flag location and semantics.
 - [ ] Canonical repo URL form (spec §13.2). It's the repo key everywhere.
 - [ ] Multi-author community repos: authorship resolution (front matter → manifest → commit author).

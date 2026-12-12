@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/tags.md
-mirror_branch: feat/update-forks
-mirror_commit: 640fe2b920aa0feb9165c3d76a834760c8411d5f
-mirror_blob: 5d73d70f62c1a003c022f03ab4ede9d537f04c5e
-mirror_date: 2026-11-27T17:44:21+02:00
+mirror_branch: refactor/plugin-standard
+mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
+mirror_blob: 939289fb56fb0e165801e71e2f8ad516a221fa4a
+mirror_date: 2026-12-12T13:39:41+02:00
 ---
 # Tags
 
@@ -138,7 +138,7 @@ Not planned. What the design leaves open:
 
 ## Code
 
-Pure: `src/tags/tags.ts` (text → tags), `filter.ts`, `tag-index.ts` (the file), `tag-indexes.ts`
+Pure: `src/core/tags/tags.ts` (text → tags), `filter.ts`, `tag-index.ts` (the file), `tag-indexes.ts`
 (getting and saving), `follow.ts` (matching changes), `combo.ts` (`follow_tags` lines),
-`src/remote/clone-files.ts`, `cat-file.ts`. Vault: `src/tags/run.ts`. UI:
+`src/core/remote/clone-files.ts`, `cat-file.ts`. Vault: `src/vault/tags/tags.ts`. UI:
 `src/ui/filter-panel.ts`, `keep-focus.ts`.

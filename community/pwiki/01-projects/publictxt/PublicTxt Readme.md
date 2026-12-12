@@ -107,4 +107,4 @@ The directory structure for a Public Text repository is as follows:
 
 ## Contributing
 
-- See [CONTRIBUTING.md](CONTRIBUTING.md) for information on contributing to this project.
+- See [CONTRIBUTING.md](../../../../CONTRIBUTING.md) for information on contributing to this project.

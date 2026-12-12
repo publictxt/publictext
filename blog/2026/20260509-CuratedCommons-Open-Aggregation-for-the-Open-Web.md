@@ -14,9 +14,9 @@ fork_remote: txt
 fork_repo: https://github.com/jaysen/txt
 fork_path: blog/2026/20260509-CuratedCommons-Open-Aggregation-for-the-Open-Web.md
 fork_branch: master
-fork_commit: fc15dd6a0c4d1d50d7ace8cfb9345792a49731b8
-fork_blob: dd2e0d85b9b2ffaf7918357bbe9070039f5e07ea
-fork_date: 2026-12-01T16:11:35+02:00
+fork_commit: 2a1fb4b689c47236c4a71eb1afd5d5c7772d13cd
+fork_blob: dd325e93f1b646ac7b011e1afff60979be600a8e
+fork_date: 2026-12-12T13:42:56+02:00
 ---
 # Curated Commons: Open Aggregation for the Open Web
 

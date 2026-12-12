@@ -10,9 +10,9 @@ fork_remote: txt
 fork_repo: https://github.com/jaysen/txt
 fork_path: wiki/Computer-Science/Languages/Rust.md
 fork_branch: master
-fork_commit: fc15dd6a0c4d1d50d7ace8cfb9345792a49731b8
-fork_blob: f221c65e0875e82e9b0feae431064c5b0c4fc46d
-fork_date: 2026-12-01T16:20:13+02:00
+fork_commit: 2a1fb4b689c47236c4a71eb1afd5d5c7772d13cd
+fork_blob: 911d80705142377a709efcf9671c2922e6395e15
+fork_date: 2026-12-12T13:44:35+02:00
 ---
 Rust is a modern, general-purpose systems programming language designed for high performance, memory safety, and safe concurrency. Originally created by Graydon Hoare in 2006 and later sponsored by Mozilla, it is widely used to build reliable, resource-efficient software without relying on a garbage collector.
 

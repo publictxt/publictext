@@ -9,9 +9,9 @@ fork_remote: txt
 fork_repo: https://github.com/jaysen/txt
 fork_path: wiki/Computer-Science/Software/Social Software/Federated Social Software - Fediverse.md
 fork_branch: master
-fork_commit: 7b95c242b19930703ed48bba02beba6bb0261c61
-fork_blob: 02b2d1c409eb711d882b6a46c73b771e0011dabb
-fork_date: 2026-11-17T21:51:24+02:00
+fork_commit: 2a1fb4b689c47236c4a71eb1afd5d5c7772d13cd
+fork_blob: 6d84059697cbb0e10c5bd205af4422a020205e75
+fork_date: 2026-12-12T13:45:34+02:00
 ---
 The Fediverse (a portmanteau of "federation" and "universe") is a decentralised network of independent social media servers and websites that can talk to one another.
 

@@ -28,7 +28,7 @@ These apply to every component. They take precedence over any feature.
 | Component                                                       | What it is                                                                                                                                 | Status                | Unparks when                                  |
 | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | --------------------- | --------------------------------------------- |
 | [PublicTxt Aggregator](PublicTxt%20Aggregator.md)               | Server that follows many repos, keeps an index and commits it to a public Git repo                                                         | Active (Elixir spike) | —                                             |
-| [PublicTxt Index Repository](PublicTxt%20Index%20Repository.md) | Public Git repo an aggregator (or anyone) publishes: the durable discovery layer. Format: [Discovery Index](../../spec/discovery-index.md) | Draft                 | — (spec before the committer is built)        |
+| [PublicTxt Index Repository](PublicTxt%20Index%20Repository.md) | Public Git repo an aggregator (or anyone) publishes: the durable discovery layer. Format: [Discovery Index](discovery-index.md) | Draft                 | — (spec before the committer is built)        |
 | [PublicTxt Web Client](PublicTxt%20Web%20Client.md)             | Browser UI to read, search, follow, fork and edit                                                                                          | Parked                | Someone who won't use Git wants to contribute |
 | [PublicTxt Web Hosting](PublicTxt%20Web%20Hosting.md)           | Hosted sites (`yoursite.publictext.net`) built on the client and aggregator                                                                | Parked                | The Web Client exists and has users           |
 
@@ -49,15 +49,15 @@ Web Client  ·  PublicTxt-Pages  ·  Obsidian Remotes plugin
 | Capability | Today | Target (Web) |
 | --- | --- | --- |
 | Write and edit pages | Obsidian or any Markdown editor | Web Client editor (parked) |
-| Follow repos; mirror and fork pages | [Obsidian PublicTxt Remotes](../../projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md), one machine | Aggregator follows at scale; clients subscribe |
-| Browse by facets, search | [PublicTxt Facets](../../projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md), [PublicTxt Pages](../../projects/publictxt-pages/PublicTxt%20Pages.md), one repo | Cross-repo search over index repos |
+| Follow repos; mirror and fork pages | [Obsidian PublicTxt Remotes](../obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md), one machine | Aggregator follows at scale; clients subscribe |
+| Browse by facets, search | [PublicTxt Facets](../obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md), [PublicTxt Pages](../publictxt-pages/PublicTxt%20Pages.md), one repo | Cross-repo search over index repos |
 | Publish | PublicTxt-Pages on GitHub Pages | Unchanged; hosting is optional |
 | Discover repos | Word of mouth, manual follow | Index repos plus trust lists, federated between publishers |
 
 ## Glossary
 
 - **Aggregator:** the running service. It follows source repos, builds an in-memory index and commits snapshots to an index repo.
-- **Index repo:** a public Git repo holding an index snapshot in the [Discovery Index](../../spec/discovery-index.md) format. There can be many. It is usable with no aggregator running.
+- **Index repo:** a public Git repo holding an index snapshot in the [Discovery Index](discovery-index.md) format. There can be many. It is usable with no aggregator running.
 - **Node:** network shorthand for one publisher: an index repo plus its trust list (usually maintained by an aggregator).
 - **Follower:** an aggregator process that tracks one source repo.
 - **Content repo:** an ordinary PublicTxt repo under the [spec](../../docs/spec/publictxt-spec.md); the opposite of an index repo.
@@ -68,7 +68,7 @@ Web Client  ·  PublicTxt-Pages  ·  Obsidian Remotes plugin
 
 ## Related
 
-- Specs: [PublicTxt spec](../../docs/spec/publictxt-spec.md) · [Discovery Index](../../spec/discovery-index.md) (draft) · `spec/consent-and-trust.md` (todo)
+- Specs: [PublicTxt spec](../../docs/spec/publictxt-spec.md) · [Discovery Index](discovery-index.md) (draft) · `spec/consent-and-trust.md` (todo)
 - Decisions: [ADR-0003](../../docs/adr/0003-git-is-the-source-of-truth.md) (Git as source of truth / derived data) · ADR-0008 (Obsidian first) · ADR for Elixir aggregator (todo) · ADR for committed index (todo)
-- [Design log](design-log/README.md)
-- Journal: [Learning Elixir by building a Discovery Node](../../../journal/20261126-Learning%20Elixir%20by%20building%20a%20Discovery%20Node%20for%20PublicTxt.md)
+- [Design log](../../../../README.md)
+- Journal: [Learning Elixir by building a Discovery Node](../../../../blog/2026/20261126-Learning%20Elixir%20by%20building%20a%20Discovery%20Node%20for%20PublicTxt.md)

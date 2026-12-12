@@ -8,5 +8,5 @@ mirror_date: 2026-11-27T16:38:39+02:00
 ---
 #publictxt #idea #wiki #obsidian 
 
-- [[How does Obsidian Resolve Duplicated Names]]
+- [How does Obsidian Resolve Duplicated Names](How%20does%20Obsidian%20Resolve%20Duplicated%20Names.md)
 - todo. document here.

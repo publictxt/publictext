@@ -2,7 +2,7 @@
 bookmark: https://github.com/publictxt/publictext
 tags: [publictxt, project, docs]
 ---
-# PublicTxt overview
+# Overview
 
 is an experiment in using Git repositories as an interoperability layer and online storage for public and community knowledge. By using free Git hosting and plain-text Markdown, individuals and communities can share, curate and collaborate on content without a centralised platform or paid infrastructure.
 

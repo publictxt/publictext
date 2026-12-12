@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/wiki/index.md
 mirror_branch: main
-mirror_commit: f4e385c68dcaf94d833aeb0117632dd9a192ce9d
-mirror_blob: af5cdf1cdd8d92eb6472918b604ecaecb7e57e42
-mirror_date: 2026-12-04T19:12:53+02:00
+mirror_commit: 4057d0cfa20a929adfabeec51a3c251cf80eb435
+mirror_blob: b69857c9c971d8930270fc3dfe504b5a931e7d6f
+mirror_date: 2026-12-12T13:38:26+02:00
 ---
 # Map
 
@@ -25,7 +25,8 @@ Hugo never reads the source repo — only what sync writes: `build/content/`, `b
 scripts/sync_content.py     source repo -> build/content: titles, dates,
                             hashtags, source_path, folder notes (`is-folder-index`) -> _index.md, skips (incl. `publish: off`, `params.excludeFolders`, `params.skipFiles`);
                             reads `params.titleFromHeading`; a fork's or a mirror's source_* keys, a follow's `follow_name` and `url` -> `follow_url`;
-                            `in_community` (`params.communityFolder`); links to pages not mirrored -> the original
+                            `in_community` (`params.communityFolder`); links to pages not mirrored -> the original;
+                            backlinks -> `linked_from:` on the linked page
 scripts/sources.py          follows, forks, mirrors and the join: a fork's or a mirror's source, source rating, licence, link to the original;
                             follows' mirror folders
 scripts/licenses.py         a `license:` value (CC SPDX id, URL, text) -> name + URL, for a mirror's licence
@@ -46,6 +47,7 @@ tests/test_golden.py        example/txt through sync vs tests/golden/;
 tests/test_dates.py         the date ladder, which the golden test fixes
 tests/test_title.py         derive_title: the H1 on the first line only; titleFromHeading
 tests/test_folder_index.py  `is-folder-index: true`: a note as its folder's _index.md; links to it rewritten
+tests/test_backlinks.py     `linked_from:`: which links count, how they resolve
 tests/test_exclude.py       params.excludeFolders (whole subtrees) and params.skipFiles, left out of sync
 tests/test_sources.py       sources.py: canonical URLs, follows, the join; what sync writes from it
 tests/test_licenses.py      licenses.resolve: CC ids and URLs, free text
@@ -77,8 +79,10 @@ layouts/404.html
 layouts/_partials/
   head.html             title, description, favicon, Mastodon rel="me", rel="license", stylesheet, nav.js
   sidebar.html          left nav: sections / categories / tag cloud
-  page-meta.html        "This page": a page's meta, in its right column
-  page-timeline.html    below it: a timeline with titles — timelineCollections', or the section's; timelineTags
+  page-meta.html        "This page": a page's meta, in its right column; "Linked from" count
+  page-timeline.html    below it: a timeline with titles — timelineCollections', or the section's
+  linked-pages.html     only reader of `linked_from:` (sync's): the pages linking here (returns them)
+  linked-from.html      "Links to this page", a fold at the foot of a page's content
   breadcrumbs.html      .Ancestors trail
   footer.html           [params.footer] wording; the page's licence link; edit-in-repo link
   license.html          a page's licence: the site's, or a mirror's source's (returns name, url)
@@ -151,7 +155,7 @@ assets/js/facets.js       chip facets from config; include, exclude, match any/a
                           chips; remembered section folds — shared by lists and search
 assets/js/list.js         browse list: state<->URL, facets, paging
 assets/js/timeline.js     the timeline: pages by year/month; picks the date filter, or archive links + titles
-assets/js/page-timeline.js  a page's archive timeline, the page marked; collection chips when shared, timelineTags chips
+assets/js/page-timeline.js  a page's archive timeline, the page marked; collection chips when shared
 assets/js/search.js       Pagefind UI: filters, sort, incremental results
 assets/css/main.css       the whole theme; palette + column widths in :root
 ```

@@ -1,6 +1,6 @@
 # Discovery Index Format: draft notes
 
-**Version:** 0.0.1-notes · **Date:** 2026-11-30 · Companion to the [PublicTxt Format Specification](publictxt-spec.md) 0.1
+**Version:** 0.0.1-notes · **Date:** 2026-11-30 · Companion to the [PublicTxt Format Specification](../../docs/spec/publictxt-spec.md) 0.1
 
 Defines the files in an [Index Repository](../wiki/publictxt/projects/publictxt-web/Index%20Repository.md) so that any aggregator can write one and any client can read and merge several. Markers follow the main spec: **[D]** decided, **[P]** proposed, **[O]** open.
 

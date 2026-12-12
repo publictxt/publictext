@@ -22,7 +22,7 @@ mirror_date: 2026-11-27T16:38:39+02:00
 blazor app, web assembly 
 	- open local folder
 		- txt wiki folder import 
-		- into [[SQLite]] DB -client side
+		- into [SQLite](SQLite.md) DB -client side
 	- server side
 		- connect to external txt
 		- filter pull

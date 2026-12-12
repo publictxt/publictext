@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/check.md
-mirror_branch: master
-mirror_commit: f16738d34418facac5560ea8bc1425b7e9d66d91
-mirror_blob: eb139cff5b7bcc840e5d14bd70befc4650741c5d
-mirror_date: 2026-12-04T20:12:34+02:00
+mirror_branch: refactor/plugin-standard
+mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
+mirror_blob: 09b680f7aadcada4dd3935f3018287cca694bce2
+mirror_date: 2026-12-12T13:39:31+02:00
 ---
 # Check
 
@@ -114,6 +114,6 @@ lists, persist like open folders, and don't count files a later check doesn't li
 
 ## Code
 
-Pure: `src/check/check.ts`, `file-tree.ts`, `selection.ts`, `filter.ts`. Vault: `src/check/run.ts`. UI:
+Pure: `src/core/check/check.ts`, `file-tree.ts`, `selection.ts`, `filter.ts`. Vault: `src/vault/check/check.ts`. UI:
 `src/ui/check-view.ts`, `check-source.ts`, `file-rows.ts`, `source-ui.ts`, `check-actions.ts`,
 `fork-change.ts`, `tree.ts`, `filter-panel.ts`. Preview: [preview.md](preview.md).

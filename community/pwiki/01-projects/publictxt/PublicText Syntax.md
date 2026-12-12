@@ -18,13 +18,13 @@ mirror_date: 2026-11-27T16:38:38+02:00
 - as normal #publictxt 
 
 ## Links
-- as normal [[PublicTxt]]
+- as normal [PublicTxt](../../../../wiki/publictxt/PublicTxt.md)
 
 ## Weighted Links
-- example : [[PublicTxt Weighted Links]]::90
+- example : [PublicTxt Weighted Links](PublicTxt%20Weighted%20Links.md)::90
 
 ## Weighted Attributes 
-- Inspired by [[Obsidian DataView Plugin]]'s tags 
+- Inspired by [Obsidian DataView Plugin](Obsidian%20DataView%20Plugin.md)'s tags 
 	- eg: [idea::90], [difficulty::30] 
 - Weight or strength or number denoted by ::x
 

@@ -100,4 +100,4 @@ GPLv3 - see [LICENSE](LICENSE).
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](../../../../CONTRIBUTING.md).

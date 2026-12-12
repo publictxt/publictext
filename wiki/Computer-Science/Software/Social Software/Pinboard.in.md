@@ -14,9 +14,9 @@ fork_remote: txt
 fork_repo: https://github.com/jaysen/txt
 fork_path: wiki/Computer-Science/Software/Social Software/Pinboard.in.md
 fork_branch: master
-fork_commit: 7b95c242b19930703ed48bba02beba6bb0261c61
-fork_blob: e3598768385199b1c2e073b04b92da3efd065de5
-fork_date: 2026-11-17T21:51:24+02:00
+fork_commit: 2a1fb4b689c47236c4a71eb1afd5d5c7772d13cd
+fork_blob: b19da07a147358b37399db6dadfb6b15c02548c1
+fork_date: 2026-12-12T13:46:19+02:00
 ---
 [Pinboard](https://pinboard.in) is an ad-free, and paid social bookmarking website created by Maciej Cegłowski that launched in July 2009. 
 

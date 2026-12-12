@@ -12,9 +12,9 @@ fork_remote: txt
 fork_repo: https://github.com/jaysen/txt
 fork_path: wiki/Computer-Science/Knowledge-Management/FedWiki.md
 fork_branch: master
-fork_commit: 7b95c242b19930703ed48bba02beba6bb0261c61
-fork_blob: 6ac72088988c33284aa9d580f075acd1498db7a2
-fork_date: 2026-11-17T21:46:37+02:00
+fork_commit: 2a1fb4b689c47236c4a71eb1afd5d5c7772d13cd
+fork_blob: f75f915484fb94a12d659187629c67509e9521b0
+fork_date: 2026-12-12T13:43:59+02:00
 ---
 Federated Wiki (FedWiki) is a decentralized, open-source collaborative knowledge tool created by [Ward Cunningham](../../World/People/Ward%20Cunningham.md) in 2011 that lets individual users host their own separate sites and "fork" pages from one another.
 

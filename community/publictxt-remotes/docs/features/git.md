@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/git.md
-mirror_branch: master
-mirror_commit: 1e8427107def9756b7e5b0855898fb3217db32c7
-mirror_blob: bde77296abc0ea6f21373b160642ca4bb262a422
-mirror_date: 2026-12-04T19:13:19+02:00
+mirror_branch: refactor/plugin-standard
+mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
+mirror_blob: 83f39323fea97c716c72392048f59770f1026c5b
+mirror_date: 2026-12-12T13:39:41+02:00
 ---
 # Git host
 
@@ -58,5 +58,5 @@ the remote for each missing object, one at a time.
 
 ## Code
 
-Pure: `src/remote/host.ts`, `git.ts`, `cat-file.ts`, `clone-files.ts`, `fetch-from.ts`. Node: `src/remote/git-process.ts`. Wiring:
-`src/remote/vault-host.ts`.
+Pure: `src/core/remote/host.ts`, `git.ts`, `cat-file.ts`, `clone-files.ts`, `fetch-from.ts`. Node: `src/vault/remote/git-process.ts`. Wiring:
+`src/vault/remote/vault-host.ts`.

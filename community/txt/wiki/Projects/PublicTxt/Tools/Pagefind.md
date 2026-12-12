@@ -10,6 +10,6 @@ mirror_date: 2026-12-01T16:12:22+02:00
 ---
 #software #dev #compsci #publictxt 
 
-Used by [PublicTxt Pages](../projects/PublicTxt-Pages/PublicTxt%20Pages.md) 
+Used by [PublicTxt Pages](../../../../../../wiki/publictxt/projects/publictxt-pages/PublicTxt%20Pages.md) 
 
 Pagefind for search - Pagefind is a fully static search library that aims to perform well on large sites, while using as little of your users’ bandwidth as possible, and without hosting any infrastructure.

@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/compare.md
-mirror_branch: master
-mirror_commit: dad441e0566a96516bb56f45cb0d6c32c70282fc
-mirror_blob: 6b2a64e2c583f381a0419624845ceb4bf7a9ebdc
-mirror_date: 2026-12-04T22:25:20+02:00
+mirror_branch: refactor/plugin-standard
+mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
+mirror_blob: 40a937bb8f11e840863b157257d338629231794e
+mirror_date: 2026-12-12T13:39:41+02:00
 ---
 # Compare
 
@@ -42,7 +42,10 @@ Rendered safely, with alerts, and cut when too long, as a preview is ([preview.m
 
 A diff as a git client shows one: old and new line numbers, removed lines red and added green, the
 words that changed in them marked stronger, three unchanged lines around each change, longer
-unchanged stretches folded (selecting one shows it). **+12 −3** beside the switch. Text only,
+unchanged stretches folded (selecting one shows it). **+12 −3** beside the switch. **Inline**: one
+column, old and new numbers and a sign. **Side by side**: the old line left, the new right, lines
+removed beside the lines added in their place, a blank where a side has none (`sideBySide()`).
+The layout last chosen is kept (`diffLayout`). Text only,
 never rendered: nothing in it runs or loads. Two comparisons, the first shown first:
 
 - **Upstream changes**: the forked (or mirrored) version to this one. Not offered when the copy is
@@ -70,9 +73,9 @@ Over 2,000,000 characters together (`DIFF_LIMIT`) it isn't diffed: **Source** sh
 
 ## Code
 
-Pure: `src/compare/compare.ts` (what a compare is of, the header's sentences), `src/copy/edited.ts`,
-`src/compare/myers.ts`, `diff.ts` (lines, sliding, folding), `words.ts` (words that changed).
-Vault: `src/compare/run.ts` (opening it, reading what it shows). Its entry points: `compareChange()`
-there (check view), `src/fork/compare-run.ts` (command), `src/ui/preview-view.ts`. Its actions: `src/fork/update-run.ts`,
-`src/mirror/update-run.ts`. UI: `src/ui/upstream-view.ts` (its comparisons) on `src/ui/file-view.ts` (shared with
-the Preview view: the switch, drawing changes), `src/ui/diff-view.ts` (a diff's DOM). `compare/` imports neither `fork/` nor `mirror/`: the view joins them.
+Pure: `src/core/compare/compare.ts` (what a compare is of, the header's sentences), `src/core/copy/edited.ts`,
+`src/core/compare/myers.ts`, `diff.ts` (lines, sliding, folding), `words.ts` (words that changed).
+Vault: `src/vault/compare/compare.ts` (opening it, reading what it shows). Its entry points: `compareChange()`
+there (check view), `src/vault/fork/compare.ts` (command), `src/ui/preview-view.ts`. Its actions: `src/vault/fork/update.ts`,
+`src/vault/mirror/update.ts`. UI: `src/ui/upstream-view.ts` (its comparisons) on `src/ui/file-view.ts` (shared with
+the Preview view: the switch, drawing changes), `src/ui/diff-view.ts` (a diff's DOM, either layout). `compare/` imports neither `fork/` nor `mirror/`: the view joins them.

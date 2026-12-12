@@ -3,9 +3,9 @@ fork_remote: txt
 fork_repo: https://github.com/jaysen/txt
 fork_path: wiki/Computer-Science/Software/Social Software/Del.icio.us.md
 fork_branch: master
-fork_commit: 7b95c242b19930703ed48bba02beba6bb0261c61
-fork_blob: edf27235143c7e4f40da79bfe62c7c5579a19338
-fork_date: 2026-11-17T21:51:24+02:00
+fork_commit: 2a1fb4b689c47236c4a71eb1afd5d5c7772d13cd
+fork_blob: 7087f13cb2ee9624bc644c4735e415d623dac0d8
+fork_date: 2026-12-12T13:45:28+02:00
 ---
 #social-bookmarking #social-software 
 

@@ -10,4 +10,4 @@ mirror_date: 2026-12-01T16:12:22+02:00
 ---
 #dev #compsci #publictxt 
 
-used in [PublicTxt](../PublicTxt.md). See [PublicTxt Pages](../projects/PublicTxt-Pages/PublicTxt%20Pages.md)
+used in [PublicTxt](../../../../../../wiki/publictxt/PublicTxt.md). See [PublicTxt Pages](../../../../../../wiki/publictxt/projects/publictxt-pages/PublicTxt%20Pages.md)

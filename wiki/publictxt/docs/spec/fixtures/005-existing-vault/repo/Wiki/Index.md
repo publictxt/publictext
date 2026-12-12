@@ -1,7 +1,7 @@
 # Index
 
-- [[../Zettels/Concept A|the first concept]]
-- [[Missing Page]]
+- [the first concept](../Zettels/Concept%20A.md)
+- [Missing Page](Missing%20Page.md)
 - [The paper](../Zettels/Sources/paper.md#summary)
 - [Concept A again](../Zettels/Concept%20A.md)
 - ![[../Attachments/diagram.png]]

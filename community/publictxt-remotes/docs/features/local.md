@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/local.md
-mirror_branch: feat/update-forks
-mirror_commit: 640fe2b920aa0feb9165c3d76a834760c8411d5f
-mirror_blob: 02ae6ef95000fd281cfcc3a573a1ca81165f7ac7
-mirror_date: 2026-11-27T17:44:21+02:00
+mirror_branch: refactor/plugin-standard
+mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
+mirror_blob: fbb8a7f61c4b2703e11ea879728f45ff966bcdca
+mirror_date: 2026-12-12T13:39:41+02:00
 ---
 # Local sources and local copies
 
@@ -76,4 +76,4 @@ fetches from.
 
 ## Code
 
-Pure: `src/remote/local-repo.ts`, `snapshot.ts`, `fetch-from.ts`. Vault: `src/snapshot/run.ts`.
+Pure: `src/core/remote/local-repo.ts`, `snapshot.ts`, `fetch-from.ts`. Vault: `src/vault/snapshot/snapshot.ts`.

@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/mirror.md
-mirror_branch: master
-mirror_commit: f16738d34418facac5560ea8bc1425b7e9d66d91
-mirror_blob: 14f10fc814dabbde537ca8bcf26fdacfe6e0662e
-mirror_date: 2026-12-04T20:12:56+02:00
+mirror_branch: refactor/plugin-standard
+mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
+mirror_blob: 16686c4fc180443f3955265bd084dc971bdbee98
+mirror_date: 2026-12-12T13:39:41+02:00
 ---
 # Mirror
 
@@ -101,6 +101,6 @@ listed until removed or forked.
 
 ## Code
 
-Pure: `src/mirror/mirror.ts`, `update.ts`, `src/copy/copy.ts`, `edited.ts`, `attachments.ts`,
-`src/sources/fork-meta.ts`. Vault: `src/mirror/run.ts`, `update-run.ts`, `attachments-run.ts`,
-`src/copy/run.ts`, `src/sources/forks.ts`.
+Pure: `src/core/mirror/mirror.ts`, `update.ts`, `src/core/copy/copy.ts`, `edited.ts`, `attachments.ts`,
+`src/core/sources/fork-meta.ts`. Vault: `src/vault/mirror/mirror.ts`, `update.ts`, `attachments.ts`,
+`src/vault/copy/copy.ts`, `src/vault/sources/forks.ts`.

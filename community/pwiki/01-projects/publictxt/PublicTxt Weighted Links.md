@@ -18,4 +18,4 @@ Weighted Links assign a weight to a connection between two pages.
 - **Meaning**: Forms a weighted edge between the current page and `PageName`.
 
 This enables modelling the strength of relationships directly in the wiki content.
-[[Shaped Weighted Network]]
+[Shaped Weighted Network](Shaped%20Weighted%20Network.md)

@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/lists.md
-mirror_branch: feat/update-forks
-mirror_commit: 640fe2b920aa0feb9165c3d76a834760c8411d5f
-mirror_blob: e7e04e27030934454c73ad32517eaefbc8268292
-mirror_date: 2026-11-27T17:44:21+02:00
+mirror_branch: refactor/plugin-standard
+mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
+mirror_blob: a8d9822ebf1f3d4742e8c95a8dcb6f302146fec6
+mirror_date: 2026-12-12T13:39:41+02:00
 ---
 # Mirror and fork lists
 
@@ -42,4 +42,4 @@ settings.
 
 ## Code
 
-Pure: `src/fork/fork-list.ts`. Vault: `src/fork/fork-lists.ts`.
+Pure: `src/core/fork/fork-list.ts`. Vault: `src/vault/fork/fork-lists.ts`.
