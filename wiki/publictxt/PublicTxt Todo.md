@@ -14,15 +14,16 @@ tags:
 ## [PublicTxt Pages](projects/publictxt-pages/PublicTxt%20Pages.md)
 
 ### Features
-- [ ] Back-links feature
 - [ ] [Subscribe to Tags via RSS](projects/publictxt-pages/Subscribe%20to%20Tags%20via%20RSS.md)
 - [ ] [PublicTxt-Pages Process WikiLinks](PublicTxt-Pages%20Process%20WikiLinks.md)
+- [x] Back-links feature
 - [x] [PublicTxt-Pages Community Facets](PublicTxt-Pages%20Community%20Facets.md)
 - [x] [PublicTxt Content Licensing](PublicTxt%20Content%20Licensing.md) - add License to footer
 - [x] Sticky Tag
 
 ----
 ## [Obsidian Plugins for PublicTxt](projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md)
+- [x] [Obsidian Plugin Standard](Obsidian%20Plugin%20Standard) and a [Obsidian Plugin Template](../Projects/Obsidian%20Plugins/Obsidian%20Plugin%20Template.md)
 - Possible [Obsidian PublicTxt Complete Plugin](projects/obsidian-plugins/Obsidian%20PublicTxt%20Complete%20Plugin.md)
 	- can reuse UI in facets for Remote Check view (possibly)
 
