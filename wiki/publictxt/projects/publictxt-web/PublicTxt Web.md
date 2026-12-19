@@ -41,7 +41,7 @@ Author repos (Obsidian / CLI / Web Client)
 Aggregator ──commit──► Index repo (public Git) ◄──clone── other aggregators, clients, anyone
         │  API / feeds
         ▼
-Web Client  ·  PublicTxt-Pages  ·  Obsidian Remotes plugin
+Web Client  ·  PublicTxt-Pages  ·  Obsidian Markdown Remotes plugin
 ```
 
 ## What exists today vs target
@@ -49,7 +49,7 @@ Web Client  ·  PublicTxt-Pages  ·  Obsidian Remotes plugin
 | Capability | Today | Target (Web) |
 | --- | --- | --- |
 | Write and edit pages | Obsidian or any Markdown editor | Web Client editor (parked) |
-| Follow repos; mirror and fork pages | [Obsidian PublicTxt Remotes](../obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md), one machine | Aggregator follows at scale; clients subscribe |
+| Follow repos; mirror and fork pages | [Obsidian Markdown Remotes](../obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md), one machine | Aggregator follows at scale; clients subscribe |
 | Browse by facets, search | [PublicTxt Facets](../obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md), [PublicTxt Pages](../publictxt-pages/PublicTxt%20Pages.md), one repo | Cross-repo search over index repos |
 | Publish | PublicTxt-Pages on GitHub Pages | Unchanged; hosting is optional |
 | Discover repos | Word of mouth, manual follow | Index repos plus trust lists, federated between publishers |

@@ -10,7 +10,7 @@ fork_date: 2026-12-12T13:55:02+02:00
 #obsidian #dev #plugin #project #list 
 
 ## PublicTxt 
-- [Obsidian PublicTxt Remotes Plugin](../../publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md)
+- [Obsidian Markdown Remotes Plugin](../../publictxt/projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md)
 - [Obsidian PublicTxt Facets Plugin](../../publictxt/projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)
 
 ## stand-alone

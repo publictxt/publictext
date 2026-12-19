@@ -2,6 +2,7 @@
 
 - **Status:** Proposed
 - **Date:** 2026-11-10, recording decisions taken in obsidian-publictxt-remotes
+- **Note:** since renamed **Markdown Remotes** (id `markdown-remotes`, repo publictxt/obsidian-markdown-remotes): built for PublicTxt, it works with any git repo of Markdown, so the name says what it does.
 
 ## Context
 

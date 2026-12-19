@@ -35,7 +35,7 @@ tags:
 	- [ ] [PublicTxt Community Forks](PublicTxt%20Community%20Forks.md)
 
 
-## [Obsidian PublicTxt Remotes Plugin](projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md)
+## [Obsidian Markdown Remotes Plugin](projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md)
 
 ### Fixes
 - [x] [PublicTxt Remotes Convert and Match Links](PublicTxt%20Remotes%20Convert%20and%20Match%20Links.md) - done but needs fixing (?)
@@ -53,7 +53,7 @@ tags:
 - [ ] Check View Update UI/UX
 - [x] Check View - Filter by Forked/Mirrored
 - [x] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)
-- [x] [PublicTxt Remotes Local Copies](projects/obsidian-plugins/publictxt-remotes/PublicTxt%20Remotes%20Local%20Copies.md)
+- [x] [PublicTxt Remotes Local Copies](projects/obsidian-plugins/markdown-remotes/PublicTxt%20Remotes%20Local%20Copies.md)
 - [x] Check view: each remote a collapsible section; show all, scrollable; maybe a folder view
 - [x] Fork update: update forks when changed upstream
 - [x] Forks modal: allow creating a relative folder

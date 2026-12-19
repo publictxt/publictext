@@ -2,13 +2,14 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/README.md
-mirror_branch: master
-mirror_commit: 1e8427107def9756b7e5b0855898fb3217db32c7
-mirror_blob: 4a4af442825e3d7115e7fdcf634b89419a308b8d
-mirror_date: 2026-12-04T19:13:18+02:00
+mirror_branch: rename/markdown-remotes
+mirror_commit: 097db6e6998e3af0aad727717d0d8d0b194930b1
+mirror_blob: fb31da3229e4bcbf475ffba2046cc589204f47b5
+mirror_date: 2026-12-17T11:48:28+02:00
 ---
 # Docs
 
+Design docs for Markdown Remotes: built for PublicTxt, works with any git repo of Markdown.
 Read only what the task needs.
 
 | File | Holds |

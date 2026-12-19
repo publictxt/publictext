@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/tags.md
-mirror_branch: refactor/plugin-standard
-mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
-mirror_blob: 939289fb56fb0e165801e71e2f8ad516a221fa4a
-mirror_date: 2026-12-12T13:39:41+02:00
+mirror_branch: rename/markdown-remotes
+mirror_commit: 097db6e6998e3af0aad727717d0d8d0b194930b1
+mirror_blob: 2511e4c61da86fcef8567108a294a9a9446211af
+mirror_date: 2026-12-17T11:48:28+02:00
 ---
 # Tags
 
@@ -22,7 +22,7 @@ The publictext spec's rules (§7):
   code.
 - **Compared** by `match`: Unicode NFC, then lower case. Kept as written (publictext ADR-0006).
 - **Nested**: `dev` matches `dev` and `dev/app`, included or excluded, as in Obsidian and
-  publictxt-pages. Parents are worked out when filtering, not kept.
+  PublicTxt Pages. Parents are worked out when filtering, not kept.
 
 Obsidian's metadata cache isn't used: it knows only the vault.
 
@@ -31,7 +31,7 @@ Obsidian's metadata cache isn't used: it knows only the vault.
 The tag part of the check view's [filter](check.md#filter), which narrows **What's new** and
 **All files**. Its first use reads the source's tags ("Reading 120 pages…").
 
-- **Chips** as in publictxt-facets: a chip includes or clears its tag, its **✕** excludes or
+- **Chips** as in PublicTxt Facets: a chip includes or clears its tag, its **✕** excludes or
   clears it. **All** / **Any** of the included, once two are; excluded always wins.
 - **Counts** are of pages at head that would pass. Chips are ordered by use, so they stay put;
   the first 20 show, **+n more** the rest, and **Find a tag** narrows them.

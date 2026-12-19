@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/links.md
-mirror_branch: refactor/plugin-standard
-mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
-mirror_blob: 7623f311bbc555596778ce140b7af6e5160ad02d
-mirror_date: 2026-12-12T13:39:41+02:00
+mirror_branch: rename/markdown-remotes
+mirror_commit: 097db6e6998e3af0aad727717d0d8d0b194930b1
+mirror_blob: a115e4a84631aa67f410833e2426322a84e1d521
+mirror_date: 2026-12-17T11:48:28+02:00
 ---
 # Links
 
@@ -13,7 +13,7 @@ Links copied from a source were written for upstream, and any note's may not be 
 writes them. Two things can be done about them, apart or together (**Fix**):
 
 - **Converting** writes them as the vault writes links: wikilinks or Markdown links (**Use
-  [Wikilinks](../../../publictxt-pages/docs/plans/wikilinks.md)**). Markdown links get a relative path to the note, which publictxt-pages needs
+  [[Wikilinks]]**). Markdown links get a relative path to the note, which PublicTxt Pages needs
   for now; wikilinks the shortest.
 - **Matching** points the broken ones at notes of the vault.
 
@@ -70,7 +70,7 @@ meant. A link that works is never touched.
   | Match | **Match links in this note** (`match-links`) | **Match link under cursor** (`match-link-at-cursor`) |
   | Both | **Fix links in this note (convert and match)** (`fix-links`) | **Fix link under cursor (convert and match)** (`fix-link-at-cursor`) |
 
-  Converting goes either way, as **Use [Wikilinks](../../../publictxt-pages/docs/plans/wikilinks.md)** says, and the notice names which. Matching
+  Converting goes either way, as **Use [[Wikilinks]]** says, and the notice names which. Matching
   says how many were matched, and how many have no note of their name. Fixing matches the broken
   links and converts the rest.
 
@@ -83,7 +83,7 @@ and match)** (`fix-mirror-links`) every mirror ([mirror.md](mirror.md)); **Fix l
 and mirror commands don't touch the other kind. A fork for review has its links in a fence, so none.
 
 **Preview first.** Each command looks at every note in turn behind a progress notice, writing
-nothing, and opens what it would do in a tab (`publictxt-link-report`): one line for them all (links
+nothing, and opens what it would do in a tab (`markdown-remotes-link-report`): one line for them all (links
 it would fix, in how many notes, how many by matching; broken links left; notes it would leave),
 then each note with something to say, by path, which opens it in a new tab, beside the preview:
 links it would fix, the broken links no note has the name of, as written, or why it would be left.

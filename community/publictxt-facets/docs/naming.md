@@ -3,9 +3,9 @@ mirror_remote: publictxt-facets
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-facets
 mirror_path: docs/naming.md
 mirror_branch: master
-mirror_commit: 11eb3c44b065e5040c2708e2da5ab5c6d38bd2fe
-mirror_blob: b6afa8d08acb91c9ca68201d9d4da49d1b87aa2d
-mirror_date: 2026-11-25T22:45:16+02:00
+mirror_commit: 2c4a1539994780dc644e9f2fed7559bf17cc7218
+mirror_blob: 2e8bbe1b73bb9def03bf24bcadc5c7f129b88cb2
+mirror_date: 2026-12-18T10:17:09+02:00
 ---
 # PublicTxt Facets — Naming
 
@@ -47,6 +47,35 @@ plugin name. (The archive's "Open PublicTxt search" showed up as
 Command ids are stable API, like the plugin id: released in 1.0.0, so don't rename them. Names are
 only palette text and can change; hotkeys bind to ids. `filter-tag-under-cursor` keeps the id
 it had as "Filter by tag under cursor", renamed before release to need no lint exception.
+
+## Code layout
+
+Layers import only downward: `main.ts` → `commands/` → `ui/` → `vault/` → `core/` + `settings.ts`.
+`core/` and `settings.ts` are pure (`obsidian` as `import type` only); `eslint.config.mts` enforces it.
+
+| Folder or file | What it holds |
+|---|---|
+| `src/main.ts` | Plugin lifecycle: settings, view, ribbon, `registerCommands`; `findView`/`openView` |
+| `src/settings.ts` | Settings types, defaults, `normalizeSettings()`. Pure |
+| `src/commands/index.ts` | `registerCommands()`: each command starts from a note and calls the view |
+| `src/ui/view.ts` | The view: holds the `BrowseState`, saved state, layout, one delegated click handler that maps chips' `data-*` to `browse-state.ts` changes. Takes a `FacetsHost` (settings, index), not the plugin |
+| `src/ui/note-links.ts` | Card titles open their notes (click, Ctrl/Cmd, middle-click), hover preview |
+| `src/ui/bar.ts` | Title filter, sort menu, Compact, Clear: draws and reports, holds no state |
+| `src/ui/filters.ts` | The filter column |
+| `src/ui/results.ts` | Status line, cards in batches, Show more |
+| `src/ui/cards.ts` | The page card |
+| `src/ui/settings-tab.ts` | The settings tab; what rebuilds the index |
+| `src/vault/indexer.ts` | Reads the vault into page records (the Obsidian side of `core/page/`) |
+| `src/vault/vault-index.ts` | `VaultIndex`: the `PageIndex` kept in step with the vault (build, live updates, `onChange`). A child component of the plugin |
+| `src/core/page/` | How a note becomes a page record: `derive.ts` (which files are pages, each field's rule, `derivePage()`), `dates.ts` (the created/updated ladder), `front-matter.ts` (reading YAML values), `plain-text.ts` (Markdown → plain text, summary) |
+| `src/core/page-index.ts` | Page records by path, `sorted()` with cached date keys |
+| `src/core/sort.ts` | The sort vocabulary (`SORTS`), `normaliseSort`/`parseSort` |
+| `src/core/browse-state.ts` | `BrowseState` (and its JSON), facet table (`FACETS`), and every change to it: chip presses, all/any, rating, clear, `startFrom`, `dropUnused` |
+| `src/core/filter.ts` | Filtering and counting pages by a `BrowseState`; the status line |
+| `src/core/cursor-tag.ts` | The tag under the editor cursor |
+| `tests/` | `node:test`, one file per module; `helpers/fake-cache.ts` stands in for `MetadataCache` |
+| `tests/view.test.ts` | Smoke test: the real view in happy-dom, Obsidian stubbed (`helpers/obsidian-stub.ts`), opened through `open()` as Obsidian does. Extend it when the view gains behaviour |
+| `scripts/deploy.mjs` | Build output into the test vault |
 
 ## Code identifiers
 

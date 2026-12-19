@@ -21,7 +21,7 @@ v1 success looks like:
 	- **Follow, then filter.** You follow whole repositories and filter when reading.
 	- **Mirror** the pages you want at hand into `community/`
 	- **Fork with provenance.** A page copied from another repo records where it came from in its own front matter, so you can see when the source changes.
-- **Obsidian compatible** - a PublicTxt repository is an Obsidian vault. [Obsidian PublicTxt Facets](wiki/publictxt/projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) brings the site's browsing into the editor, and [Obsidian PublicTxt Remotes Plugin](wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md)  handles aggregation from other wikis
+- **Obsidian compatible** - a PublicTxt repository is an Obsidian vault. [Obsidian PublicTxt Facets](wiki/publictxt/projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) brings the site's browsing into the editor, and [Obsidian Markdown Remotes Plugin](wiki/publictxt/projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md)  handles aggregation from other wikis
 
 ## Status
 
@@ -31,7 +31,7 @@ v1 success looks like:
 | [Architecture decisions](wiki/publictxt/docs/adr/)                                                                                     | Recorded; several still proposed                                                           |
 | [PublicTxt-Pages](#publictxt-pages): static site                                                                                       | Working: live at [publictxt.github.io/publictext](https://publictxt.github.io/publictext/) |
 | [Obsidian-PublicTxt-Facets](#Obsidian-PublicTxt-Facets): browse a vault by facets                                                      | v1.0 released                                                                              |
-| [Obsidian PublicTxt Remotes](#obsidian-publictxt-remotes): follow repos, fork pages                                                    | v0.5 released                                                                              |
+| [Obsidian Markdown Remotes](#obsidian-markdown-remotes): follow repos, fork pages                                                    | v0.5 released                                                                              |
 | [WikiTool](#wikitool)                                                                                                                  | In progress                                                                                |
 | [PublicTxt.net](#publictxtnet): .NET implementation                                                                                    | In progress                                                                                |
 | [CuratedCommons](#curatedcommons)                                                                                                      | Specification stage                                                                        |
@@ -60,9 +60,9 @@ see [publictxt/publictxt-pages GitHub repo](https://github.com/publictxt/publict
 
 see [publictxt/obsidian-publictxt-facets GitHub repo](https://github.com/publictxt/obsidian-publictxt-facets)
 
-### Obsidian-PublicTxt-Remotes
+### Obsidian-Markdown-Remotes
 
-[Obsidian PublicTxt Remotes](wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md): the pulling half of v1.
+[Obsidian Markdown Remotes](wiki/publictxt/projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md): the pulling half of v1. Built for PublicTxt, and works with any git repo of Markdown.
 
 - Follow whole repos, one note per repo in `follows/`; narrow what's shown by folder (`include`).
 - See what changed since you last looked, by git blob SHA.
@@ -74,7 +74,7 @@ see [publictxt/obsidian-publictxt-facets GitHub repo](https://github.com/publict
 - Desktop only, over the git CLI: any host, your own SSH keys.
 - Decisions: [ADR-0011](wiki/publictxt/docs/adr/0011-obsidian-plugin-follows-with-git-cli.md), [ADR-0012](wiki/publictxt/docs/adr/0012-fork-provenance-in-front-matter.md), [ADR-0014](wiki/publictxt/docs/adr/0014-follows-are-notes.md), [ADR-0015](wiki/publictxt/docs/adr/0015-obsidian-remotes-local-sources-desktop-only.md).
 
-see [publictxt/obsidian-publictxt-remotes GitHub repo](https://github.com/publictxt/obsidian-publictxt-remotes)
+see [publictxt/obsidian-markdown-remotes GitHub repo](https://github.com/publictxt/obsidian-markdown-remotes)
 
 
 ### PublicTxt.net

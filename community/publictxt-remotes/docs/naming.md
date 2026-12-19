@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/naming.md
-mirror_branch: refactor/plugin-standard
-mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
-mirror_blob: f650b8ffb901fafd7712bfe6d87cc8ded37efb1f
-mirror_date: 2026-12-12T13:40:36+02:00
+mirror_branch: rename/markdown-remotes
+mirror_commit: 097db6e6998e3af0aad727717d0d8d0b194930b1
+mirror_blob: d5818d965a09299b63cc18e486e53ad26c6debe8
+mirror_date: 2026-12-17T11:48:28+02:00
 ---
 # Naming
 
@@ -13,9 +13,9 @@ mirror_date: 2026-12-12T13:40:36+02:00
 
 | Thing | Name |
 |---|---|
-| Repo | `publictxt/obsidian-publictxt-remotes` |
-| Plugin `id` / name | `publictxt-remotes` / PublicTxt Remotes |
-| View types | `publictxt-check`, `publictxt-upstream`, `publictxt-preview`, `publictxt-link-report` |
+| Repo | `publictxt/obsidian-markdown-remotes` |
+| Plugin `id` / name | `markdown-remotes` / Markdown Remotes |
+| View types | `markdown-remotes-check`, `markdown-remotes-upstream`, `markdown-remotes-preview`, `markdown-remotes-link-report` |
 | Command ids | `check-sources`, `open-check-view`, `mirror-file`, `stop-mirroring`, `fork-mirror`, `fork-file`, `preview-file`, `compare-fork`, `unwrap-fork`, `convert-links`, `match-links`, `fix-links`, `fix-fork-links`, `fix-mirror-links`, `fix-vault-links`, `convert-link-at-cursor`, `match-link-at-cursor`, `fix-link-at-cursor`, `update-page-lists` |
 
 ## Vocabulary

@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/sources.md
-mirror_branch: refactor/plugin-standard
-mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
-mirror_blob: 6154e4e26bdd1106595ce19b3bd680a9cc90e87f
-mirror_date: 2026-12-12T13:39:41+02:00
+mirror_branch: rename/markdown-remotes
+mirror_commit: 097db6e6998e3af0aad727717d0d8d0b194930b1
+mirror_blob: 82e9fe56752aa021366876d4af658607b3e51195
+mirror_date: 2026-12-17T11:48:28+02:00
 ---
 # Sources and data
 
@@ -14,7 +14,7 @@ mirror_date: 2026-12-12T13:39:41+02:00
 | Field | Default | Meaning |
 |---|---|---|
 | `version` | `1` | Schema version |
-| `communityFolder` | `community` | Holds each source's mirror folder (`''`: vault root). publictxt-pages names the same folder in its own settings, set by hand |
+| `communityFolder` | `community` | Holds each source's mirror folder (`''`: vault root). PublicTxt Pages names the same folder in its own settings, set by hand |
 | `forkFolder` | `''` | Where forks go when not to their source folder (`''`: vault root) |
 | `matchFolders` | `true` | Fork modal opens on **Same folder as in the source** |
 | `listMirrors` / `listForks` | `false` | Keep a mirror / fork list in each follow note ([lists.md](lists.md)) |

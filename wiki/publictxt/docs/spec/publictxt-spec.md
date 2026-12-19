@@ -60,7 +60,7 @@ aliases: aliases.yaml       # optional: this author's tag alias file (§7.4)
 
 ### 3.1 Canonical repo URL
 
-[P] v0, adopted from obsidian-publictxt-remotes, which needs a stable key for follows and forks:
+[P] v0, adopted from obsidian-markdown-remotes, which needs a stable key for follows and forks:
 
 - Form: `https://<host>/<owner>/<repo>`.
 - Lower-case the scheme and host. Owner and repo keep their case: hosts differ on case sensitivity.
@@ -91,7 +91,7 @@ Why I follow it, and what to read there.
 - `include` lists repo-relative folder prefixes ending in `/`, like `ignore`; when absent or empty, the whole repo. It narrows what a reader shows, not what it fetches: the whole repo is still fetched (ADR-0005). It is the first piece of the filter grammar; tag filters stay open (§13).
 - Two follows of one canonical URL: the first by path (byte order) counts; the Reader emits `duplicate-follow` on the others.
 - [P] `rating` is a document's rating (§5) like any other: on a follow, a document about a repo, it is this author's rating of that repo. It is the source rating of every document that came through the follow (§5.4).
-- Readers MUST ignore other keys in a follow: tools keep their own settings there. obsidian-publictxt-remotes keeps `folder`, `list_mirrors` and `list_forks`; they are not facets.
+- Readers MUST ignore other keys in a follow: tools keep their own settings there. obsidian-markdown-remotes keeps `folder`, `list_mirrors` and `list_forks`; they are not facets.
 - Follows are documents like any other: in the collection `follows` (§4.2), and published.
 - [O] Whether the Document model lists follows under `repo` (§13).
 
@@ -265,7 +265,7 @@ Its copy:
 - Views SHOULD tell a mirror from a fork ("from" the source, "forked from" the source), and MAY facet on copy. A document with no copy matches neither value: including one leaves this repo's own documents out, excluding one keeps them. PublicTxt-Pages filters on it as `copy` (`?copy=forked`, `?copy-not=mirrored`).
 - A follow is not a fork, so its own source is this repo, while its `rating` is the source rating of the documents that came through it.
 - A document's own `rating` (§5) and its source rating are separate facets. A fork keeps the `rating` it had in its source repo unless the author changes it; a mirror's `rating` is its source author's.
-- Changing a follow's `rating` rates every document from that repo at once, and renaming a follow moves its forks out of it until their `fork_remote` is updated. This matches how obsidian-publictxt-remotes matches forks to follows.
+- Changing a follow's `rating` rates every document from that repo at once, and renaming a follow moves its forks out of it until their `fork_remote` is updated. This matches how obsidian-markdown-remotes matches forks to follows.
 - The source is not `source_repo`: that key names the repo a document is published from (§13).
 - [O] Ratings from other people: aggregated, weighted or consensus reputation (§13).
 

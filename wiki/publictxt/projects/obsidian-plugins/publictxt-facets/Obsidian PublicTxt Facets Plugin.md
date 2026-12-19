@@ -42,7 +42,7 @@ In the [repository](https://github.com/publictxt/obsidian-publictxt-facets)'s `d
 
 ## Planned
 
-- **Community filters**: source, source rating and copy (forked, mirrored), as on the site (spec §5.4), so pages from [Remotes](../publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md) can be told apart from your own.
+- **Community filters**: source, source rating and copy (forked, mirrored), as on the site (spec §5.4), so pages from [Remotes](../markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md) can be told apart from your own.
 
 ## Links
 

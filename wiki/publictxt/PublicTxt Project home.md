@@ -29,7 +29,7 @@ Start with the [overview](PublicTxt.md).
 - [PublicTxt Pages](projects/publictxt-pages/PublicTxt%20Pages.md) — static site with search and facets
 - [Obsidian Plugins for PublicTxt](projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md)
 	- [Obsidian PublicTxt Facets](projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) — the same browsing inside Obsidian
-	- [Obsidian PublicTxt Remotes](projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md) — follow repos and fork their pages from Obsidian
+	- [Obsidian Markdown Remotes](projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md) — follow repos and fork their pages from Obsidian
 - [PublicTxt.net](projects/PublicTxt.net.md) — .NET libraries and apps
 - [WikiTool](projects/WikiTool.md) — convert and copy between wikis
 - [CuratedCommons](projects/CuratedCommons.md) — curation and social bookmarking on PublicTxt repositories -- in design

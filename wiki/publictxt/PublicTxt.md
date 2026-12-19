@@ -16,7 +16,7 @@ Desktop and web tools sync between local working copies and one or more Git repo
 - **Selective aggregation** - pull chosen content from other repositories into a local aggregate. 
 - **Obsidian compatible** - the repository works well as an Obsidian vault.
 	- [Obsidian PublicTxt Facets](projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) bring faceted browsing (like the website) into the Obsidian editor.
-	- [Obsidian PublicTxt Remotes](projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md) follows repos and forks their pages.
+	- [Obsidian Markdown Remotes](projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md) follows repos and forks their pages.
 
 
 ## Use cases

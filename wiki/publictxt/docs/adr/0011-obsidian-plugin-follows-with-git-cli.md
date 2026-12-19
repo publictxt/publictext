@@ -2,7 +2,7 @@
 
 - **Status:** Proposed
 - **Date:** 2026-11-03, recording the decision taken in obsidian-publictxt
-- **Note:** the plugin is now obsidian-publictxt-remotes (ADR-0015)
+- **Note:** the plugin is now obsidian-publictxt-remotes (ADR-0015), since renamed obsidian-markdown-remotes
 
 ## Context
 

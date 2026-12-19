@@ -11,7 +11,7 @@ updated: 2026-12-04
 ---
 # 20261204-A git-style diff view for PublicTxt Remotes
 
-The [Obsidian PublicTxt Remotes Plugin](../../wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md) lets you follow other people's PublicTxt repos and **fork** pages from them into your own vault. A fork records where it came from in its front matter, so when the original changes, the plugin can tell you.
+The [Obsidian PublicTxt Remotes Plugin](../../wiki/publictxt/projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md) lets you follow other people's PublicTxt repos and **fork** pages from them into your own vault. A fork records where it came from in its front matter, so when the original changes, the plugin can tell you.
 
 Then you have to decide what to do: **Overwrite** your copy with the new version, **Write alongside** it, or **Keep mine**. Until now, the [compare](../../community/publictxt-remotes/docs/features/compare.md) view gave you a line count ("12 lines added, 3 removed since you forked") and upstream's page, rendered. That was enough to know something had changed, but not *what* had changed. You had to read both versions side by side and spot the differences yourself.
 

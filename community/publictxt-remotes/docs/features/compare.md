@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/compare.md
-mirror_branch: refactor/plugin-standard
-mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
-mirror_blob: 40a937bb8f11e840863b157257d338629231794e
-mirror_date: 2026-12-12T13:39:41+02:00
+mirror_branch: master
+mirror_commit: 5b618acf515562263663683267ce02df29a74791
+mirror_blob: 10aa89e5eefd12e9c8b6d6fd0e9ad4b8a6b38191
+mirror_date: 2026-12-18T10:18:11+02:00
 ---
 # Compare
 
@@ -18,9 +18,11 @@ changed, whether the copy is edited, and what to do about it.
 the mirror with **Compare mirror**, at the preview's head) or **Compare this fork with
 upstream** (active note; reads head itself; "Nothing new upstream." only when `fork_blob` is
 head's blob, so a version merely seen is still compared). One layout, whichever way in: the note
-where it is open, or in the current pane, and the **Upstream** view (`publictxt-upstream`),
+where it is open, or in the current pane, and the **Upstream** view (`markdown-remotes-upstream`),
 read-only, in a group to its right; one Upstream pane is reused. Side by side, never two tabs of
 one group: an Upstream pane among the note's tabs moves to its right.
+
+![A mirror beside its upstream file in the Upstream view: one line changed, with Update](../images/mirror-compare-1.png)
 
 The view's header: source, branch, the note, then
 

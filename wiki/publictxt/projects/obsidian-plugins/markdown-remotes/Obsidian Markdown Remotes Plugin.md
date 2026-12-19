@@ -1,17 +1,20 @@
 ---
-bookmark: https://github.com/publictxt/obsidian-publictxt-remotes
+bookmark: https://github.com/publictxt/obsidian-markdown-remotes
 tags:
   - publictxt
   - obsidian
   - plugin
   - docs
 aliases:
-  - Obsidian-PublicTxt-Remotes
+  - Obsidian-Markdown-Remotes
+  - Markdown Remotes
   - Obsidian PublicTxt Remotes
 ---
-**Adds collaborative features to 'connect' [Obsidian.md](../../../../Computer-Science/Software/Obsidian/Obsidian.md) wikis to other PublicTxt Wikis. Should work well with [Obsidian PublicTxt Facets Plugin](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)** 
+**Adds collaborative features to 'connect' [Obsidian.md](../../../../Computer-Science/Software/Obsidian/Obsidian.md) wikis to other PublicTxt wikis, or any git repo of Markdown. Should work well with [Obsidian PublicTxt Facets Plugin](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)**
 
-An Obsidian plugin that follows other people's PublicTxt repos, shows what changed since you last looked, mirrors the pages you want at hand, and forks the ones you want to make your own. It is the pulling half of PublicTxt's aggregate view; [Obsidian PublicTxt Facets](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) is the browsing half.
+An Obsidian plugin that follows other people's Markdown repos, shows what changed since you last looked, mirrors the pages you want at hand, and forks the ones you want to make your own. It is the pulling half of PublicTxt's aggregate view; [Obsidian PublicTxt Facets](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) is the browsing half.
+
+Built for PublicTxt, it works with any git repo of Markdown: the PublicTxt conventions it uses (follow notes, `community/`, `fork_*` and `mirror_*` provenance) are plain front matter and folders. Formerly Obsidian PublicTxt Remotes, renamed to say what it does ([ADR-0015](../../../docs/adr/0015-obsidian-remotes-local-sources-desktop-only.md)).
 
 - **Follow notes**: one note per repo in `follows/`, named for the remote, with its `url`, `branch` and `include` in front matter and why you follow it in the body (spec §3.2).
 - **Check**: per repo, what's new since you last looked, your mirrors that are behind, and your forks whose original changed. By git blob SHA, so it's the same on every host.
@@ -39,14 +42,14 @@ Notes carry their own facts: lists of mirrors and forks are derived by scanning 
 
 ## Documentation
 
-In the [repository](https://github.com/publictxt/obsidian-publictxt-remotes)'s `docs/`, mirrored here under `community/publictxt-remotes/`. Nothing is released; names and ids can change until the first release.
+In the [repository](https://github.com/publictxt/obsidian-markdown-remotes)'s `docs/`, mirrored here under `community/publictxt-remotes/`. Nothing is released; names and ids can change until the first release.
 
 | File | Holds |
 |---|---|
-| [intent.md](https://github.com/publictxt/obsidian-publictxt-remotes/blob/master/docs/intent.md) | Why, the decisions, what's open |
-| [naming.md](https://github.com/publictxt/obsidian-publictxt-remotes/blob/master/docs/naming.md) | Vocabulary, frozen ids, code layout |
-| [features/](https://github.com/publictxt/obsidian-publictxt-remotes/tree/master/docs/features) | One file per feature: sources, check, git, local, mirror, fork, fork update, lists, convert links |
-| [history.md](https://github.com/publictxt/obsidian-publictxt-remotes/blob/master/docs/history.md) | Past names and dropped designs: was `obsidian-publictxt`; clones were in `.remotes/`, mirrors and forks in `remotes/<source>/`; `watch` became mirrors |
+| [intent.md](https://github.com/publictxt/obsidian-markdown-remotes/blob/master/docs/intent.md) | Why, the decisions, what's open |
+| [naming.md](https://github.com/publictxt/obsidian-markdown-remotes/blob/master/docs/naming.md) | Vocabulary, frozen ids, code layout |
+| [features/](https://github.com/publictxt/obsidian-markdown-remotes/tree/master/docs/features) | One file per feature: sources, check, git, local, mirror, fork, fork update, lists, convert links |
+| [history.md](https://github.com/publictxt/obsidian-markdown-remotes/blob/master/docs/history.md) | Past names and dropped designs: was `obsidian-publictxt`; clones were in `.remotes/`, mirrors and forks in `remotes/<source>/`; `watch` became mirrors |
 
 ## Later
 
@@ -57,5 +60,5 @@ In the [repository](https://github.com/publictxt/obsidian-publictxt-remotes)'s `
 
 ## Links
 
-- [Repository](https://github.com/publictxt/obsidian-publictxt-remotes)
+- [Repository](https://github.com/publictxt/obsidian-markdown-remotes)
 - Earlier notes: [PublicTxt Remotes Local Copies](PublicTxt%20Remotes%20Local%20Copies.md)

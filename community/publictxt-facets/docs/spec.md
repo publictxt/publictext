@@ -3,9 +3,9 @@ mirror_remote: publictxt-facets
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-facets
 mirror_path: docs/spec.md
 mirror_branch: master
-mirror_commit: 11eb3c44b065e5040c2708e2da5ab5c6d38bd2fe
-mirror_blob: 013c26efafd69509e3c1c30a6c9df70546242ecb
-mirror_date: 2026-11-25T22:45:16+02:00
+mirror_commit: 2c4a1539994780dc644e9f2fed7559bf17cc7218
+mirror_blob: db098a1b8dbf2d52f5b56ce3165496376a59662a
+mirror_date: 2026-12-18T10:17:25+02:00
 ---
 # PublicTxt Facets — Spec
 
@@ -40,7 +40,7 @@ A **page** is any `.md` file except:
 
 `BrowseState` is the whole view's state: `{ title, facets, rating, sort }`, where `facets`
 holds a `FilterState` (`{ inc, exc, match }`) per chip facet. The chip facets are one table,
-`FACETS` in `src/filter.ts`.
+`FACETS` in `src/core/browse-state.ts`.
 
 - **Title filter**: title contains the text, case-insensitive.
 - **Chip facets** (collection, category, tag): a chip is off, included or excluded. Click the chip
@@ -146,7 +146,7 @@ per line or comma-separated.
 Each slice is usable in the test vault (`test-vaults/txt-cpy`) before the next starts.
 
 1. ✓ Scaffold: names applied, an empty view opens, a deploy script.
-2. ✓ Page records (`src/page/`, with tests), plus a plain list sorted by Newest.
+2. ✓ Page records (`src/core/page/`, with tests), plus a plain list sorted by Newest.
 3. ✓ Cards and compact mode.
 4. ✓ Chip facets: include/exclude, all/any, counts. Title filter.
 5. ✓ Rating and the sort menu.
