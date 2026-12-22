@@ -4,7 +4,7 @@ Parked so they don't leak into the spec or the build plan. Each has a trigger fo
 
 | Idea | Revisit when |
 |---|---|
-| Browser extension: MetaWeb overlay on web pages | Aggregation works across at least three real repos |
+| CuratedCommons browser extension: overlay on web pages | Aggregation works across at least three real repos |
 | Emergent folksonomy from tag co-occurrence | Enough multi-author data exists; it looks broken at 1–3 repos |
 | `community/`: profiles, groups, discussion | A group needs a shared repo (spec §13) |
 | ActivityPub bridge | Someone outside Git wants to follow a repo |

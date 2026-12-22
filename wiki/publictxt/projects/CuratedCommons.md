@@ -31,6 +31,12 @@ A few things fall out of that naturally:
 
 For the actual format, I'm using the W3C Web Annotation standard extended with PublicTxt syntax - plaintext, Git-backed, and it plays nicely with tools people already use, like Obsidian. So a curated commons is about as portable and durable as the content it's annotating.
 
+## In the browser
+
+The natural place to see curation is next to the thing being curated. So a CuratedCommons browser extension is planned for later: open a web page, and it shows the notes and bookmarks about that page from the repos you follow. The notes stay in Git, in their authors' own repos. The extension is just another way to read them.
+
+It's waiting until following works well across several real repos, since an overlay with nobody's notes in it isn't much use. It's in the [Roadmap](../Roadmap.md#later) and [IDEAS.md](../docs/IDEAS.md).
+
 ## Zero-Cost, Open Infrastructure
 
 [Project PublicTxt](../PublicTxt.md)'s whole premise is that the infrastructure shouldn't cost anything, and Curated Commons inherits that directly. Repos sit on free Git hosting - GitHub, GitLab, wherever - no subscription, no API key, nothing gatekeeping who gets to participate. Any community can spin one up for nothing and start publishing their take on the web.

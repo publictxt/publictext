@@ -162,7 +162,7 @@ Deferred until the v1 aggregation-and-publish story works and is used. Each has 
 - **Visibility:** public, semi-public and private content. Private content needs private repos; how they fit into following is undecided.
 - **Community:** profiles, groups, discussion and moderation. (`community/` now holds mirrors of followed repos' pages; where these live is open.)
 - **PublicTxt Web:** follow and browse wikis in your browser, without Obsidian. Web and desktop apps that hide Git, with a local cache for fast search.
-- **MetaWeb:** a browser extension showing Git-stored notes on web pages; W3C Web Annotation export.
+- **CuratedCommons browser extension:** shows Git-stored notes on web pages; W3C Web Annotation export.
 - **ActivityPub federation:** Git commits as public records.
 - **Richer data:** RDF semantic edges, weighted links, a [TerminusDB](https://terminusdb.com/) graph backend, consensus and reputation.
 
