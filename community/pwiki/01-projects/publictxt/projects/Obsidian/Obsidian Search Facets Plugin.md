@@ -15,6 +15,6 @@ mirror_date: 2026-11-27T16:38:39+02:00
 worked on it using Claude Fable - free credits
 - [Obsidian Plugins for PublicTxt](../../../../../../wiki/publictxt/projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md)
 - [PublicTxt](../../../../../../wiki/publictxt/PublicTxt.md)
-- [Obsidian Plugin Development](../../../../../../wiki/publictxt/projects/obsidian-plugins/Obsidian%20Plugin%20Development.md)
+- [Obsidian Plugin Development](../../../../../../wiki/Projects/Obsidian%20Plugins/Obsidian%20Plugin%20Development.md)
 
 Replaced by [Obsidian PublicTxt Facets Plugin](../../../../../../wiki/publictxt/projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)

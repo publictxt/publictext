@@ -14,6 +14,7 @@ tags:
 ## [PublicTxt Pages](projects/publictxt-pages/PublicTxt%20Pages.md)
 
 ### Features
+- [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
 - [ ] [Subscribe to Tags via RSS](projects/publictxt-pages/Subscribe%20to%20Tags%20via%20RSS.md)
 - [ ] [PublicTxt-Pages Process WikiLinks](PublicTxt-Pages%20Process%20WikiLinks.md)
 - [x] Back-links feature
@@ -30,6 +31,7 @@ tags:
 ## [Obsidian PublicTxt Facets Plugin](projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)
 
 ### Features
+- [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
 - [ ] [PublicTxt Facets Community Features](PublicTxt%20Facets%20Community%20Features.md)
 	- [ ] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)
 	- [ ] [PublicTxt Community Forks](PublicTxt%20Community%20Forks.md)
@@ -43,9 +45,16 @@ tags:
 - [x] Upstream font size doesn't match - so harder to compare than required
 
 ### Features
+- [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
+- [ ] Filter by filename 
+- [ ] Fork folder per remote
+- [ ] Option to exclude remote's community folder
+- [ ] Mirror/Fork all pages linked on a page
+- [x] Collapse Check View Sections
 - [x] Proper Diff Compares (?)
 - [x] Preview Remote pages
 - [ ] Fork and Mirrors from local vaults can have [Obsidian](../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault
+	- [ ] this will need [PublicTxt Pages](projects/publictxt-pages/PublicTxt%20Pages.md) ignore rule for this attribute - or we'll publish local folder details to web
 - [ ] Remote Tag features
 	- [x] Tag Filters
 	- [x] Tag Subscriptions

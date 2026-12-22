@@ -6,9 +6,9 @@ mirror_remote: txt
 mirror_repo: https://github.com/jaysen/txt
 mirror_path: wiki/Projects/Obsidian Plugins/Obsidian Search Facets Plugin.md
 mirror_branch: master
-mirror_commit: fc15dd6a0c4d1d50d7ace8cfb9345792a49731b8
-mirror_blob: 7d75e3e409d512517f7dcc87676a38c3ee192184
-mirror_date: 2026-12-01T16:12:22+02:00
+mirror_commit: afcd8103944ae35136fb5cd2cf3de3d9dc95ccfe
+mirror_blob: 1a10996ea8e1a3b55fb2121c2504472db507b72a
+mirror_date: 2026-12-19T19:29:18+02:00
 ---
 #pkm #knowledge-management #dev #project #compsci #publictxt 
 

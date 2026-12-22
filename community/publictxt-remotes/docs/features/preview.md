@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/preview.md
-mirror_branch: refactor/plugin-standard
-mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
-mirror_blob: cfe711c3707486eed3034ddf2692ce15311f2786
-mirror_date: 2026-12-12T13:39:41+02:00
+mirror_branch: feat/collapsible-check-view-sections
+mirror_commit: f7efcdb554a6d13fb136e19073fdcd0c23b8c711
+mirror_blob: 436d29c7712d3bbaff0d0fe35ab9a8c4c37404a1
+mirror_date: 2026-12-22T16:08:28+02:00
 ---
 # Preview
 
@@ -32,7 +32,7 @@ that aren't in the vault don't show, and web images are links ([Safety](#safety)
 ## View
 
 Header: remote name · branch · path, and whether it is mirrored already ("Mirrored at …", ", this
-version" when it is) or forked ("Forked n times", ", the latest from this version"), from the
+version" when it is) or forked ("Forked as …", ", from this version"), from the
 metadata cache. Then:
 
 - **Mirror**, when it isn't mirrored: as **Mirror** in the check view ([mirror.md](mirror.md)), at
@@ -41,12 +41,12 @@ metadata cache. Then:
   version.
 - **Fork**: the fork modal ([fork.md](fork.md)). A mirrored file's mirror moves, as in the check
   view.
-- **Compare**, when the latest fork isn't settled for this version: the compare
+- **Compare**, when the fork isn't settled for this version: the compare
   ([compare.md](compare.md)) of this version with it. As everywhere: the copy
   where it is open, or in this pane, and the Upstream view, showing this same version, in a group
   to its right.
-- **Compare mirror**, when it is mirrored at another version: the same, with the mirror; then the
-  fork's is **Compare fork**.
+- **Compare** for the mirror, when it is mirrored at another version: the same, with the mirror.
+  With both on offer they read **Compare mirror** and **Compare fork**, as on the check view's rows.
 
 None of them asks about content that runs ([copy-safety.md](copy-safety.md)): the alert was on
 screen.

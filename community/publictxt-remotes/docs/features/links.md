@@ -13,7 +13,7 @@ Links copied from a source were written for upstream, and any note's may not be 
 writes them. Two things can be done about them, apart or together (**Fix**):
 
 - **Converting** writes them as the vault writes links: wikilinks or Markdown links (**Use
-  [[Wikilinks]]**). Markdown links get a relative path to the note, which PublicTxt Pages needs
+  [Wikilinks](../../../publictxt-pages/docs/plans/wikilinks.md)**). Markdown links get a relative path to the note, which PublicTxt Pages needs
   for now; wikilinks the shortest.
 - **Matching** points the broken ones at notes of the vault.
 
@@ -70,7 +70,7 @@ meant. A link that works is never touched.
   | Match | **Match links in this note** (`match-links`) | **Match link under cursor** (`match-link-at-cursor`) |
   | Both | **Fix links in this note (convert and match)** (`fix-links`) | **Fix link under cursor (convert and match)** (`fix-link-at-cursor`) |
 
-  Converting goes either way, as **Use [[Wikilinks]]** says, and the notice names which. Matching
+  Converting goes either way, as **Use [Wikilinks](../../../publictxt-pages/docs/plans/wikilinks.md)** says, and the notice names which. Matching
   says how many were matched, and how many have no note of their name. Fixing matches the broken
   links and converts the rest.
 

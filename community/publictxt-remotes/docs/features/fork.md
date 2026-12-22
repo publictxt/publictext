@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/fork.md
-mirror_branch: refactor/plugin-standard
-mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
-mirror_blob: 340893dccbefa8c50306f500aea702ab39c285b5
-mirror_date: 2026-12-12T13:39:41+02:00
+mirror_branch: feat/collapsible-check-view-sections
+mirror_commit: f7efcdb554a6d13fb136e19073fdcd0c23b8c711
+mirror_blob: 0a35a5a4bd9f3265dd54c7dfe0e275be18658038
+mirror_date: 2026-12-22T16:08:28+02:00
 ---
 # Fork
 
@@ -27,11 +27,21 @@ Flat front matter keys, so Properties can show them. Upstream front matter is ke
 | `fork_date` | ISO datetime with offset |
 | `fork_seen` | Upstream blob dealt with without taking it, or `gone`. Absent until then |
 | `fork_review` | `true`: the text is wrapped for review ([copy-safety.md](copy-safety.md#fork-for-review)). Not provenance |
+| `fork_replaced` | A link to the newer fork that replaced this note ([One fork per file](#one-fork-per-file)) |
 
 A note is a fork when `fork_path` and `fork_blob` are valid and it has a valid `fork_remote` or
 `fork_repo`. Writing a fork sets these and removes other `fork_*` and all `mirror_*` keys, so a
 fork of a fork never keeps upstream's provenance. A fork (or mirror) belongs to a source by
 `fork_remote` (case-insensitive), else `fork_repo` (`isFrom()`).
+
+### One fork per file
+
+An upstream file has one fork. A newer one replaces it: **Write alongside**
+([fork-update.md](fork-update.md#actions)), or forking the file again. The replaced note gets
+`fork_replaced: "[[newer]]"`, a link Obsidian keeps up when the newer note moves, and stops being a
+fork: not listed, compared or updated. Its other `fork_*` keys stay, as a record. Deleting
+`fork_replaced` makes it a fork again. Notes sharing a file's keys some other way (**Make a copy**,
+a sync conflict): the latest counts (`theFork()`), the rest are left alone.
 
 ## Ways in
 
@@ -68,13 +78,13 @@ The community folder around the mirror folders is fine.
 
 **One file** also has **Name** (no `.md`): the source name, or the first free `<name> 1`, `2`, …
 with a note saying so. It follows the destination until typed in; then it must be free. Empty,
-`/` or `\` is an error. Earlier forks of the file are named.
+`/` or `\` is an error. An earlier fork of the file is named: the new one replaces it.
 
 **Convert links** and **Match links to existing pages**, applied once the forks are written:
 [links.md](links.md).
 
 **Preview**, redrawn on change: "Goes to `<path>`", or a row per file (`source → vault`, "Name
-taken." when numbered (case-insensitive), "Forked before.", "Its mirror moves."), plus folders
+taken." when numbered (case-insensitive), "Replaces an earlier fork.", "Its mirror moves."), plus folders
 to be made. An error replaces it and disables **Fork** / **Fork all**. Enter forks. Nothing is
 overwritten.
 

@@ -7,11 +7,12 @@ collections: notes
 updated: 2026-10-01
 mirror_remote: txt
 mirror_repo: https://github.com/jaysen/txt
+mirror_source: obsidian://open?vault=txt&file=blog%2F2025%2F20251205-Knowledge-Graphs-as-Commons.md
 mirror_path: blog/2025/20251205-Knowledge-Graphs-as-Commons.md
 mirror_branch: master
-mirror_commit: a66142f6b6bd7cea2716e9f6619ad86534411457
+mirror_commit: afcd8103944ae35136fb5cd2cf3de3d9dc95ccfe
 mirror_blob: d872c17d29b70726b7178a18dec75007b92a037b
-mirror_date: 2026-11-27T16:36:25+02:00
+mirror_date: 2026-12-22T16:35:51+02:00
 ---
 # Knowledge Graphs as Commons
 

@@ -10,11 +10,12 @@ tags:
 web: https://activitypub.rocks/
 fork_remote: txt
 fork_repo: https://github.com/jaysen/txt
+fork_source: obsidian://open?vault=txt&file=wiki%2FComputer-Science%2FActivityPub.md
 fork_path: wiki/Computer-Science/ActivityPub.md
 fork_branch: master
-fork_commit: 7b95c242b19930703ed48bba02beba6bb0261c61
+fork_commit: afcd8103944ae35136fb5cd2cf3de3d9dc95ccfe
 fork_blob: 55486aa36be603e8cdb9700fdf19ed0d191b211e
-fork_date: 2026-11-17T21:51:23+02:00
+fork_date: 2026-12-22T16:48:24+02:00
 ---
 ActivityPub is a decentralized social networking protocol based on the [ActivityStreams 2.0](https://www.w3.org/TR/activitystreams-core/) data format. ActivityPub is an official W3C recommended standard published by the [W3C Social Web Working Group](https://www.w3.org/wiki/Socialwg). It provides a client to server API for creating, updating and deleting content, as well as a federated server to server API for delivering notifications and subscribing to content.
 

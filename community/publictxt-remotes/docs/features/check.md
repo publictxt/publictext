@@ -1,11 +1,12 @@
 ---
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
+mirror_source: obsidian://open?vault=publictxt-remotes&file=docs%2Ffeatures%2Fcheck.md
 mirror_path: docs/features/check.md
-mirror_branch: refactor/plugin-standard
-mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
-mirror_blob: 09b680f7aadcada4dd3935f3018287cca694bce2
-mirror_date: 2026-12-12T13:39:31+02:00
+mirror_branch: feat/local-source-links
+mirror_commit: 626c18d0ae187665a3986e50b878074c9d29fb5e
+mirror_blob: 7878ce21d8da595e0e67942ee34f1d9055dafc76
+mirror_date: 2026-12-22T16:34:14+02:00
 ---
 # Check
 
@@ -19,8 +20,8 @@ Per source, against the tracked branch's head:
    is listed, with the reason.
 3. **Mirrors**: each upstream file with a mirror whose `mirror_blob` isn't head's, or that is
    gone. A file mirrored twice (copied by hand) lists the stale ones.
-4. **Forks**: each upstream file whose **copies** (forks with that `fork_path`) aren't all
-   settled. A copy is **settled** when its `fork_blob` or `fork_seen` is head's blob; for a
+4. **Forks**: each upstream file whose **fork** (the note with that `fork_path`) isn't
+   settled. A fork is **settled** when its `fork_blob` or `fork_seen` is head's blob; for a
    gone file, when `fork_seen` is `gone`.
 
 **Mark as seen** moves `seenCommit` to head. Mirrors and forks are dealt with per file, since
@@ -34,7 +35,8 @@ mirrors**, is not reading the change. Nothing is stored for it; mirroring, updat
 
 Details: a rename is in `include` if either path is. A mirror is listed whatever `include` says,
 until updated, forked or removed. Forks compare with the tracked branch whatever their
-`fork_branch`. Copies are listed latest first: newest `fork_date`, undated last, ties by path.
+`fork_branch`. One fork per file ([fork.md](fork.md#one-fork-per-file)): of copies made by hand,
+the latest counts (`theFork()`: newest `fork_date`, undated last, ties by path).
 A file back after `fork_seen: gone` is listed again if its blob differs from `fork_blob`.
 
 ## Check view
@@ -63,7 +65,9 @@ Under an open header, the error or "nothing new", then actions:
 - **Update selected forks (n)**, when ticked files have forks changed upstream
   ([fork-update.md](fork-update.md#update-selected-forks)).
 
-Then lists:
+Select a list heading to collapse or expand it. Counts stay visible. Each list starts open
+except **Other changes**. The view remembers each choice per source across checks until you
+close the view.
 
 - **What's new**: a folder tree, folders first with file counts, then files with status. A
   folder holding only one folder is joined (`wiki/cs/se`). Folders start open, or closed when
@@ -74,24 +78,26 @@ Then lists:
 - **Mirrors changed upstream**: a row per `mirror_path`, then each stale mirror. Changed: the
   name previews the file at head, **Compare** (the mirror, [compare.md](compare.md)), **Update**.
   Gone: **Remove**, **Fork**.
-- **Forks changed upstream**: a row per `fork_path`, then each copy latest first (the first
-  marked "latest" when several). Changed: the name previews the file at head, **Compare** (latest
-  copy). Gone: **Detach**,
+- **Forks changed upstream**: a row per `fork_path`, then its fork. Changed: the name previews
+  the file at head, **Compare**. Gone: **Detach**,
   **Keep**.
 - **All files (n)**, while browsing: every file at head within `include`, seen or not: the way
   back after **Mark as seen**. Folders start closed. Browsing changes no state and stays on
   across checks.
 
-**File rows** in What's new and All files. Markdown files not removed have a tick box, a name
+**File rows** in What's new, Other changes and All files. Markdown files not removed have a tick box, a name
 that previews the file ([preview.md](preview.md)), and:
 
 | File | Row has |
 |---|---|
 | Not mirrored | **Mirror**, **Fork** |
 | Mirrored | "mirrored" (opens it), **Stop**, **Fork** (moves the mirror) |
+| Mirror behind | Also **Compare** and **Update**, as in **Mirrors changed upstream** |
+| Forked | Also "forked" (opens the fork) |
 | Forked, unsettled | Also **Compare** |
-| Forked, settled | Also "forked" |
 | Up to date | Faded, "up to date" after the name; the rest as above. The list's heading counts them: "What's new (5, 2 up to date)". A closed source's **New** and **Other** leave them out. |
+
+When both comparisons are available on a row, the links read **Compare mirror** and **Compare fork**.
 
 ## Filter
 

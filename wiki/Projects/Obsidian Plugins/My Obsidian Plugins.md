@@ -3,14 +3,15 @@ fork_remote: txt
 fork_repo: https://github.com/jaysen/txt
 fork_path: wiki/Projects/Obsidian Plugins/My Obsidian Plugins.md
 fork_branch: master
-fork_commit: 2a1fb4b689c47236c4a71eb1afd5d5c7772d13cd
-fork_blob: b6c2a5eebb9b40abed369a73463c02f0a7f2bd55
-fork_date: 2026-12-12T13:55:02+02:00
+fork_commit: afcd8103944ae35136fb5cd2cf3de3d9dc95ccfe
+fork_blob: 5b45d69ea0c165402bfccb14affac19418eaf1ea
+fork_date: 2026-12-19T19:24:40+02:00
+fork_replaced: "[[My Obsidian Plugins 1]]"
 ---
 #obsidian #dev #plugin #project #list 
 
 ## PublicTxt 
-- [Obsidian Markdown Remotes Plugin](../../publictxt/projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md)
+- [Obsidian Markdown-Remotes Plugin](../PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown-Remotes%20Plugin.md)
 - [Obsidian PublicTxt Facets Plugin](../../publictxt/projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)
 
 ## stand-alone

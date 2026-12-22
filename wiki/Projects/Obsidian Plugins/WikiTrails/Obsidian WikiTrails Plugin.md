@@ -14,9 +14,9 @@ fork_remote: txt
 fork_repo: https://github.com/jaysen/txt
 fork_path: wiki/Projects/WikiTrails/Obsidian WikiTrails Plugin.md
 fork_branch: master
-fork_commit: 2a1fb4b689c47236c4a71eb1afd5d5c7772d13cd
-fork_blob: 4eb0a8f97a0d6e4fa9981b5f99565a84f08a719c
-fork_date: 2026-12-12T13:55:32+02:00
+fork_commit: afcd8103944ae35136fb5cd2cf3de3d9dc95ccfe
+fork_blob: 15d806ea46c6b442c82c9221b12a2fb382aef580
+fork_date: 2026-12-19T19:30:14+02:00
 ---
 see the [WikiTrails Idea](WikiTrails%20Idea.md)
 repo at https://github.com/jaysen/obsidian-wikitrails
@@ -100,9 +100,9 @@ npm run lint   # ESLint, with Obsidian's rules
 
 ### A GitHub Action lints every commit.
 
-- Why this exists: [docs/idea.md](../../../community/obsidian-wikitrails/docs/idea.md)
-- Design decisions: [docs/design.md](../../../community/obsidian-wikitrails/docs/design.md)
+- Why this exists: [docs/idea.md](../../../../../../community/obsidian-wikitrails/docs/idea.md)
+- Design decisions: [docs/design.md](../../../../community/txt/community/obsidian-wikitrails/docs/design.md)
 - Parked ideas and open questions: [docs/ideas.md](../../../publictxt/docs/IDEAS.md)
-- Plan: [docs/plan.md](../../../community/obsidian-wikitrails/docs/plan.md)
-- Releasing, funding URLs and the template's other notes: [docs/Obsidian-template-readme.md](../../../community/obsidian-wikitrails/docs/Obsidian-template-readme.md)
+- Plan: [docs/plan.md](../../../../../../community/obsidian-wikitrails/docs/plan.md)
+- Releasing, funding URLs and the template's other notes: [docs/Obsidian-template-readme.md](../../../../../../community/obsidian-wikitrails/docs/Obsidian-template-readme.md)
 - Obsidian API: <https://docs.obsidian.md>

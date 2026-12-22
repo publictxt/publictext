@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/intent.md
-mirror_branch: rename/markdown-remotes
-mirror_commit: 097db6e6998e3af0aad727717d0d8d0b194930b1
-mirror_blob: f91014bcb9f4ad23058036fd5552bd63b5971c15
-mirror_date: 2026-12-17T11:48:28+02:00
+mirror_branch: feat/collapsible-check-view-sections
+mirror_commit: f7efcdb554a6d13fb136e19073fdcd0c23b8c711
+mirror_blob: 1baafed7be8ebae14cfcbfb2a02bfb72442a9542
+mirror_date: 2026-12-22T16:08:28+02:00
 ---
 # Intent
 
@@ -60,7 +60,7 @@ make some my own; see when those change upstream.
   commits (**Snapshot**, **make a repo**).
 - **A hosted source can have a local copy**: still one source, since two notes would split its
   copies and show twice on a site.
-- **Updating a fork is a compare, not a merge.** Overwrite, write alongside as a new copy, or
+- **Updating a fork is a compare, not a merge.** Overwrite, write alongside as a new fork (the old note is marked `fork_replaced`), or
   keep mine. `fork_seen` records what was dealt with, so `fork_blob` stays the merge base.
 - **A note's links are written as the vault writes links**: Markdown links by a relative path,
   which PublicTxt Pages needs for now; wikilinks by the shortest. Which note a link is to is

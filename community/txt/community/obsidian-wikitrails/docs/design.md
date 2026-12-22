@@ -11,7 +11,7 @@ mirror_date: 2026-12-18T10:20:57+02:00
 
 Dec 6, 2026 · @Jaysen Naidoo · Status: draft, untested. Keep it simple and let the schema come out of use.
 
-This file holds what has been **decided**. Why the project exists is in [idea.md](idea.md). Parked features, future ideas and open questions are in [ideas.md](ideas.md). What to do next is in [plan.md](plan.md).
+This file holds what has been **decided**. Why the project exists is in [idea.md](idea.md). Parked features, future ideas and open questions are in [ideas.md](../../../../../wiki/publictxt/docs/IDEAS.md). What to do next is in [plan.md](plan.md).
 
 ## What it is
 
@@ -71,7 +71,7 @@ tags: [wiki-trails]
 	- test the examples without a plugin
 ```
 
-The nodes are the seven top-level bullets that start with a link. "Start here…" and the bullets nested under `WikiTrails Idea` are node-context. "the discussion turned to prior art" and "Trails need the same features…" are context-notes, as are the intro (first bullet) and the outro ("what comes next"). `Claude` and `Working with the garage door up` are references: one is in a context-note, the other inside node-context. If `WikiTrails Example` is itself a trail note, that node is a sub-trail (parked in [ideas.md](ideas.md)); until then it's an ordinary node.
+The nodes are the seven top-level bullets that start with a link. "Start here…" and the bullets nested under `WikiTrails Idea` are node-context. "the discussion turned to prior art" and "Trails need the same features…" are context-notes, as are the intro (first bullet) and the outro ("what comes next"). `Claude` and `Working with the garage door up` are references: one is in a context-note, the other inside node-context. If `WikiTrails Example` is itself a trail note, that node is a sub-trail (parked in [ideas.md](../../../../../wiki/publictxt/docs/IDEAS.md)); until then it's an ordinary node.
 
 ### Rejected
 

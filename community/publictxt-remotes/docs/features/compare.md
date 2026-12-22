@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/compare.md
-mirror_branch: master
-mirror_commit: 5b618acf515562263663683267ce02df29a74791
-mirror_blob: 10aa89e5eefd12e9c8b6d6fd0e9ad4b8a6b38191
-mirror_date: 2026-12-18T10:18:11+02:00
+mirror_branch: feat/collapsible-check-view-sections
+mirror_commit: f7efcdb554a6d13fb136e19073fdcd0c23b8c711
+mirror_blob: 7949ccf387c498cf21b159c918443377352b8910
+mirror_date: 2026-12-22T16:08:28+02:00
 ---
 # Compare
 
@@ -14,8 +14,8 @@ changed, whether the copy is edited, and what to do about it.
 
 ## Open
 
-**Compare** (check view: the latest copy, or the mirror under **Mirrors changed upstream**, at the check's head; Preview view: the latest copy, or
-the mirror with **Compare mirror**, at the preview's head) or **Compare this fork with
+**Compare** (check view: the fork, or the mirror under **Mirrors changed upstream**, at the check's head; Preview view: the fork, or
+the mirror, at the preview's head) or **Compare this fork with
 upstream** (active note; reads head itself; "Nothing new upstream." only when `fork_blob` is
 head's blob, so a version merely seen is still compared). One layout, whichever way in: the note
 where it is open, or in the current pane, and the **Upstream** view (`markdown-remotes-upstream`),
