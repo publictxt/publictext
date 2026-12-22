@@ -23,7 +23,8 @@ tags: [publictxt, docs, roadmap]
 
 ## Next
 
-- Polished releases of **Remotes** and **Facets**, working well together, with repo layouts: per-repo definitions of folders, front matter attributes and bookmark format, so differently organised wikis can be followed.
+- Polished releases of **Remotes** and **Facets**, working well together.
+- **Custom schema per repo**: definitions of folders, front matter attributes and bookmark format, so wikis that organise them differently can be followed ([design](docs/schemas/Repo%20Layout%20Schema.md)).
 - **Obsidian Markdown Remotes**: merging forks and proposing changes upstream ([Later](projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md#later)).
 - **Obsidian PublicTxt Facets**: source, source rating and copy filters, so mirrored and forked pages can be told apart while browsing.
 - **PublicTxt-Pages**: `[[wikilinks]]` at sync (on hold), folder pages by any name, tag feeds ([Planned](projects/publictxt-pages/PublicTxt%20Pages.md#planned)).
@@ -33,7 +34,7 @@ tags: [publictxt, docs, roadmap]
 - **PublicTxt Web**: follow and browse wikis in your browser, without Obsidian. Web and desktop apps that hide Git, with a local cache for fast search
 - **Discovery**: [aggregators](projects/publictxt-web/PublicTxt%20Aggregator.md) that follow many repos and publish an index of them as a Git repo; early prototype in progress
 - **Community**: discussion, profiles, groups, moderation; public / semi-public / private content
-- **MetaWeb**: a browser extension showing Git-stored notes about web pages; W3C Web Annotation export
+- **CuratedCommons browser extension**: shows Git-stored notes about web pages; W3C Web Annotation export
 - **ActivityPub federation**: Git commits as public records
 - **Richer data**: RDF semantic edges, [weighted links and attributes](docs/ideas/weighted-links-and-attributes.md), a TerminusDB graph backend, reputation and peer review
 

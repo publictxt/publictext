@@ -87,7 +87,7 @@ generator: publictxt-aggregator/0.1.0
 [P] One line per `resource_id`, sorted by `resource_id`. It merges every indexed document that bookmarks the resource.
 
 ```json
-{"resource_id":"sha256:ab12…","url":"https://example.com/a","seen":[{"repo":"https://github.com/jaysen/notes","path":"metaweb/example.com/a.md","title":"Example A","tags":["reading","dotnet"],"date":"2026-10-13","head":"3f2a9c1…"}],"tags":[{"match":"dotnet","repos":2},{"match":"reading","repos":1}]}
+{"resource_id":"sha256:ab12…","url":"https://example.com/a","seen":[{"repo":"https://github.com/jaysen/notes","path":"bookmarks/sites/example.com/a.md","title":"Example A","tags":["reading","dotnet"],"date":"2026-10-13","head":"3f2a9c1…"}],"tags":[{"match":"dotnet","repos":2},{"match":"reading","repos":1}]}
 ```
 
 - `url` is the normalised URL (the hash input), not each author's raw value.
