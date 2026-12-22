@@ -1,16 +1,10 @@
 # PublicTxt
 
-An experiment in using Git repositories as an interoperability layer and online storage for public and community knowledge. Using free Git hosting and plain-text Markdown, individuals and communities can share, curate and collaborate on content without relying on centralized platforms or paid infrastructure.
+**A federated knowledge commons built on plain text and Git.**
+
+Everyone keeps their own wiki, as Markdown files in their own Git repository. You can publish it as a website, follow other people's, and copy or fork the pages you want, with a record of where they came from. There's no central platform, and free Git hosting is enough to run it.
 
 At its core is a **format specification**: plaintext conventions that any tool can read and write. Tools built on it sync your repository, follow and aggregate other people's repositories, and publish everything to the web as a static site.
-
-## What PublicTxt is, for now
-
-The differentiator is **selective aggregation across many Git-hosted repositories**: following other people's PublicTxt repos and pulling chosen pages into a local view. Plain-text Markdown in Git, published as a static site, is the *substrate*; aggregation is the *value*. Everything else supports that, or is deferred.
-
-v1 success looks like:
-
-> "I can keep my notes and writing in a Git repository, publish them to the web for free via gh-pages or similar, and pull selected pages from other people's PublicTxt repos into a local aggregate view I can browse and search."
 
 ## How it works
 
@@ -22,6 +16,25 @@ v1 success looks like:
 	- **Mirror** the pages you want at hand into `community/`
 	- **Fork with provenance.** A page copied from another repo records where it came from in its own front matter, so you can see when the source changes.
 - **Obsidian compatible** - a PublicTxt repository is an Obsidian vault. [Obsidian PublicTxt Facets](wiki/publictxt/projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) brings the site's browsing into the editor, and [Obsidian Markdown Remotes Plugin](wiki/publictxt/projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md)  handles aggregation from other wikis
+
+## Where things stand
+
+Works today:
+
+- Publishing a Markdown wiki as a searchable site
+- Following, mirroring and forking other repos. For now this is through Obsidian on desktop, in an early-release plugin
+
+Next:
+
+- Polished releases of the two Obsidian plugins, working well together.
+- A custom schema configured per repo, to follow wikis that organise folders and bookmarks differently.
+
+Later:
+
+- PublicTxt Web: follow and browse wikis in your browser, without Obsidian
+- Discovery: find wikis beyond the ones you follow, through [aggregators](wiki/publictxt/projects/publictxt-web/PublicTxt%20Aggregator.md) (discovery nodes) that anyone can run. Each follows many repos and publishes an index of them as a Git repo. Early prototype in progress
+
+The [Roadmap](wiki/publictxt/Roadmap.md) has the detail.
 
 ## Status
 
@@ -36,8 +49,7 @@ v1 success looks like:
 | [PublicTxt.net](#publictxtnet): .NET implementation                                                                                    | In progress                                                                                |
 | [CuratedCommons](#curatedcommons)                                                                                                      | Specification stage                                                                        |
 | `ptx` CLI: validate, publish, follow, aggregate                                                                                        | Planned                                                                                    |
-| Desktop and web apps                                                                                                                   | Deferred ([ADR-0008](wiki/publictxt/docs/adr/0008-obsidian-is-the-editor.md))              |
-| [PublicTxt Web](wiki/publictxt/projects/publictxt-web/PublicTxt%20Web.md)                                                                              | Planned                                                                                    |
+| [PublicTxt Web](wiki/publictxt/projects/publictxt-web/PublicTxt%20Web.md), including desktop apps                                      | Deferred ([ADR-0008](wiki/publictxt/docs/adr/0008-obsidian-is-the-editor.md))              |
 
 ## Components
 
@@ -149,9 +161,9 @@ Deferred until the v1 aggregation-and-publish story works and is used. Each has 
 
 - **Visibility:** public, semi-public and private content. Private content needs private repos; how they fit into following is undecided.
 - **Community:** profiles, groups, discussion and moderation. (`community/` now holds mirrors of followed repos' pages; where these live is open.)
-- **Desktop and web apps** that hide Git, with a local cache for fast search.
+- **PublicTxt Web:** follow and browse wikis in your browser, without Obsidian. Web and desktop apps that hide Git, with a local cache for fast search.
 - **MetaWeb:** a browser extension showing Git-stored notes on web pages; W3C Web Annotation export.
-- **Federation:** ActivityPub; Git commits as public records.
+- **ActivityPub federation:** Git commits as public records.
 - **Richer data:** RDF semantic edges, weighted links, a [TerminusDB](https://terminusdb.com/) graph backend, consensus and reputation.
 
 ## This repository
