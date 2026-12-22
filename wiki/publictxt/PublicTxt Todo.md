@@ -50,10 +50,11 @@ tags:
 - [ ] Fork folder per remote
 - [ ] Option to exclude remote's community folder
 - [ ] Mirror/Fork all pages linked on a page
+- [x] Select all changed Forks/Mirrors 
 - [x] Collapse Check View Sections
 - [x] Proper Diff Compares (?)
 - [x] Preview Remote pages
-- [ ] Fork and Mirrors from local vaults can have [Obsidian](../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault
+- [x] Fork and Mirrors from local vaults can have [Obsidian](../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault
 	- [ ] this will need [PublicTxt Pages](projects/publictxt-pages/PublicTxt%20Pages.md) ignore rule for this attribute - or we'll publish local folder details to web
 - [ ] Remote Tag features
 	- [x] Tag Filters
