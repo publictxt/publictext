@@ -29,7 +29,7 @@ A few things fall out of that naturally:
 - Curation becomes something you can publish and cite in its own right, not a footnote trapped in someone else's app.
 - Anyone can fork a curated collection and build their own interpretation on top, same as forking the underlying work under Creative Commons.
 
-For the actual format, I'm using the W3C Web Annotation standard extended with PublicTxt syntax - plaintext, Git-backed, and it plays nicely with tools people already use, like Obsidian. So a curated commons is about as portable and durable as the content it's annotating.
+For the actual format, I'm using PublicTxt's plain Markdown files - plaintext, Git-backed, and it plays nicely with tools people already use, like Obsidian. Export to the W3C Web Annotation standard could come later. So a curated commons is about as portable and durable as the content it's annotating.
 
 ## In the browser
 
