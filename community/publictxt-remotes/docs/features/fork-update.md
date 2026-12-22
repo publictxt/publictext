@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/fork-update.md
-mirror_branch: feat/collapsible-check-view-sections
-mirror_commit: f7efcdb554a6d13fb136e19073fdcd0c23b8c711
-mirror_blob: e36152c2609784053d853c6b45436f44f188fa87
-mirror_date: 2026-12-22T16:08:28+02:00
+mirror_branch: feat/select-changed-upstream
+mirror_commit: 4005fcce9bef39170c8c4a9efd2bf363ed91d03d
+mirror_blob: 059f0e1e4314e9b334869042c1024263995f0e20
+mirror_date: 2026-12-22T17:05:23+02:00
 ---
 # Fork update
 
@@ -46,9 +46,10 @@ followed, it says so and offers nothing.
 ## Update selected forks
 
 **Update selected forks (n)** in the check view's header: the ticked files with forks changed
-upstream and still at head (`selectedForks()`); n counts those. Gone ones keep **Detach** and
-**Keep**. A folder's tick never ticks a forked file, so each is one the user picked; the
-**Forked** filter narrows the lists to them.
+upstream and still at head (`selectedForks()`), whichever list they were ticked in; n counts
+those. Gone ones keep **Detach** and **Keep**. A folder's tick never ticks a forked file, so each
+is one the user picked: on its row, or with the tick box on **Forks changed upstream**, which
+ticks them all.
 
 The fork of each file (found now, else the check's), unless settled, is judged against its own
 `fork_blob`: not edited, it is overwritten as **Overwrite** does; edited, or can't tell, it is

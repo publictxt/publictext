@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/fork.md
-mirror_branch: feat/collapsible-check-view-sections
-mirror_commit: f7efcdb554a6d13fb136e19073fdcd0c23b8c711
-mirror_blob: 0a35a5a4bd9f3265dd54c7dfe0e275be18658038
-mirror_date: 2026-12-22T16:08:28+02:00
+mirror_branch: feat/select-changed-upstream
+mirror_commit: 4005fcce9bef39170c8c4a9efd2bf363ed91d03d
+mirror_blob: 17d418e95da7510bfea547214df537dd5ccc79d0
+mirror_date: 2026-12-22T17:05:23+02:00
 ---
 # Fork
 
@@ -20,6 +20,7 @@ Flat front matter keys, so Properties can show them. Upstream front matter is ke
 |---|---|
 | `fork_remote` | The source's remote name |
 | `fork_repo` | Canonical repo URL; hosted sources only |
+| `fork_source` | [Obsidian link to the local file](local.md#links-to-local-pages), when **Link to local vault** is on |
 | `fork_path` | Repo-relative path forked |
 | `fork_branch` | Branch forked from |
 | `fork_commit` | Head commit at fork time |

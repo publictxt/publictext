@@ -1,11 +1,12 @@
 ---
 mirror_remote: txt
 mirror_repo: https://github.com/jaysen/txt
+mirror_source: obsidian://open?vault=txt&file=community%2Fobsidian-wikitrails%2Fdocs%2Ffeatures%2FREADME.md
 mirror_path: community/obsidian-wikitrails/docs/features/README.md
 mirror_branch: master
-mirror_commit: 0717f7300d315465c9cf838d4b86692012ff070b
-mirror_blob: d8dbb2a70085250cd639c1460322dde0e3a57008
-mirror_date: 2026-12-18T10:20:57+02:00
+mirror_commit: 9f48d9e6910e980b52ea90167cea50c5fdc78ef0
+mirror_blob: de0204bce7cd4df83f58f79e72bc7c6b1db209e8
+mirror_date: 2026-12-22T16:53:44+02:00
 ---
 # Wiki trails: features
 
@@ -13,10 +14,10 @@ Dec 8, 2026 · What's built, and how it behaves. Decisions are in [design.md](..
 
 | Feature | What it does | Code |
 |---|---|---|
-| [Trail model](trail-model.md) | Reads a trail note into nodes, context-notes and headings, in body order | `src/trail/` |
-| [Walking a trail](walking.md) | Steps through nodes and context-notes, tracks where you are, and when you're off it | `src/trail/walk.ts`, `src/ui/trail-sidebar.ts`, `src/ui/trail-index.ts` |
-| [Timeline sidebar](timeline-sidebar.md) | The sidebar: toolbar, walk buttons, timeline, sections, other trails through the note | `src/ui/` |
-| [Development](development.md) | Tests, fixtures and the test vault | `src/trail/testing/`, `wikitrails-test-vault/` |
+| [Trail model](trail-model.md) | Reads a trail note into nodes, context-notes and headings, in body order | `src/core/` |
+| [Walking a trail](walking.md) | Steps through nodes and context-notes, tracks where you are, and when you're off it | `src/core/walk.ts`, `src/ui/trail-sidebar.ts`, `src/vault/trail-index.ts` |
+| [Timeline sidebar](timeline-sidebar.md) | The sidebar: toolbar, walk buttons, timeline, sections, other trails through the note | `src/ui/`, `src/vault/` |
+| [Development](development.md) | Tests, fixtures and the test vault | `src/core/testing/`, `wikitrails-test-vault/` |
 
 ## Commands
 

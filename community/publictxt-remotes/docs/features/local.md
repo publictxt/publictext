@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/local.md
-mirror_branch: refactor/plugin-standard
-mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
-mirror_blob: fbb8a7f61c4b2703e11ea879728f45ff966bcdca
-mirror_date: 2026-12-12T13:39:41+02:00
+mirror_branch: feat/select-changed-upstream
+mirror_commit: 4005fcce9bef39170c8c4a9efd2bf363ed91d03d
+mirror_blob: 203a2bdf2be01c89709fc6bba380b3c83f3a2506
+mirror_date: 2026-12-22T17:05:23+02:00
 ---
 # Local sources and local copies
 
@@ -57,8 +57,7 @@ leaves changes staged.
 
 A hosted source can also have a working copy here (say, the user's own other vault). Still one
 source: the note is the hosted one's and says nothing of the copy, so key, clone, `fork_repo`
-and `mirror_repo` stay the hosted URL. The copy's folder in `localPaths` only changes where git
-fetches from.
+and `mirror_repo` stay the hosted URL. The copy's folder in `localPaths` can supply both the git fetch location and a link to the local page.
 
 - **Setting it**: **Local path** beside the **Repo URL** in the source form. Must be a working
   repo's top with a remote whose canonical URL is the source's (`hasRemote()`, `copyProblem()`);
@@ -73,6 +72,21 @@ fetches from.
   commit isn't an ancestor of head. The reason says the two likely differ.
 - **Ahead of origin**: a mirror or fork made from an unpushed commit records a commit the host
   lacks until pushed. Not warned of yet.
+
+## Links to local pages
+
+In **Add source** or **Edit source**, enter a **Local path** and enable **Link to local vault**.
+This setting is off by default and saved separately for each source on this computer.
+Turning it off removes the link the next time the plugin rewrites the copy.
+
+With the setting on, creating or updating a mirror or fork writes an [Obsidian URI](https://help.obsidian.md/Extending+Obsidian/Obsidian+URI)
+in `mirror_source` or `fork_source` when the source has a local folder. This includes a hosted
+source with a local copy, even when checking **Remote**. The link opens the working file,
+which may differ from the recorded commit. Existing notes get the link on their next rewrite.
+
+For example, `obsidian://open?vault=My%20Notes&file=wiki%2Fx.md` opens `wiki/x.md` in
+**My Notes**. The repo root must be a vault registered with Obsidian under its folder name.
+The link exposes that name if shared, but leaves out the parent directory.
 
 ## Code
 

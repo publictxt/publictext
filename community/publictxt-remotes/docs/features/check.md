@@ -1,12 +1,11 @@
 ---
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
-mirror_source: obsidian://open?vault=publictxt-remotes&file=docs%2Ffeatures%2Fcheck.md
 mirror_path: docs/features/check.md
-mirror_branch: feat/local-source-links
-mirror_commit: 626c18d0ae187665a3986e50b878074c9d29fb5e
-mirror_blob: 7878ce21d8da595e0e67942ee34f1d9055dafc76
-mirror_date: 2026-12-22T16:34:14+02:00
+mirror_branch: feat/select-changed-upstream
+mirror_commit: 4005fcce9bef39170c8c4a9efd2bf363ed91d03d
+mirror_blob: 37f537e33c56a93890b4fc2d3b00585d7482fc6b
+mirror_date: 2026-12-22T17:05:23+02:00
 ---
 # Check
 
@@ -60,7 +59,8 @@ Under an open header, the error or "nothing new", then actions:
 - **Mark as seen**, when there is something to acknowledge.
 - **Browse all files** / **Hide all files**, always.
 - **Filter** / **Hide filter**, when there are files ([Filter](#filter)).
-- **Update mirrors (n)**, when mirrors changed.
+- **Update mirrors (n)**, when mirrors changed; **Update selected mirrors (n)** in its place
+  while any are ticked (`selectedMirrors()`). Each clears the ticks of the files it settles.
 - **Mirror selected (n)** / **Fork selected (n)**, when files are ticked.
 - **Update selected forks (n)**, when ticked files have forks changed upstream
   ([fork-update.md](fork-update.md#update-selected-forks)).
@@ -75,12 +75,13 @@ close the view.
   With followed tags ([tags.md](tags.md#followed-tags)), only the changes that match; the rest
   are under **Other changes (n)**, closed until opened, with folders of their own. Folded, not
   hidden: **Mark as seen** covers them too.
-- **Mirrors changed upstream**: a row per `mirror_path`, then each stale mirror. Changed: the
-  name previews the file at head, **Compare** (the mirror, [compare.md](compare.md)), **Update**.
-  Gone: **Remove**, **Fork**.
-- **Forks changed upstream**: a row per `fork_path`, then its fork. Changed: the name previews
-  the file at head, **Compare**. Gone: **Detach**,
-  **Keep**.
+- **Mirrors changed upstream**: a row per `mirror_path`, then each stale mirror. Changed: a tick
+  box, the name previews the file at head, **Compare** (the mirror, [compare.md](compare.md)),
+  **Update**. Gone: **Remove**, **Fork**.
+- **Forks changed upstream**: a row per `fork_path`, then its fork. Changed: a tick box, the name
+  previews the file at head, **Compare**. Gone: **Detach**, **Keep**.
+- Both headings have a tick box for every changed row in the list (`updatablePaths()`): ticked,
+  half or clear, as a folder's is.
 - **All files (n)**, while browsing: every file at head within `include`, seen or not: the way
   back after **Mark as seen**. Folders start closed. Browsing changes no state and stays on
   across checks.

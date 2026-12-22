@@ -4,11 +4,12 @@ bookmark:
 aliases:
 mirror_remote: txt
 mirror_repo: https://github.com/jaysen/txt
+mirror_source: obsidian://open?vault=txt&file=wiki%2FProjects%2FObsidian%20Plugins%2FObsidian%20Search%20Facets%20Plugin.md
 mirror_path: wiki/Projects/Obsidian Plugins/Obsidian Search Facets Plugin.md
 mirror_branch: master
-mirror_commit: afcd8103944ae35136fb5cd2cf3de3d9dc95ccfe
-mirror_blob: 1a10996ea8e1a3b55fb2121c2504472db507b72a
-mirror_date: 2026-12-19T19:29:18+02:00
+mirror_commit: 9f48d9e6910e980b52ea90167cea50c5fdc78ef0
+mirror_blob: 7d75e3e409d512517f7dcc87676a38c3ee192184
+mirror_date: 2026-12-22T16:53:44+02:00
 ---
 #pkm #knowledge-management #dev #project #compsci #publictxt 
 

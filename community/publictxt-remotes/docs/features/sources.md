@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/sources.md
-mirror_branch: rename/markdown-remotes
-mirror_commit: 097db6e6998e3af0aad727717d0d8d0b194930b1
-mirror_blob: 82e9fe56752aa021366876d4af658607b3e51195
-mirror_date: 2026-12-17T11:48:28+02:00
+mirror_branch: feat/select-changed-upstream
+mirror_commit: 4005fcce9bef39170c8c4a9efd2bf363ed91d03d
+mirror_blob: effd4f100e36461b4ecfccc8e55dd50529aef619
+mirror_date: 2026-12-22T17:05:23+02:00
 ---
 # Sources and data
 
@@ -21,6 +21,7 @@ mirror_date: 2026-12-17T11:48:28+02:00
 | `clonesFolder` | `.clones` | Holds the clones; never empty |
 | `gitPath` | `git` | The git executable, for when Obsidian lacks the shell's PATH (macOS from Finder) |
 | `localPaths` | `{}` | Remote name → absolute folder: a local source's, or a hosted source's local copy. Never in a note |
+| `sourceLinks` | `{}` | Remote names with **Link to local vault** enabled. Only kept for sources with a local path. |
 | `checkFrom` | `{}` | Remote name → `local` / `remote` for a hosted source with a local copy. Absent: `local`. Kept only for names in `localPaths` |
 | `diffLayout` | `inline` | How the Upstream view lays out **Changes**: `inline` or `split` (**Side by side**), as last chosen there |
 | `state` | `{}` | Source key → cache (below) |

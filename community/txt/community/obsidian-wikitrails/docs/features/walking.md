@@ -1,15 +1,16 @@
 ---
 mirror_remote: txt
 mirror_repo: https://github.com/jaysen/txt
+mirror_source: obsidian://open?vault=txt&file=community%2Fobsidian-wikitrails%2Fdocs%2Ffeatures%2Fwalking.md
 mirror_path: community/obsidian-wikitrails/docs/features/walking.md
 mirror_branch: master
-mirror_commit: 0717f7300d315465c9cf838d4b86692012ff070b
-mirror_blob: 4f67d353c3bfbb61845504ab6dfdcc52a13685df
-mirror_date: 2026-12-18T10:20:57+02:00
+mirror_commit: 9f48d9e6910e980b52ea90167cea50c5fdc78ef0
+mirror_blob: cd1c30fa033ba27993b0f1b0cbddd4139af43e86
+mirror_date: 2026-12-22T16:53:44+02:00
 ---
 # Walking a trail
 
-How the sidebar knows where you are. The rules are pure and unit-tested: steps and positions in `src/trail/walk.ts`, and where the walk is after a note opens or a trail changes in `src/trail/walk-position.ts` (`resolveWalk`). The sidebar view (`src/ui/trail-sidebar.ts`) loads the trails, keeps the state and draws.
+How the sidebar knows where you are. The rules are pure and unit-tested: steps and positions in `src/core/walk.ts`, and where the walk is after a note opens or a trail changes in `src/core/walk-position.ts` (`resolveWalk`). The sidebar view (`src/ui/trail-sidebar.ts`) loads the trails, keeps the state and draws.
 
 ## Walk state
 
@@ -46,7 +47,7 @@ After an edit, or toggling **Show nodes only**, a stored step that no longer poi
 - **A renamed or moved trail** is followed, including when a folder it's in is renamed; **a deleted trail** clears the walk.
 - **A note that stops being a trail** leaves the dropdown and the other-trails list straight away.
 
-Which notes are trails comes from the trail index (`src/ui/trail-index.ts`), the one place that watches the vault for trails. It keeps paths only; trails are read when needed, so a node's link resolving or breaking never leaves a stale copy.
+Which notes are trails comes from the trail index (`src/vault/trail-index.ts`), the one place that watches the vault for trails. It keeps paths only; trails are read when needed, so a node's link resolving or breaking never leaves a stale copy.
 
 "Trails through this note" means trail notes with a resolved link to the note that is also one of their nodes. A link elsewhere in a trail, a reference, doesn't count.
 

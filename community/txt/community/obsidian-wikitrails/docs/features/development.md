@@ -1,11 +1,12 @@
 ---
 mirror_remote: txt
 mirror_repo: https://github.com/jaysen/txt
+mirror_source: obsidian://open?vault=txt&file=community%2Fobsidian-wikitrails%2Fdocs%2Ffeatures%2Fdevelopment.md
 mirror_path: community/obsidian-wikitrails/docs/features/development.md
 mirror_branch: master
-mirror_commit: 0717f7300d315465c9cf838d4b86692012ff070b
-mirror_blob: 8ea8b6117814fc313931cf40f2e2fe18554ff663
-mirror_date: 2026-12-18T10:20:57+02:00
+mirror_commit: 9f48d9e6910e980b52ea90167cea50c5fdc78ef0
+mirror_blob: 4ddae75207fb770ba5c3004fbf33b9b96d1239f4
+mirror_date: 2026-12-22T16:53:44+02:00
 ---
 # Development
 
@@ -31,7 +32,7 @@ Edit the vault freely: the tests don't read it.
 
 ## Tests
 
-Each test sits next to the code it tests, as `name.test.ts` beside `name.ts`. Helpers the tests share (fakes, loaders, fixtures) go in a `testing/` folder; it holds no tests. Tests run without Obsidian, so they cover pure code: `src/trail/` and `src/settings.ts`.
+Each test sits next to the code it tests, as `name.test.ts` beside `name.ts`. Helpers the tests share (fakes, loaders, fixtures) go in a `testing/` folder; it holds no tests. Tests run without Obsidian, so they cover pure code: `src/core/` and `src/settings.ts`.
 
 The trail tests use:
 
