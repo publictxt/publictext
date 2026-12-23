@@ -5,7 +5,6 @@ tags:
   - elixir
   - design
   - web/app
-  - sticky
 ---
 # PublicTxt Aggregator - Elixir Design Log
 ## Context

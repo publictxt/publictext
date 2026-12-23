@@ -25,7 +25,7 @@ Jaysen Naidoo's PublicTxt instance
 - [Free-Software](../wiki/Computer-Science/Free-Software.md)
 - [GoodReads](../wiki/Computer-Science/Software/Social%20Software/GoodReads.md)
 - [Lemmy](../wiki/Computer-Science/Software/Social%20Software/Lemmy.md)
-- [My Obsidian Plugins 1](../wiki/Projects/Obsidian%20Plugins/My%20Obsidian%20Plugins%201.md)
+- [My Obsidian Plugins](../wiki/Projects/Obsidian%20Plugins/My%20Obsidian%20Plugins.md)
 - [Obsidian Git Plugin](../wiki/Computer-Science/Software/Obsidian/Plugins/Obsidian%20Git%20Plugin.md)
 - [Obsidian Plugin Development](../wiki/Projects/Obsidian%20Plugins/Obsidian%20Plugin%20Development.md)
 - [Obsidian Plugin Template](../wiki/Projects/Obsidian%20Plugins/Obsidian%20Plugin%20Template.md)

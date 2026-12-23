@@ -5,6 +5,7 @@ tags:
   - obsidian
   - plugin
   - dev/planned
+  - sticky
 ---
 Should [Obsidian PublicTxt Facets](publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) be able to browse pages in followed repos that haven't been mirrored or forked into the vault?
 

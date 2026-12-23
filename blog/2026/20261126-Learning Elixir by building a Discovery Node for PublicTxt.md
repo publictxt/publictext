@@ -7,7 +7,6 @@ tags:
   - publictxt-web
   - design
   - dev/planned
-  - sticky
   - learning
 rating: "4"
 ---

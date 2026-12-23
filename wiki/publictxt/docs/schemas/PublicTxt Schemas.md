@@ -1,7 +1,11 @@
 ---
 title: PublicTxt Schemas
 created: 2026-12-22
-tags: [publictxt, docs, schemas]
+tags:
+  - publictxt
+  - docs
+  - schemas
+  - sticky
 ---
 # PublicTxt Schemas
 

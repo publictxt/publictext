@@ -3,7 +3,6 @@ aliases:
   - WikiTrails Obsidian Plugin
 tags:
   - idea
-  - sticky
   - obsidian
   - plugin
   - wiki
