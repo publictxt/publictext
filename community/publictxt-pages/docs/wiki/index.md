@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/wiki/index.md
 mirror_branch: main
-mirror_commit: 4057d0cfa20a929adfabeec51a3c251cf80eb435
-mirror_blob: b69857c9c971d8930270fc3dfe504b5a931e7d6f
-mirror_date: 2026-12-12T13:38:26+02:00
+mirror_commit: b3ee28e12f869f0f208789d55b044cfc4d0584fd
+mirror_blob: 46714745d21cf41cc98b42ec764fe180a8bdd705
+mirror_date: 2026-12-23T12:38:01+02:00
 ---
 # Map
 
@@ -152,7 +152,7 @@ assets/js/sorts.js        the sort vocabulary, ?sort= spellings; stickyFirst()
 assets/js/cards.js        the one card renderer (a sticky card's pin); rating filter value; density toggle
 assets/js/page-size.js    lists' page size: the reader's remembered pick, its choices
 assets/js/facets.js       chip facets from config; include, exclude, match any/all; rating
-                          chips; remembered section folds — shared by lists and search
+                          chips; a long facet's "more" and find box; remembered section folds — shared by lists and search
 assets/js/list.js         browse list: state<->URL, facets, paging
 assets/js/timeline.js     the timeline: pages by year/month; picks the date filter, or archive links + titles
 assets/js/page-timeline.js  a page's archive timeline, the page marked; collection chips when shared

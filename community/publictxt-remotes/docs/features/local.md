@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/local.md
-mirror_branch: feat/select-changed-upstream
-mirror_commit: 4005fcce9bef39170c8c4a9efd2bf363ed91d03d
-mirror_blob: 203a2bdf2be01c89709fc6bba380b3c83f3a2506
-mirror_date: 2026-12-22T17:05:23+02:00
+mirror_branch: feat/source-inbox
+mirror_commit: 502f423426fc5bdc3e7c215399f985b9ed224790
+mirror_blob: c1f7d215699affd5339c687193e3d5b46d792ae6
+mirror_date: 2026-12-23T12:38:54+02:00
 ---
 # Local sources and local copies
 
@@ -42,7 +42,7 @@ shows and the source isn't added; adding again finds an empty repo and warns.
 ### Snapshot
 
 **Snapshot** in the check view commits everything changed in the folder; a notice gives the
-outcome, and sources are rechecked if it committed. `snapshot()` refuses (`bad-input`) when:
+outcome, and that source is checked again if it committed. `snapshot()` refuses (`bad-input`) when:
 
 1. The folder isn't the top of a working repo (in a subfolder, `add -A` would stage the
    enclosing repo).
@@ -63,7 +63,7 @@ and `mirror_repo` stay the hosted URL. The copy's folder in `localPaths` can sup
   repo's top with a remote whose canonical URL is the source's (`hasRemote()`, `copyProblem()`);
   never made a repo. The settings row says `local copy: /path`.
 - **Local or remote**: chosen in the check view, saved in `checkFrom`; until chosen, **Local**.
-  **Check now**, mirrors and forks use the current choice.
+  Checks, mirrors and forks use the current choice.
 - **Missing folder is an error**: git's own, naming the folder. The network is never used
   instead; the user selects **Remote**.
 - **Snapshot**: offered while **Local** is chosen. A copy that's no longer a repo is an error,

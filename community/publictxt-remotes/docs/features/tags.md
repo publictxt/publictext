@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/tags.md
-mirror_branch: rename/markdown-remotes
-mirror_commit: 097db6e6998e3af0aad727717d0d8d0b194930b1
-mirror_blob: 2511e4c61da86fcef8567108a294a9a9446211af
-mirror_date: 2026-12-17T11:48:28+02:00
+mirror_branch: feat/source-inbox
+mirror_commit: 502f423426fc5bdc3e7c215399f985b9ed224790
+mirror_blob: a16f5c2d3914398cad1e0650d938e7eb2418cbc4
+mirror_date: 2026-12-23T12:38:55+02:00
 ---
 # Tags
 
@@ -29,7 +29,7 @@ Obsidian's metadata cache isn't used: it knows only the vault.
 ## Filter
 
 The tag part of the check view's [filter](check.md#filter), which narrows **What's new** and
-**All files**. Its first use reads the source's tags ("Reading 120 pages…").
+**All files**. **By tag** shows it; its first use reads the source's tags ("Reading 120 pages…").
 
 - **Chips** as in PublicTxt Facets: a chip includes or clears its tag, its **✕** excludes or
   clears it. **All** / **Any** of the included, once two are; excluded always wins.
@@ -141,4 +141,4 @@ Not planned. What the design leaves open:
 Pure: `src/core/tags/tags.ts` (text → tags), `filter.ts`, `tag-index.ts` (the file), `tag-indexes.ts`
 (getting and saving), `follow.ts` (matching changes), `combo.ts` (`follow_tags` lines),
 `src/core/remote/clone-files.ts`, `cat-file.ts`. Vault: `src/vault/tags/tags.ts`. UI:
-`src/ui/filter-panel.ts`, `keep-focus.ts`.
+`src/ui/check/filter-ui.ts`, `filter-panel.ts`, `keep-focus.ts`.

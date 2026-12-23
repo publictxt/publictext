@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/user/site.md
 mirror_branch: main
-mirror_commit: 4057d0cfa20a929adfabeec51a3c251cf80eb435
-mirror_blob: 64846886a6c99559d092b0278c9942e38c72746b
-mirror_date: 2026-12-12T13:38:12+02:00
+mirror_commit: b3ee28e12f869f0f208789d55b044cfc4d0584fd
+mirror_blob: bdb6a2daa70ee012ab8681df81ec100f3ce5170a
+mirror_date: 2026-12-23T12:37:35+02:00
 ---
 # The published site
 
@@ -70,6 +70,8 @@ in your browser for lists and search; not part of the URL.
 - Click a chip to **include** it; click again to clear.
 - Click its **✕** to **exclude** it (shown on hover, focus, or once set).
 - Several included: **all** (pages with every one) or **any**, via the toggle.
+- More than 20 tags: the rest are behind **+N more**, or press the **magnifier** beside
+  *Tags* and type part of a name to find one. Picked tags stay in view; Esc closes the box.
 - **Rating** chips: one at a time, each meaning "this many stars or more".
 - Each filter group folds; a folded group shows how many values are picked. Folds are
   remembered across lists and search.

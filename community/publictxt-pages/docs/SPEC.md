@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/SPEC.md
 mirror_branch: main
-mirror_commit: 4057d0cfa20a929adfabeec51a3c251cf80eb435
-mirror_blob: ad5103507fc5fd0481f11997724d1f644a10cf32
-mirror_date: 2026-12-12T13:37:30+02:00
+mirror_commit: b3ee28e12f869f0f208789d55b044cfc4d0584fd
+mirror_blob: 9c3c2df582d2e5db092e3576417c2d394b4924e7
+mirror_date: 2026-12-23T12:38:06+02:00
 ---
 # Spec
 
@@ -52,11 +52,12 @@ Items marked **(TBD)** are not built.
   - Sort by Date, Recency, Alphabetical, Rating, Source rating (only where there are forks). Sort by Source/Author (TBD).
   - Community filters: Source, Source rating — see Sources.
   - Filters: Collection, Category, Tag, Rating (`rating:` 1–5, minimum), and Year/month picked from the timeline.
+  - Tags past the first 20 fold behind "more"; a button by the heading opens a box that finds among all of them by part of the name.
   - Compact toggle for one-line cards.
   - Sticky pages (tagged `#sticky`, `stickyTag`) top a list under its default sort and the newest-first date sorts (Newest, Recently updated), with a pin on their cards; other sorts ignore it — oldest-first, title and rating ask a question a pin doesn't answer. Search shows the pin but doesn't sort on it.
 - Search
   - Full-text search via Pagefind.
-  - Same facets and sorts as browse lists, usable without a query. Tags past the first 20 fold behind "more", as in lists. Date ranges (TBD).
+  - Same facets and sorts as browse lists, usable without a query. Tags past the first 20 fold behind "more", with a find box, as in lists. Date ranges (TBD).
 - Breadcrumbs on all pages but home, from folder names.
 - Content licence: `[params.license]` (the site's own, e.g. CC BY-SA) — a footer link and `<link rel="license">` on every page. A mirror shows its source's instead: its own `license:`, else its follow's, else none — never the site's. A fork keeps the site's; per-page licences on own pages (a quoted note) (TBD).
 - Bookmarks

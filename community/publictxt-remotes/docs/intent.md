@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/intent.md
-mirror_branch: feat/collapsible-check-view-sections
-mirror_commit: f7efcdb554a6d13fb136e19073fdcd0c23b8c711
-mirror_blob: 1baafed7be8ebae14cfcbfb2a02bfb72442a9542
-mirror_date: 2026-12-22T16:08:28+02:00
+mirror_branch: feat/source-inbox
+mirror_commit: 54514fe51febe05490709892c3646d7b6358a7e9
+mirror_blob: 5db5ad96295078004533feec0a53b885bba9dcc6
+mirror_date: 2026-12-23T12:53:16+02:00
 ---
 # Intent
 
@@ -82,6 +82,8 @@ make some my own; see when those change upstream.
 
 ## Later
 
+- **Check in context**: a command, **Check this note's source**, from an open mirror, fork or
+  follow note, without going through the check view
 - Merge a fork (`git merge-file` on `fork_blob`)
 - propose changes upstream (converting links back)
 - offer to fork or mirror the notes dangling links name

@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/git.md
-mirror_branch: refactor/plugin-standard
-mirror_commit: 8faaaceba8279d57a41a9f821f63c2b16f5327f7
-mirror_blob: 83f39323fea97c716c72392048f59770f1026c5b
-mirror_date: 2026-12-12T13:39:41+02:00
+mirror_branch: feat/source-inbox
+mirror_commit: 54514fe51febe05490709892c3646d7b6358a7e9
+mirror_blob: 93e038dc74406eabe5071d207d1403c8ab3de1d1
+mirror_date: 2026-12-23T12:53:16+02:00
 ---
 # Git host
 
@@ -35,6 +35,7 @@ re-set before each fetch (`remote set-url`), so a moved folder is followed. No f
 |---|---|
 | (first use) | `clone --bare --filter=blob:none`; `remote.origin.fetch = +refs/heads/*:refs/heads/*` |
 | `head` | No `branch`: `ls-remote --symref origin HEAD` for the default. `fetch --prune` unless the commit is already here; `rev-parse` commit and tree |
+| `peek` | `ls-remote <remote> HEAD`, or `refs/heads/<branch>`: the commit. Needs no clone, so it isn't queued |
 | `tree` | `ls-tree -r -z` of a tree or a commit, blobs only (submodules skipped), at paths that can name a file (`isRepoFilePath()`). Never fetches: one the clone lacks is an error |
 | `changes` | `null` if `base` is unknown or not an ancestor (`cat-file -e`, `merge-base --is-ancestor`); else `diff --name-status -z -M`, paths as `tree`: renamed from a path left out, added; renamed to one, removed |
 | `blob` | `cat-file blob`, fetched on demand |

@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/sources.md
-mirror_branch: feat/select-changed-upstream
-mirror_commit: 4005fcce9bef39170c8c4a9efd2bf363ed91d03d
-mirror_blob: effd4f100e36461b4ecfccc8e55dd50529aef619
-mirror_date: 2026-12-22T17:05:23+02:00
+mirror_branch: feat/source-inbox
+mirror_commit: 502f423426fc5bdc3e7c215399f985b9ed224790
+mirror_blob: 37a7ba8e430f016a78305e46d71018b33697d606
+mirror_date: 2026-12-23T12:38:55+02:00
 ---
 # Sources and data
 
@@ -33,7 +33,7 @@ no backslash, so nothing goes outside the vault. One that isn't takes the defaul
 ### State
 
 A cache per source key; safe to delete (at worst everything shows as new). Dropped for
-sources no longer followed at the next check.
+sources no longer followed at the next check of any source.
 
 | Field | Meaning |
 |---|---|

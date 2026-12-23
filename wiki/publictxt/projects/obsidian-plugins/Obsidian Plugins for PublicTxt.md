@@ -25,6 +25,9 @@ Developing them: [Obsidian Plugin Development](../../../Computer-Science/Softwar
 ## Combined Plugin - Planned
 - [Obsidian PublicTxt Complete Plugin](Obsidian%20PublicTxt%20Complete%20Plugin.md)
 
+## Working together - Proposed
+- [Facets Search across Remotes](Facets%20Search%20across%20Remotes.md): browse followed repos' pages in Facets when Remotes is installed
+
 
 
 ## Community plugins used with PublicTxt

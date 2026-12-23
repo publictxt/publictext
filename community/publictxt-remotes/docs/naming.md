@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/naming.md
-mirror_branch: rename/markdown-remotes
-mirror_commit: 097db6e6998e3af0aad727717d0d8d0b194930b1
-mirror_blob: d5818d965a09299b63cc18e486e53ad26c6debe8
-mirror_date: 2026-12-17T11:48:28+02:00
+mirror_branch: feat/source-inbox
+mirror_commit: 54514fe51febe05490709892c3646d7b6358a7e9
+mirror_blob: b09e80115ab002e5e918a60b94c125e0376171cb
+mirror_date: 2026-12-23T12:53:16+02:00
 ---
 # Naming
 
@@ -16,7 +16,7 @@ mirror_date: 2026-12-17T11:48:28+02:00
 | Repo | `publictxt/obsidian-markdown-remotes` |
 | Plugin `id` / name | `markdown-remotes` / Markdown Remotes |
 | View types | `markdown-remotes-check`, `markdown-remotes-upstream`, `markdown-remotes-preview`, `markdown-remotes-link-report` |
-| Command ids | `check-sources`, `open-check-view`, `mirror-file`, `stop-mirroring`, `fork-mirror`, `fork-file`, `preview-file`, `compare-fork`, `unwrap-fork`, `convert-links`, `match-links`, `fix-links`, `fix-fork-links`, `fix-mirror-links`, `fix-vault-links`, `convert-link-at-cursor`, `match-link-at-cursor`, `fix-link-at-cursor`, `update-page-lists` |
+| Command ids | `open-check-view`, `mirror-file`, `stop-mirroring`, `fork-mirror`, `fork-file`, `preview-file`, `compare-fork`, `unwrap-fork`, `convert-links`, `match-links`, `fix-links`, `fix-fork-links`, `fix-mirror-links`, `fix-vault-links`, `convert-link-at-cursor`, `match-link-at-cursor`, `fix-link-at-cursor`, `update-page-lists` |
 
 ## Vocabulary
 
@@ -47,7 +47,8 @@ mirror_date: 2026-12-17T11:48:28+02:00
 | convert links | Write a note's links in the vault's form: Markdown by a relative path, wikilinks by the shortest |
 | match links | Point broken links at the one note of that name |
 | fix links | Convert and match: broken links matched, the rest converted |
-| check | One pass over the sources: what's new, mirrors, forks |
+| check | One look at a source: what's new, mirrors, forks |
+| peek | Asking where a source's branch is upstream, fetching nothing: new commits or not |
 | tag filter | Included and excluded tags that narrow what's new and all files |
 | tag index | The tags of a commit's Markdown files, kept in the clone |
 | unread | Of a page: not in the tag index, so its tags aren't known |
@@ -69,6 +70,7 @@ has the same subfolder in `core/` and `vault/`; a file in `vault/` is named afte
 | `src/settings.ts` | `data.json`: its schema, defaults, `normalizeData()` |
 | `src/commands/index.ts` | `registerCommands()`: every palette command |
 | `src/ui/` | Views, modals, settings tab, the parts they draw; `dialogs.ts` makes the vault side's `Dialogs`; `pick-source.ts`, picking a source and a file for the commands |
+| `src/ui/check/` | The check view, a file per part ([check.md](features/check.md#code)) |
 | `src/vault/` | The Obsidian side, drawing nothing. `dialogs.ts`: what it asks the user, through the UI; `folder.ts`: vault paths and folders |
 | `src/vault/remote/` | `git-process.ts`, the only Node imports; `vault-host.ts`, the vault's `RemoteHost` and error text |
 | `src/core/` | Pure logic, unit-tested; `validate.ts`, `time.ts` |

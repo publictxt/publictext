@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/preview.md
-mirror_branch: feat/collapsible-check-view-sections
-mirror_commit: f7efcdb554a6d13fb136e19073fdcd0c23b8c711
-mirror_blob: 436d29c7712d3bbaff0d0fe35ab9a8c4c37404a1
-mirror_date: 2026-12-22T16:08:28+02:00
+mirror_branch: feat/source-inbox
+mirror_commit: 502f423426fc5bdc3e7c215399f985b9ed224790
+mirror_blob: a100a221cd652b62f5d0bf25be4ba45c8b52ef77
+mirror_date: 2026-12-23T12:38:54+02:00
 ---
 # Preview
 
@@ -107,4 +107,4 @@ fetched whole: its size isn't known before.
 ## Code
 
 Pure: `src/core/preview/preview.ts`, `src/core/copy/safe.ts` (shared with copying). Vault: `src/vault/preview/preview.ts`. UI: `src/ui/preview-view.ts` on `src/ui/file-view.ts` (shared with the Upstream view), the
-row link in `src/ui/file-rows.ts`. Command: `src/ui/pick-source.ts`.
+row link in `src/ui/check/file-rows.ts`. Command: `src/ui/pick-source.ts`.

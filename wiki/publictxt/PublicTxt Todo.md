@@ -14,6 +14,7 @@ tags:
 ## [PublicTxt Pages](projects/publictxt-pages/PublicTxt%20Pages.md)
 
 ### Features
+- [x] Filter Tags by name
 - [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
 - [ ] [Subscribe to Tags via RSS](projects/publictxt-pages/Subscribe%20to%20Tags%20via%20RSS.md)
 - [ ] [PublicTxt-Pages Process WikiLinks](PublicTxt-Pages%20Process%20WikiLinks.md)
@@ -31,6 +32,7 @@ tags:
 ## [Obsidian PublicTxt Facets Plugin](projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)
 
 ### Features
+- [ ] [Facets Search across Remotes](projects/obsidian-plugins/Facets%20Search%20across%20Remotes.md)
 - [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
 - [ ] [PublicTxt Facets Community Features](PublicTxt%20Facets%20Community%20Features.md)
 	- [ ] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)
@@ -45,8 +47,9 @@ tags:
 - [x] Upstream font size doesn't match - so harder to compare than required
 
 ### Features
+- [x] Check View Update UI/UX
+- [x] Filter by filename . behind a button, with filter by Tag behind a button too
 - [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
-- [ ] Filter by filename 
 - [ ] Fork folder per remote
 - [ ] Option to exclude remote's community folder
 - [ ] Mirror/Fork all pages linked on a page
@@ -60,7 +63,6 @@ tags:
 	- [x] Tag Filters
 	- [x] Tag Subscriptions
 	- [ ] Tag Ratings 
-- [ ] Check View Update UI/UX
 - [x] Check View - Filter by Forked/Mirrored
 - [x] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)
 - [x] [PublicTxt Remotes Local Copies](projects/obsidian-plugins/markdown-remotes/PublicTxt%20Remotes%20Local%20Copies.md)
