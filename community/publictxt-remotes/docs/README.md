@@ -9,7 +9,7 @@ mirror_date: 2026-12-23T20:39:26+02:00
 ---
 # Markdown Remotes docs
 
-New to the plugin? [Install it](../README.md#install-from-git) and [preview your first page](../README.md#preview-your-first-page). To decide between a mirror and a fork, see [Keep a page in your vault](../README.md#keep-a-page-in-your-vault).
+New to the plugin? [Install it](../../../README.md#install-from-git) and [preview your first page](../../../README.md#preview-your-first-page). To decide between a mirror and a fork, see [Keep a page in your vault](../../../README.md#keep-a-page-in-your-vault).
 
 ## Find code for a task
 

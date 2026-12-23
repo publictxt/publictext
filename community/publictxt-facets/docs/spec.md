@@ -3,9 +3,9 @@ mirror_remote: publictxt-facets
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-facets
 mirror_path: docs/spec.md
 mirror_branch: master
-mirror_commit: 2c4a1539994780dc644e9f2fed7559bf17cc7218
-mirror_blob: db098a1b8dbf2d52f5b56ce3165496376a59662a
-mirror_date: 2026-12-18T10:17:25+02:00
+mirror_commit: dbc679384c796c24b987e0854fb7bb1f5f5cdf7a
+mirror_blob: 6cc56c86f162e8a28d0910855b66b6caf9c98245
+mirror_date: 2026-12-23T23:13:01+02:00
 ---
 # PublicTxt Facets — Spec
 
@@ -30,11 +30,26 @@ A **page** is any `.md` file except:
 | `collections` | top-level folder (setting; `page` at root) ∪ front matter `collections` (value or list) ∪ `bookmarks` if there's a bookmark URL. Lower-case, deduped |
 | `categories` | front matter `categories` / `category` (value or list), case-insensitive. With a settings list: only listed values, in the list's spelling. With an empty list: any value, lower-case |
 | `tags` | front matter `tags` and/or inline `#tags` (setting), via Obsidian's metadata cache. Lower-case, no `#`, deduped |
-| `rating` | front matter `rating`, integer 1–5; else unrated |
+| `rating` | front matter `rating`, integer 1–5; else unrated. A follow's page is unrated: its `rating` is its repo's |
 | `created` | front matter `created` (or `date`), else `YYYYMMDD` / `YYYY-MM-DD` in the file name or a `/YYYY/MM/DD/` path, else file ctime |
 | `updated` | front matter `updated` (or `lastmod`), else file mtime; never before `created` |
 | `summary` | first 30 words of the body, without front matter or the title H1 (the first-line H1) |
 | `bookmarks` | front matter `bookmark` / `bookmarks`, `http(s)` URLs only |
+| `source` | for a fork or a mirror: the repo it came from, its rating and which of the two it is (*Sources*); none for the vault's own pages |
+
+## Sources
+
+As on the site (`scripts/sources.py`). The keys are written by PublicTxt Remotes; the plugin only
+reads them.
+
+- A **follow** is a note in `follows/`, at any depth, with a repo `url`, or `local: true` for a repo
+  with no public URL. Its name is its file name; its `rating` is this author's rating of the repo.
+  Names compare without case; the first by path wins a name or a URL. A follow in an excluded
+  folder, or `publish: off`, still names and rates its copies.
+- A **fork** has a `fork_path`, a `fork_blob`, and a `fork_remote` or a `fork_repo` URL. A
+  **mirror** has the same under `mirror_*`; valid fork keys win.
+- A copy's **source** is the follow its remote names or, with no remote, the one with its repo's
+  URL. With no follow, it is that remote or URL, unrated.
 
 ## Filtering
 
@@ -52,6 +67,14 @@ holds a `FilterState` (`{ inc, exc, match }`) per chip facet. The chip facets ar
 - **Rating**: one chip at a time, 5…1 or unrated. A number means "at least this many stars".
   Only the ratings some page has are offered; with no rated pages the group is hidden. It comes
   first in the filter column, as on the site's search page.
+- **Community**: a block of its own after the other filters, which folds (not saved), for chip
+  facets on where pages came from. Each matches any of the included; there is no all/any toggle.
+  - **Source**: a chip per source; the vault's own pages are "this repo".
+  - **Copy**: "forked" and "mirrored". Own pages are neither, so an include leaves them out.
+  - **Source rating**: include only, in any combination, 5…1 or unrated, each exactly that rating.
+    Own pages have none, so any pick leaves them out.
+  - A value every page has isn't offered. Source and Source rating need two values to show, Copy
+    one. With nothing to offer, the block is hidden.
 - All filters combine with AND.
 
 ### Counts
@@ -69,8 +92,11 @@ holds a `FilterState` (`{ inc, exc, match }`) per chip facet. The chip facets ar
 ## Sort
 
 `created` (Newest, default), `created asc` (Oldest), `title` (A→Z), `title desc`, `updated`
-(Recently updated), `updated asc`, `rating` (Top rated), `rating asc`. Unrated pages sort as 2.5.
-Ties go to title A→Z (to path, when sorting by title). The menu is in the bar; Clear returns it
+(Recently updated), `updated asc`, `rating` (Top rated), `rating asc`, `source-rating` (Top rated
+source), `source-rating asc`. Unrated pages, and unrated sources, sort as 2.5. By source rating, the
+vault's own pages count as above any source. The source sorts are offered only where there are
+forks or mirrors.
+Ties go to title A→Z (to path, when sorting by title; to newest first, when by source rating). The menu is in the bar; Clear returns it
 to Newest.
 
 ## View
@@ -81,7 +107,9 @@ to Newest.
 - **Status line**: `N pages — <filters>`.
 - **Filters column**: one group per facet, right of the results. It goes above them when the
   view is narrower than 640px.
-- **Cards**: title, collections, dates, rating, summary, tag chips, bookmark ↗. Compact cards are
+- **Cards**: title, collections, dates, rating, summary, tag chips, bookmark ↗; for a
+  fork or a mirror, "From *source*", which opens the follow's note, with the repo, its rating and the
+  follow's `description:` as its tooltip. Compact cards are
   one line: title, date, stars.
 - **Opening**: a card's title opens the note. Ctrl/Cmd-click opens it in a new tab, and hovering
   shows Page Preview.
@@ -93,7 +121,8 @@ to Newest.
   shows its chip (count 0), so it can be cleared.
 - **Live updates**: note create, change, rename and delete update the results. Each path waits
   300 ms after its last event, then is re-read, or dropped when it's no longer a page (deleted,
-  moved into an excluded folder, `publish: off`). Folders go by prefix. The view re-runs once per
+  moved into an excluded folder, `publish: off`). Folders go by prefix. A change in `follows/`
+  looks every copy's source up again. The view re-runs once per
   burst and keeps as many cards shown as before, and its scroll position.
 - **Rebuilds** read every page and swap the new index in whole; the old one stays on screen
   meanwhile. A newer rebuild stops an older one.
@@ -131,8 +160,8 @@ to Newest.
 The tab is declared (`getSettingDefinitions`, Obsidian 1.13+), so its settings appear in
 Obsidian's settings search. Every change goes through `normalizeSettings`, as `data.json` does.
 **Use categories** off: pages carry no categories, so the category facet is gone. **Use ratings**
-off: every page is unrated, so the rating group, card stars and the two rating sorts are gone.
-The view drops a saved filter or sort for either, so nothing hidden narrows the results.
+off: every page and source is unrated, so the rating and source rating groups, card stars and the
+four rating sorts are gone. The view drops a saved filter or sort for either, so nothing hidden narrows the results.
 
 **Use first top level heading as title** off: a page with no `title:` takes its file name, and its
 first-line H1 stays in the summary.

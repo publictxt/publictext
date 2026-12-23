@@ -9,7 +9,7 @@ mirror_date: 2026-12-23T20:39:26+02:00
 ---
 # Check
 
-Open the check view to [check a source](#sources), [browse its files](#an-open-source) or [filter the list](#filter). For a first walkthrough, see [Preview your first page](../../README.md#preview-your-first-page).
+Open the check view to [check a source](#sources), [browse its files](#an-open-source) or [filter the list](#filter). For a first walkthrough, see [Preview your first page](../../../../README.md#preview-your-first-page).
 
 | To find out… | Select |
 |---|---|

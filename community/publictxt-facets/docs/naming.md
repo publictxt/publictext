@@ -3,9 +3,9 @@ mirror_remote: publictxt-facets
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-facets
 mirror_path: docs/naming.md
 mirror_branch: master
-mirror_commit: 2c4a1539994780dc644e9f2fed7559bf17cc7218
-mirror_blob: 2e8bbe1b73bb9def03bf24bcadc5c7f129b88cb2
-mirror_date: 2026-12-18T10:17:09+02:00
+mirror_commit: dbc679384c796c24b987e0854fb7bb1f5f5cdf7a
+mirror_blob: 53c88819043c16b27397343f5b02bd0b160df43f
+mirror_date: 2026-12-23T23:13:01+02:00
 ---
 # PublicTxt Facets — Naming
 
@@ -67,9 +67,9 @@ Layers import only downward: `main.ts` → `commands/` → `ui/` → `vault/` �
 | `src/ui/settings-tab.ts` | The settings tab; what rebuilds the index |
 | `src/vault/indexer.ts` | Reads the vault into page records (the Obsidian side of `core/page/`) |
 | `src/vault/vault-index.ts` | `VaultIndex`: the `PageIndex` kept in step with the vault (build, live updates, `onChange`). A child component of the plugin |
-| `src/core/page/` | How a note becomes a page record: `derive.ts` (which files are pages, each field's rule, `derivePage()`), `dates.ts` (the created/updated ladder), `front-matter.ts` (reading YAML values), `plain-text.ts` (Markdown → plain text, summary) |
-| `src/core/page-index.ts` | Page records by path, `sorted()` with cached date keys |
-| `src/core/sort.ts` | The sort vocabulary (`SORTS`), `normaliseSort`/`parseSort` |
+| `src/core/page/` | How a note becomes a page record: `derive.ts` (which files are pages, each field's rule, `derivePage()`), `dates.ts` (the created/updated ladder), `front-matter.ts` (reading YAML values), `plain-text.ts` (Markdown → plain text, summary), `source.ts` (follows, and a fork's or a mirror's source) |
+| `src/core/page-index.ts` | Page records by path, their sources looked up in the follows, `sorted()` with cached date keys |
+| `src/core/sort.ts` | The sort vocabulary (`SORTS`), `normaliseSort`/`parseSort`, `sortsFor()` (the sorts the menu offers) |
 | `src/core/browse-state.ts` | `BrowseState` (and its JSON), facet table (`FACETS`), and every change to it: chip presses, all/any, rating, clear, `startFrom`, `dropUnused` |
 | `src/core/filter.ts` | Filtering and counting pages by a `BrowseState`; the status line |
 | `src/core/cursor-tag.ts` | The tag under the editor cursor |
@@ -108,13 +108,17 @@ because that is the model the plugin reproduces.
 | **category** | A broad subject (`category:` / `categories:`). Limited to the settings list, or any value when the list is empty. |
 | **tag** | Lowercased, no `#`. Front matter tags, inline `#hashtags`, or both (setting), as one set. |
 | **rating** | Front matter `rating:` 1–5, or unrated. Filtered as a minimum; sorted with unrated as 2.5. |
-| **facet** | A dimension you filter by: collection, category, tag, rating. The first three are **chip facets**. |
+| **facet** | A dimension you filter by: collection, category, tag, rating, and the **Community** ones: source, copy, source rating. All but rating are **chip facets**. |
+| **follow** | A note in `follows/` naming a repo this author follows, and rating it. |
+| **copy** | A **fork** (this author's version of a followed repo's page) or a **mirror** (that page as its author wrote it). |
+| **source** | The repo a copy's text came from: its follow's name, else the remote or URL in its keys. The vault's own pages show as "this repo". |
+| **source rating** | The follow's `rating`. Not the page's own. |
 | **chip** | A clickable facet value with its count. Zero-count chips are dimmed, not hidden. |
 | **chip state** | `include`, `exclude` or off (`""`). The site's words; "selected" means included. |
 | **match** | How a facet combines its included values: `all` (AND) or `any` (OR). Excludes always remove pages. |
 | **totals** | Counts across the whole index. They set chip *order*, so chips don't jump around. |
 | **counts** | Counts within the current result set. They set the number shown on each chip. |
-| **sort order** | How results are ordered: `created`, `updated`, `title` or `rating`, each ascending or descending. Spelled as on the site (`"created"`, `"title desc"`); a field's natural direction is left out. Default `created` (Newest). |
+| **sort order** | How results are ordered: `created`, `updated`, `title`, `rating` or `source-rating`, each ascending or descending. Spelled as on the site (`"created"`, `"title desc"`); a field's natural direction is left out. Default `created` (Newest). |
 | **browse state** | `BrowseState`: the title filter, each facet's includes, excludes and match mode, the rating minimum, and the sort order: everything needed to reproduce a view. Saved with the workspace. |
 | **card** | One result: title, collections, dates, summary, rating, tag chips, bookmark chips. |
 | **compact** | A card shown as one line: title, date, stars. A view-wide toggle. |

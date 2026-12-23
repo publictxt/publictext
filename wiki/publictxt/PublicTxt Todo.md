@@ -36,9 +36,7 @@ tags:
 ### Features
 - [ ] [Facets Search across Remotes](projects/obsidian-plugins/Facets%20Search%20across%20Remotes.md)
 - [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
-- [ ] [PublicTxt Facets Community Features](PublicTxt%20Facets%20Community%20Features.md)
-	- [ ] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)
-	- [ ] [PublicTxt Community Forks](PublicTxt%20Community%20Forks.md)
+- [x] [PublicTxt Facets Community Features](PublicTxt%20Facets%20Community%20Features.md)
 
 
 ## [Obsidian Markdown Remotes Plugin](projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md)
