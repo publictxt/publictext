@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/user/configuration.md
 mirror_branch: main
-mirror_commit: 4057d0cfa20a929adfabeec51a3c251cf80eb435
-mirror_blob: d5bea4de5debf879a0902e6da5ea40a45dd2c3df
-mirror_date: 2026-12-12T13:37:59+02:00
+mirror_commit: ce606f5eb4495bbcb7c0432678028348df67763a
+mirror_blob: 78453cc187306fe8c0fd85327e9ec81fbb52d0e9
+mirror_date: 2026-12-23T22:51:57+02:00
 ---
 # Configuration
 
@@ -127,7 +127,7 @@ folder (its `folder:`, else its name) instead. A link into a mirror folder that 
 no page — one not mirrored — goes to the original ([Follows and forks](writing.md#follows-and-forks)).
 
 `filter` starts the list filtered — chip filters spelled as in the list's URL
-(`tag=a&tag-not=b&collection=blog`). Set it to `""` to stop a parent folder's from
+(`tag=a&tag-not=b&collection=blog`, `rating=5&rating=4`). Set it to `""` to stop a parent folder's from
 applying. *Reset* returns to it; a link carrying any chip filter replaces it.
 
 Readers can still change the sort, the page size and the filters; these are where they start. A
@@ -190,8 +190,8 @@ whole default — list every facet you want, in display order.
   # defaults: states = ["include", "exclude"], match = ["all", "any"]
 ```
 
-The **Source** and **Copy** filters (the [Community](site.md#community) block) aren't in
-this list: Source shows whenever a list has pages from more than one source, Copy where
+The **Rating** filter isn't in this list: it shows, first, whenever a list's ratings vary.
+Nor are **Source**, **Copy** and **Source rating** (the [Community](site.md#community) block): Source shows whenever a list has pages from more than one source, Copy where
 some of its pages are forks or mirrors. `ownSource` names your own
 pages there:
 

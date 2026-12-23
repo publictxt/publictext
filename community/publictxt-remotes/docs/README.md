@@ -2,40 +2,41 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/README.md
-mirror_branch: rename/markdown-remotes
-mirror_commit: 097db6e6998e3af0aad727717d0d8d0b194930b1
-mirror_blob: fb31da3229e4bcbf475ffba2046cc589204f47b5
-mirror_date: 2026-12-17T11:48:28+02:00
+mirror_branch: feat/fork-folder-per-remote
+mirror_commit: e302bd8ff8187e779db2ec8a6f5f04e22165ea85
+mirror_blob: ab268a1b563dc5efbafbb28a4b9be4e8f21ba25c
+mirror_date: 2026-12-23T20:39:26+02:00
 ---
-# Docs
+# Markdown Remotes docs
 
-Design docs for Markdown Remotes: built for PublicTxt, works with any git repo of Markdown.
-Read only what the task needs.
+New to the plugin? [Install it](../README.md#install-from-git) and [preview your first page](../README.md#preview-your-first-page). To decide between a mirror and a fork, see [Keep a page in your vault](../README.md#keep-a-page-in-your-vault).
 
-| File | Holds |
-|---|---|
-| [intent.md](intent.md) | Why the plugin exists, the decisions that shape it, what's open |
-| [naming.md](naming.md) | Vocabulary, frozen ids, where the code lives |
-| [features/](features/) | What each feature does: the reference. One file per feature |
-| [plans/](plans/) | What's planned and not built: none now. A plan goes once built |
+## Find code for a task
 
-Features:
+Pick the closest feature below. Run `rg -n '^##' docs/features/check.md` with that file's path to locate the relevant section. Jump to its **Code** section for source files. Follow another guide only when the task crosses features.
 
-| File | Covers |
-|---|---|
-| [sources.md](features/sources.md) | `data.json`, follow notes, canonical URL, settings tab, state |
-| [check.md](features/check.md) | A check, and the check view |
-| [tags.md](features/tags.md) | Tags of a source's pages: the filter, the tag index, followed tags |
-| [git.md](features/git.md) | `RemoteHost` over the git CLI: clones, commands, errors |
-| [local.md](features/local.md) | Local sources, local copies, making a repo, snapshot |
-| [preview.md](features/preview.md) | Previewing an upstream page before mirroring or forking |
-| [copy-safety.md](features/copy-safety.md) | Checking pages before they are written, and asking first |
-| [mirror.md](features/mirror.md) | Mirror provenance; mirror, update, stop |
-| [fork.md](features/fork.md) | Fork provenance; the fork modal |
-| [compare.md](features/compare.md) | A fork or mirror beside its upstream file, in the Upstream view |
-| [fork-update.md](features/fork-update.md) | Overwrite, write alongside, keep, detach; update selected forks |
-| [lists.md](features/lists.md) | Mirror and fork lists in follow notes |
-| [links.md](features/links.md) | A note's links: converting their form, matching broken ones, both |
+## Follow and read
 
-Each feature file ends with its code. Nothing is released yet: everything, ids included, can
-still change until the first release.
+- [Sources](features/sources.md) covers settings, follow notes, branches and included folders.
+- [Local sources](features/local.md) explains local copies, **Make repo** and **Snapshot**.
+- [Check](features/check.md) explains the sidebar, new commits, changed files and filters.
+- [Tags](features/tags.md) covers filtering by tag and following tags across checks.
+- [Preview](features/preview.md) explains how to read a page before copying it.
+
+## Keep and update pages
+
+- [Copy safety](features/copy-safety.md) explains what the plugin checks before writing a page and when it asks first.
+- [Mirrors](features/mirror.md) covers creating, updating and stopping a mirror.
+- [Forks](features/fork.md) explains how an editable note tracks its source.
+- [Compare](features/compare.md) shows how to review either kind of copy beside the original.
+- [Fork updates](features/fork-update.md) covers keeping, replacing, writing alongside and detaching forks.
+- [Links](features/links.md) explains link conversion and matching broken links.
+- [Lists](features/lists.md) covers adding mirror and fork lists to follow notes.
+
+## Understand the implementation
+
+Start with [project intent](intent.md) for design decisions and open questions, or [naming and layout](naming.md) for vocabulary, identifiers and file locations.
+
+For storage and retrieval, see [source state](features/sources.md), the [tag index](features/tags.md) and [git commands, clones and errors](features/git.md).
+
+The plugin hasn't been released yet. Identifiers may change before the first release.

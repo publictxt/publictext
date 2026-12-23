@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/wiki/traps.md
 mirror_branch: main
-mirror_commit: c3c7ed5db95988a7329ae8c75e6ab8c7eed16f84
-mirror_blob: 51502aa6df0cd290eaf253c1e1d4109e7a808aa8
-mirror_date: 2026-11-27T16:25:47+02:00
+mirror_commit: ce606f5eb4495bbcb7c0432678028348df67763a
+mirror_blob: 1b98a497ae875d18fff4a1ef26f09761dc86f325
+mirror_date: 2026-12-23T22:51:58+02:00
 ---
 # Traps
 
@@ -34,8 +34,8 @@ search. Add one to both, or search cards go without it. What's still implemented
 | stars in `page-meta.html` | `ratingHTML()` in `cards.js` |
 | unrated sort value 2.5 in `pagefind-keys.html` | `UNRATED` in `sorts.js` |
 | own pages' source rating sort value 6 in `pagefind-keys.html` | `OWN_SOURCE` in `sorts.js` |
-| `copy` `"none"` on this repo's own pages, in `pagefind-keys.html`; `unset` in `chip-facets.html` | `d.unset` dropped from chips in `search.js` |
-| `source-rating` `"none"` on this repo's own pages, in `pagefind-keys.html` | `NO_SOURCE` in `cards.js`; `sourceRatingPasses()` is the lists' rule, `pagefindFilters()` search's |
+| `copy` and `source-rating` `"none"` on this repo's own pages, in `pagefind-keys.html`; `unset` in `chip-facets.html` | `d.unset` dropped from chips in `search.js` |
+| `"unrated"` in `pagefind-keys.html` | `UNRATED_VALUE` in `facets.js`, which the lists use for a page with no `rating` |
 | `created`'s `2006-01-…` form in `list-json.html` | `monthOf()` in `timeline.js` reads its digits |
 | Pagefind `month` filter, `"2006-01"`, in `pagefind-keys.html` | `countsTree()` in `timeline.js`, `?year=&month=` → `month` in `search.js` |
 | sticky pages first: `sticky-first.html` (no-JS lists) | `stickyFirst()`, `pinsUnder()` in `sorts.js`; not search (one Pagefind sort key) |

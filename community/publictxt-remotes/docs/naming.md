@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/naming.md
-mirror_branch: feat/source-inbox
-mirror_commit: 54514fe51febe05490709892c3646d7b6358a7e9
-mirror_blob: b09e80115ab002e5e918a60b94c125e0376171cb
-mirror_date: 2026-12-23T12:53:16+02:00
+mirror_branch: feat/fork-folder-per-remote
+mirror_commit: e302bd8ff8187e779db2ec8a6f5f04e22165ea85
+mirror_blob: 0874276365de7a114d1037a41c5664adbd4ec32a
+mirror_date: 2026-12-23T20:39:26+02:00
 ---
 # Naming
 
@@ -16,7 +16,7 @@ mirror_date: 2026-12-23T12:53:16+02:00
 | Repo | `publictxt/obsidian-markdown-remotes` |
 | Plugin `id` / name | `markdown-remotes` / Markdown Remotes |
 | View types | `markdown-remotes-check`, `markdown-remotes-upstream`, `markdown-remotes-preview`, `markdown-remotes-link-report` |
-| Command ids | `open-check-view`, `mirror-file`, `stop-mirroring`, `fork-mirror`, `fork-file`, `preview-file`, `compare-fork`, `unwrap-fork`, `convert-links`, `match-links`, `fix-links`, `fix-fork-links`, `fix-mirror-links`, `fix-vault-links`, `convert-link-at-cursor`, `match-link-at-cursor`, `fix-link-at-cursor`, `update-page-lists` |
+| Command ids | `open-check-view`, `mirror-file`, `stop-mirroring`, `fork-mirror`, `fork-file`, `preview-file`, `mirror-with-links`, `fork-with-links`, `compare-fork`, `unwrap-fork`, `convert-links`, `match-links`, `fix-links`, `fix-fork-links`, `fix-mirror-links`, `fix-vault-links`, `convert-link-at-cursor`, `match-link-at-cursor`, `fix-link-at-cursor`, `update-page-lists` |
 
 ## Vocabulary
 
@@ -42,7 +42,7 @@ mirror_date: 2026-12-23T12:53:16+02:00
 | compare | A fork, or a mirror, beside the Upstream view |
 | preview | An upstream page shown read-only in the Preview view, before it is copied |
 | community folder | Holds each source's **mirror folder** (`communityFolder`; the source's `folder`, else its remote name) |
-| fork folder | Default fork destination (`forkFolder`) |
+| fork folder | Per-source fork destination (`Source.forkFolder`, `fork_folder` in the follow note) |
 | mirror list / fork list | The "Mirrored pages" / "Forked pages" sections in a follow note |
 | convert links | Write a note's links in the vault's form: Markdown by a relative path, wikilinks by the shortest |
 | match links | Point broken links at the one note of that name |

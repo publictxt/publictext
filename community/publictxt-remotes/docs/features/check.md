@@ -2,41 +2,22 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/check.md
-mirror_branch: feat/checkview-ui-update
-mirror_commit: ed38b81fd391aab2fcf5b8705cd177b8092162c0
-mirror_blob: baf2daf8482831614063eaae82f4edeb1842bc09
-mirror_date: 2026-12-23T13:35:32+02:00
+mirror_branch: feat/fork-folder-per-remote
+mirror_commit: e302bd8ff8187e779db2ec8a6f5f04e22165ea85
+mirror_blob: 07d480088162b12f6524d5a1aeb6052e1a57a428
+mirror_date: 2026-12-23T20:39:26+02:00
 ---
 # Check
 
-## What a check finds
+Open the check view to [check a source](#sources), [browse its files](#an-open-source) or [filter the list](#filter). For a first walkthrough, see [Preview your first page](../../README.md#preview-your-first-page).
 
-Per source, against the tracked branch's head:
+| To find out… | Select |
+|---|---|
+| Which branches have new commits | [**Peek all**](#peek) |
+| Which files changed since you last marked a source as seen | The check button beside that source |
+| Which mirrors and forks need attention across all sources | **Check all**, then expand **Needs you** |
 
-1. Fetch; read the head commit and the recursive tree (`path → blob`).
-2. **What's new**: files changed between `seenCommit` and head, within `include`. When
-   `seenCommit` is null or history was rewritten (`changes` is `null`), every file in `include`
-   is listed, with the reason.
-3. **Mirrors**: each upstream file with a mirror whose `mirror_blob` isn't head's, or that is
-   gone. A file mirrored twice (copied by hand) lists the stale ones.
-4. **Forks**: each upstream file whose **fork** (the note with that `fork_path`) isn't
-   settled. A fork is **settled** when its `fork_blob` or `fork_seen` is head's blob; for a
-   gone file, when `fork_seen` is `gone`.
-
-**Mark as seen** moves `seenCommit` to head. Mirrors and forks are dealt with per file, since
-their state is their front matter. A check writes nothing into notes.
-
-A change is **up to date** (`isUpToDate()`) when the file is still upstream, you have a copy of
-it, and none is behind head: no stale mirror, no unsettled fork. It stays in **What's new**,
-faded and marked "up to date", until **Mark as seen**: updating a mirror, perhaps with **Update
-mirrors**, is not reading the change. Nothing is stored for it; mirroring, updating, forking or
-**Keep mine** from the view marks it at once.
-
-Details: a rename is in `include` if either path is. A mirror is listed whatever `include` says,
-until updated, forked or removed. Forks compare with the tracked branch whatever their
-`fork_branch`. One fork per file ([fork.md](fork.md#one-fork-per-file)): of copies made by hand,
-the latest counts (`theFork()`: newest `fork_date`, undated last, ties by path).
-A file back after `fork_seen: gone` is listed again if its blob differs from `fork_blob`.
+**Mark as seen** acknowledges all changes in the source, including hidden ones. Mirrors and forks keep their own update status. See [what a check finds](#what-a-check-finds) for the comparison rules.
 
 ## Check view
 
@@ -174,6 +155,35 @@ applying it.
 **Ticks.** A folder's tick box is ticked, half or clear; selecting it ticks all or clears all. It
 leaves out forked files, so ticking a folder never re-forks. Ticks are per file across the
 lists, persist like open folders, and don't count files a later check doesn't list.
+
+## What a check finds
+
+Per source, against the tracked branch's head:
+
+1. Fetch; read the head commit and the recursive tree (`path → blob`).
+2. **What's new**: files changed between `seenCommit` and head, within `include`. When
+   `seenCommit` is null or history was rewritten (`changes` is `null`), every file in `include`
+   is listed, with the reason.
+3. **Mirrors**: each upstream file with a mirror whose `mirror_blob` isn't head's, or that is
+   gone. A file mirrored twice (copied by hand) lists the stale ones.
+4. **Forks**: each upstream file whose **fork** (the note with that `fork_path`) isn't
+   settled. A fork is **settled** when its `fork_blob` or `fork_seen` is head's blob; for a
+   gone file, when `fork_seen` is `gone`.
+
+**Mark as seen** moves `seenCommit` to head. Mirrors and forks are dealt with per file, since
+their state is their front matter. A check writes nothing into notes.
+
+A change is **up to date** (`isUpToDate()`) when the file is still upstream, you have a copy of
+it, and none is behind head: no stale mirror, no unsettled fork. It stays in **What's new**,
+faded and marked "up to date", until **Mark as seen**: updating a mirror, perhaps with **Update
+mirrors**, is not reading the change. Nothing is stored for it; mirroring, updating, forking or
+**Keep mine** from the view marks it at once.
+
+Details: a rename is in `include` if either path is. A mirror is listed whatever `include` says,
+until updated, forked or removed. Forks compare with the tracked branch whatever their
+`fork_branch`. One fork per file ([fork.md](fork.md#one-fork-per-file)): of copies made by hand,
+the latest counts (`theFork()`: newest `fork_date`, undated last, ties by path).
+A file back after `fork_seen: gone` is listed again if its blob differs from `fork_blob`.
 
 ## Code
 

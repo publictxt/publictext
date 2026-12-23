@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/mirror.md
-mirror_branch: feat/select-changed-upstream
-mirror_commit: 4005fcce9bef39170c8c4a9efd2bf363ed91d03d
-mirror_blob: ab6bf1d5ef63265e91303b052c3dcd74fc20e3aa
-mirror_date: 2026-12-22T17:05:23+02:00
+mirror_branch: feat/fork-folder-per-remote
+mirror_commit: e302bd8ff8187e779db2ec8a6f5f04e22165ea85
+mirror_blob: 8ad5f74bc8c7132db0de1e85cdfe2985704f8b18
+mirror_date: 2026-12-23T20:39:26+02:00
 ---
 # Mirror
 
@@ -32,7 +32,8 @@ one.
 
 From the check view (**Mirror** on a file, or **Mirror selected**, which clears ticks) at the
 head the check saw, or **Mirror a file from a source** (pick source, skipped if one; fetch head;
-pick file). Markdown only; its attachments come with it ([Attachments](#attachments)). Per file
+pick file), or **Mirror with links** in the Preview view
+([preview.md](preview.md#with-links)). Markdown only; its attachments come with it ([Attachments](#attachments)). Per file
 (`planMirrors()`):
 
 - Already mirrored anywhere: left alone, but gets any attachments it lacks, from the version it

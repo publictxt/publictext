@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/user/writing.md
 mirror_branch: main
-mirror_commit: f4e385c68dcaf94d833aeb0117632dd9a192ce9d
-mirror_blob: af581a79455749b9cd77225cd93439c0fc0a90d2
-mirror_date: 2026-12-04T19:12:53+02:00
+mirror_commit: ce606f5eb4495bbcb7c0432678028348df67763a
+mirror_blob: 231dbf6a3284fc0ea82b4463dda3658ccbc3ca3b
+mirror_date: 2026-12-23T22:51:58+02:00
 ---
 # Writing
 
@@ -143,8 +143,8 @@ rating: 4                       # 1–5
 ```
 
 Categories must be on the [configured list](configuration.md#categories) (else ignored,
-with a build warning). Ratings show as stars and drive *Top rated* sorting and a
-minimum-rating filter.
+with a build warning). Ratings show as stars and drive *Top rated* sorting and the
+[Rating filter](site.md#browse-lists-sort-and-filter).
 
 ## Sticky pages
 

@@ -14,6 +14,8 @@ tags:
 ## [PublicTxt Pages](projects/publictxt-pages/PublicTxt%20Pages.md)
 
 ### Features
+- [x] Ratings filter by all rating pills 
+- [x] Filter Pages by filename
 - [x] Filter Tags by name
 - [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
 - [ ] [Subscribe to Tags via RSS](projects/publictxt-pages/Subscribe%20to%20Tags%20via%20RSS.md)

@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/sources.md
-mirror_branch: feat/source-inbox
-mirror_commit: 502f423426fc5bdc3e7c215399f985b9ed224790
-mirror_blob: 37a7ba8e430f016a78305e46d71018b33697d606
-mirror_date: 2026-12-23T12:38:55+02:00
+mirror_branch: feat/fork-folder-per-remote
+mirror_commit: e302bd8ff8187e779db2ec8a6f5f04e22165ea85
+mirror_blob: 58da4ed70e4dc2355f846acbfa01458e5fa5ef0b
+mirror_date: 2026-12-23T20:39:26+02:00
 ---
 # Sources and data
 
@@ -15,7 +15,6 @@ mirror_date: 2026-12-23T12:38:55+02:00
 |---|---|---|
 | `version` | `1` | Schema version |
 | `communityFolder` | `community` | Holds each source's mirror folder (`''`: vault root). PublicTxt Pages names the same folder in its own settings, set by hand |
-| `forkFolder` | `''` | Where forks go when not to their source folder (`''`: vault root) |
 | `matchFolders` | `true` | Fork modal opens on **Same folder as in the source** |
 | `listMirrors` / `listForks` | `false` | Keep a mirror / fork list in each follow note ([lists.md](lists.md)) |
 | `clonesFolder` | `.clones` | Holds the clones; never empty |
@@ -26,7 +25,7 @@ mirror_date: 2026-12-23T12:38:55+02:00
 | `diffLayout` | `inline` | How the Upstream view lays out **Changes**: `inline` or `split` (**Side by side**), as last chosen there |
 | `state` | `{}` | Source key → cache (below) |
 
-`normalizeData()` turns anything loaded into valid data. A folder, here or a follow note's `folder`,
+`normalizeData()` turns anything loaded into valid data. A folder, here or a follow note's `folder` or `fork_folder`,
 must be a vault folder (`vaultFolderInput()`, `src/core/validate.ts`): no empty, `.` or `..` part and
 no backslash, so nothing goes outside the vault. One that isn't takes the default.
 
@@ -58,6 +57,7 @@ mirrors and forks record. It can't start with `.` or a space or contain
 | `include` | string or list | Repo-relative folder prefixes ending in `/`. Empty: whole repo. Narrows "what's new" only |
 | `follow_tags` | string or list | Plugin only, for now (spec §13 q1). A tag combo per line: `dev obsidian` needs both, `books -fiction` leaves fiction out. Matched at each check ([tags.md](tags.md#followed-tags)) |
 | `folder` | string | Plugin only. Mirror folder under `communityFolder`. Absent: the remote name |
+| `fork_folder` | string | Plugin only. Default vault folder for forks from this source. Absent or blank means the vault root |
 | `list_mirrors` / `list_forks` | boolean | Plugin only. Overrides `listMirrors` / `listForks` for this note |
 
 `url`, `branch`, `include` are the publictext spec's; the rest are this plugin's, ignored by
@@ -80,9 +80,9 @@ else is invalid, `file:` included.
 ## Settings tab
 
 Lists each source (name; URL, or local folder or "none here"; branch, include,
-`mirrors to: community/txt`, list switches when set; note path), duplicate and invalid notes,
+`mirrors to: community/txt`, fork folder and list switches when set; note path), duplicate and invalid notes,
 and **Add source**. Redraws when a note in `follows/` changes. Folder fields (**Community
-folder**, **Fork folder**, the form's **Mirror folder**) suggest vault folders; one that isn't a
+folder**, the form's **Mirror folder** and **Fork folder**) suggest vault folders; one that isn't a
 vault folder isn't saved, and the field says so (**Clones folder** too). In the form,
 lists are one path per line, **Followed tags** one combo per line; **Mirror list** / **Fork list** are Default, On, Off.
 

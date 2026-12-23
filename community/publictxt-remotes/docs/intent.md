@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/intent.md
-mirror_branch: feat/source-inbox
-mirror_commit: 54514fe51febe05490709892c3646d7b6358a7e9
-mirror_blob: 5db5ad96295078004533feec0a53b885bba9dcc6
-mirror_date: 2026-12-23T12:53:16+02:00
+mirror_branch: feat/fork-folder-per-remote
+mirror_commit: e302bd8ff8187e779db2ec8a6f5f04e22165ea85
+mirror_blob: 09eeb151b607159761e83a307b30e79b6486beb7
+mirror_date: 2026-12-23T20:39:26+02:00
 ---
 # Intent
 
@@ -86,7 +86,8 @@ make some my own; see when those change upstream.
   follow note, without going through the check view
 - Merge a fork (`git merge-file` on `fork_blob`)
 - propose changes upstream (converting links back)
-- offer to fork or mirror the notes dangling links name
+- offer to fork or mirror the notes dangling links name, from a note (the Preview view does, for
+  the page it shows)
 - warn when a local copy is ahead of its origin
 - a fork's attachments not beside its note (rewriting their links); update mirrors at each check if wanted
 - remote pages in Facets or Pages, from the tag indexes

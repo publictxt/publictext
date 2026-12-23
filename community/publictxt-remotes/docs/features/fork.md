@@ -2,10 +2,10 @@
 mirror_remote: publictxt-remotes
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-remotes
 mirror_path: docs/features/fork.md
-mirror_branch: feat/select-changed-upstream
-mirror_commit: 4005fcce9bef39170c8c4a9efd2bf363ed91d03d
-mirror_blob: 17d418e95da7510bfea547214df537dd5ccc79d0
-mirror_date: 2026-12-22T17:05:23+02:00
+mirror_branch: feat/fork-folder-per-remote
+mirror_commit: e302bd8ff8187e779db2ec8a6f5f04e22165ea85
+mirror_blob: 2ab3e6e17ff2d0c82f5f16777613a96f1f3d16b7
+mirror_date: 2026-12-23T20:39:26+02:00
 ---
 # Fork
 
@@ -47,7 +47,8 @@ a sync conflict): the latest counts (`theFork()`), the rest are left alone.
 ## Ways in
 
 **Fork** on a file in What's new, All files, or a mirror gone upstream (at the check's head);
-**Fork selected**; **Fork a file from a source**; **Fork this mirror** (active note, no fetch).
+**Fork selected**; **Fork a file from a source**; **Fork this mirror** (active note, no fetch);
+**Fork with links** in the Preview view ([preview.md](preview.md#with-links)).
 Markdown only; its attachments come with it ([Attachments](#attachments)).
 
 **A mirrored file is moved, not fetched**: `renameFile` (Obsidian updates links to it; mirrors and
@@ -72,8 +73,10 @@ One modal for one file or several.
   dropped; `.`/`..` parts or a file path are errors.
 
 Opens on **Same folder as in the source** when `matchFolders` is on and any file has a folder;
-else **Into the folder**. **Folder** starts as `forkFolder`. The modal says so until edited. The
-typed folder survives switching choices. A fork can't go in `follows/`, the clones folder, or a
+else **Into the folder**. **Folder** starts with the source’s **Fork folder** (`fork_folder` in
+its follow note). Set it when adding or editing a source. Leave it empty for the vault root.
+The old vault-wide value is ignored. Changing the default leaves existing forks in place.
+The typed folder survives switching choices. A fork can't go in `follows/`, the clones folder, or a
 source's mirror folder ([copy-safety.md](copy-safety.md#where-a-copy-may-go)): the modal says so.
 The community folder around the mirror folders is fine.
 

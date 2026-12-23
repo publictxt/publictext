@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/SPEC.md
 mirror_branch: main
-mirror_commit: b3ee28e12f869f0f208789d55b044cfc4d0584fd
-mirror_blob: 9c3c2df582d2e5db092e3576417c2d394b4924e7
-mirror_date: 2026-12-23T12:38:06+02:00
+mirror_commit: ce606f5eb4495bbcb7c0432678028348df67763a
+mirror_blob: 526589775b29c3f4c70c7dc89d8cec9713f93b2f
+mirror_date: 2026-12-23T22:51:57+02:00
 ---
 # Spec
 
@@ -51,8 +51,9 @@ Items marked **(TBD)** are not built.
   - A folder's default filters (`filter:`, e.g. blog without `#journal`); Reset returns to them.
   - Sort by Date, Recency, Alphabetical, Rating, Source rating (only where there are forks). Sort by Source/Author (TBD).
   - Community filters: Source, Source rating — see Sources.
-  - Filters: Collection, Category, Tag, Rating (`rating:` 1–5, minimum), and Year/month picked from the timeline.
-  - Tags past the first 20 fold behind "more"; a button by the heading opens a box that finds among all of them by part of the name.
+  - Filters: Collection, Category, Tag, Rating (`rating:` 1–5 or unrated; any combination, `?rating=5&rating=4`), and Year/month picked from the timeline.
+  - Name filter: a text box in the Filters box; every word part of the title or the source file's name, not its folders (`?name=`). Search lacks it — Pagefind filters match whole values (TBD).
+  - Tags past the first 20 fold behind "more"; a box under the heading finds among all of them by part of the name.
   - Compact toggle for one-line cards.
   - Sticky pages (tagged `#sticky`, `stickyTag`) top a list under its default sort and the newest-first date sorts (Newest, Recently updated), with a pin on their cards; other sorts ignore it — oldest-first, title and rating ask a question a pin doesn't answer. Search shows the pin but doesn't sort on it.
 - Search
@@ -76,7 +77,7 @@ Items marked **(TBD)** are not built.
     - Source: include / exclude chips, any of the included; this repo's own pages are `params.ownSource` ("this repo"). Not in `params.chipFacets`: always on.
     - Copy: include / exclude chips, "forked" and "mirrored", any of the included (`?copy=forked`, `?copy-not=mirrored`). This repo's own pages are neither, so an include leaves them out. Always on, as Source; shown where a list has some forks or mirrors, not only those of one kind.
     - Cards of forks show "from *source*".
-    - Source rating: a minimum, as Rating (`?source-rating=4`), over forks; "Unrated" is forks whose source has no rating. This repo's own pages have no source rating, so any value leaves them out. Shown when forks' source ratings vary. A fork's page shows it under Source.
+    - Source rating: any combination, as Rating (`?source-rating=5&source-rating=4`), over forks; "Unrated" is forks whose source has no rating. This repo's own pages have no source rating, so any value leaves them out. Shown when forks' source ratings vary. A fork's page shows it under Source.
     - Sort by source rating: "Top rated source" puts this repo's own pages first, above any source, then forks by their source's rating, unrated as 2.5 (mid-scale, as Rating's sort); ties newest first. Author (TBD).
     - A card's source chip links to the follow's page; its tooltip gives the repo, the source rating and the follow's `description:`.
   - `params.communityFolder` (default `community`; the remotes plugin's Community folder, set by hand): its pages, at any depth, are the `community` collection; `""` (the root): each follow's mirror folder, `<folder or name>/`. Mirrors live at `<communityFolder>/<folder or name>/<path in its repo>`.

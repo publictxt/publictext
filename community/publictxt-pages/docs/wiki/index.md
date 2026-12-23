@@ -3,9 +3,9 @@ mirror_remote: publictxt-pages
 mirror_repo: https://github.com/publictxt/publictxt-pages
 mirror_path: docs/wiki/index.md
 mirror_branch: main
-mirror_commit: b3ee28e12f869f0f208789d55b044cfc4d0584fd
-mirror_blob: 46714745d21cf41cc98b42ec764fe180a8bdd705
-mirror_date: 2026-12-23T12:38:01+02:00
+mirror_commit: ce606f5eb4495bbcb7c0432678028348df67763a
+mirror_blob: 1f6f6e31a8fb334e50c27c1efc656d1bd96ed5bb
+mirror_date: 2026-12-23T22:51:58+02:00
 ---
 # Map
 
@@ -97,7 +97,7 @@ layouts/_partials/
   list-json.html        pages -> index.json items, with Hugo-made display values
   list-container.html   [data-list] + no-JS <ul> + loads list.js
   js-params.html        @params for every js.Build — see traps.md
-  chip-facets.html      only reader of params.chipFacets; appends `source` and `copy`, in the Community block   (partialCached)
+  chip-facets.html      only reader of params.chipFacets; adds `rating`, first, and `source`, `copy`, `source-rating`, in the Community block   (partialCached)
   list-order.html       order: cascade (page -> ancestors -> param)
   list-filter.html      filter: cascade (page -> ancestors): default chip filters
   list-per-page.html    pagerSize: cascade
@@ -149,10 +149,10 @@ assets/js/site-index.js   fetch index.json (recent-first) once per document; sco
 assets/js/layout.js       breakpoints for JS; dock(): filters right column <-> page flow
 assets/js/nav.js          ☰: collapse the nav (wide), drawer (narrower); blocking, in <head>
 assets/js/sorts.js        the sort vocabulary, ?sort= spellings; stickyFirst()
-assets/js/cards.js        the one card renderer (a sticky card's pin); rating filter value; density toggle
+assets/js/cards.js        the one card renderer (a sticky card's pin); density toggle
 assets/js/page-size.js    lists' page size: the reader's remembered pick, its choices
-assets/js/facets.js       chip facets from config; include, exclude, match any/all; rating
-                          chips; a long facet's "more" and find box; remembered section folds — shared by lists and search
+assets/js/facets.js       chip facets from config; include, exclude, match any/all; ratings among them
+                          chips; a long facet's "more" and find box; the lists' Name filter; Reset; remembered section folds — shared by lists and search
 assets/js/list.js         browse list: state<->URL, facets, paging
 assets/js/timeline.js     the timeline: pages by year/month; picks the date filter, or archive links + titles
 assets/js/page-timeline.js  a page's archive timeline, the page marked; collection chips when shared
