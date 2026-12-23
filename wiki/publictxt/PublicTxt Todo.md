@@ -34,9 +34,12 @@ tags:
 ## [Obsidian PublicTxt Facets Plugin](projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)
 
 ### Features
+- [x] Ratings filter by all rating pills 
+- [x] Filter Pages by filename
+- [x] Filter Tags by name
+- [x] [PublicTxt Facets Community Features](PublicTxt%20Facets%20Community%20Features.md)
 - [ ] [Facets Search across Remotes](projects/obsidian-plugins/Facets%20Search%20across%20Remotes.md)
 - [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
-- [x] [PublicTxt Facets Community Features](PublicTxt%20Facets%20Community%20Features.md)
 
 
 ## [Obsidian Markdown Remotes Plugin](projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md)

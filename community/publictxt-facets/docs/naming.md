@@ -3,9 +3,9 @@ mirror_remote: publictxt-facets
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-facets
 mirror_path: docs/naming.md
 mirror_branch: master
-mirror_commit: dbc679384c796c24b987e0854fb7bb1f5f5cdf7a
-mirror_blob: 53c88819043c16b27397343f5b02bd0b160df43f
-mirror_date: 2026-12-23T23:13:01+02:00
+mirror_commit: ae70feb77a10d052a5e0e5779a1ff9d807e00884
+mirror_blob: 20b628537abff7c08ee7c548709643bd261dd90e
+mirror_date: 2026-12-23T23:58:04+02:00
 ---
 # PublicTxt Facets — Naming
 
@@ -60,8 +60,9 @@ Layers import only downward: `main.ts` → `commands/` → `ui/` → `vault/` �
 | `src/commands/index.ts` | `registerCommands()`: each command starts from a note and calls the view |
 | `src/ui/view.ts` | The view: holds the `BrowseState`, saved state, layout, one delegated click handler that maps chips' `data-*` to `browse-state.ts` changes. Takes a `FacetsHost` (settings, index), not the plugin |
 | `src/ui/note-links.ts` | Card titles open their notes (click, Ctrl/Cmd, middle-click), hover preview |
-| `src/ui/bar.ts` | Title filter, sort menu, Compact, Clear: draws and reports, holds no state |
-| `src/ui/filters.ts` | The filter column |
+| `src/ui/bar.ts` | Sort menu, Compact, Clear: draws and reports, holds no state |
+| `src/ui/filters.ts` | The filter column: the name filter, and a group per facet, with a find box over long facets; which are folded |
+| `src/ui/resizer.ts` | The handle that sets the filter column's width: drag, arrow keys, double-click |
 | `src/ui/results.ts` | Status line, cards in batches, Show more |
 | `src/ui/cards.ts` | The page card |
 | `src/ui/settings-tab.ts` | The settings tab; what rebuilds the index |
@@ -70,8 +71,9 @@ Layers import only downward: `main.ts` → `commands/` → `ui/` → `vault/` �
 | `src/core/page/` | How a note becomes a page record: `derive.ts` (which files are pages, each field's rule, `derivePage()`), `dates.ts` (the created/updated ladder), `front-matter.ts` (reading YAML values), `plain-text.ts` (Markdown → plain text, summary), `source.ts` (follows, and a fork's or a mirror's source) |
 | `src/core/page-index.ts` | Page records by path, their sources looked up in the follows, `sorted()` with cached date keys |
 | `src/core/sort.ts` | The sort vocabulary (`SORTS`), `normaliseSort`/`parseSort`, `sortsFor()` (the sorts the menu offers) |
-| `src/core/browse-state.ts` | `BrowseState` (and its JSON), facet table (`FACETS`), and every change to it: chip presses, all/any, rating, clear, `startFrom`, `dropUnused` |
+| `src/core/browse-state.ts` | `BrowseState` (and its JSON), facet table (`FACETS`), and every change to it: chip presses, all/any, clear, `startFrom`, `dropUnused` |
 | `src/core/filter.ts` | Filtering and counting pages by a `BrowseState`; the status line |
+| `src/core/column-width.ts` | The filter column's width: default, limits, reading a saved one |
 | `src/core/cursor-tag.ts` | The tag under the editor cursor |
 | `tests/` | `node:test`, one file per module; `helpers/fake-cache.ts` stands in for `MetadataCache` |
 | `tests/view.test.ts` | Smoke test: the real view in happy-dom, Obsidian stubbed (`helpers/obsidian-stub.ts`), opened through `open()` as Obsidian does. Extend it when the view gains behaviour |
@@ -107,8 +109,8 @@ because that is the model the plugin reproduces.
 | **top folder** | A page's top-level folder (`""` at root), the source of its folder collection. `topFolder()` in code; the site calls it the section. |
 | **category** | A broad subject (`category:` / `categories:`). Limited to the settings list, or any value when the list is empty. |
 | **tag** | Lowercased, no `#`. Front matter tags, inline `#hashtags`, or both (setting), as one set. |
-| **rating** | Front matter `rating:` 1–5, or unrated. Filtered as a minimum; sorted with unrated as 2.5. |
-| **facet** | A dimension you filter by: collection, category, tag, rating, and the **Community** ones: source, copy, source rating. All but rating are **chip facets**. |
+| **rating** | Front matter `rating:` 1–5, or unrated. Filtered by any combination of exact ratings; sorted with unrated as 2.5. |
+| **facet** | A dimension you filter by: collection, category, tag, rating, and the **Community** ones: source, copy, source rating. All are **chip facets**. |
 | **follow** | A note in `follows/` naming a repo this author follows, and rating it. |
 | **copy** | A **fork** (this author's version of a followed repo's page) or a **mirror** (that page as its author wrote it). |
 | **source** | The repo a copy's text came from: its follow's name, else the remote or URL in its keys. The vault's own pages show as "this repo". |
@@ -119,12 +121,13 @@ because that is the model the plugin reproduces.
 | **totals** | Counts across the whole index. They set chip *order*, so chips don't jump around. |
 | **counts** | Counts within the current result set. They set the number shown on each chip. |
 | **sort order** | How results are ordered: `created`, `updated`, `title`, `rating` or `source-rating`, each ascending or descending. Spelled as on the site (`"created"`, `"title desc"`); a field's natural direction is left out. Default `created` (Newest). |
-| **browse state** | `BrowseState`: the title filter, each facet's includes, excludes and match mode, the rating minimum, and the sort order: everything needed to reproduce a view. Saved with the workspace. |
+| **browse state** | `BrowseState`: the name filter, each facet's includes, excludes and match mode, and the sort order: everything needed to reproduce a view. Saved with the workspace. |
 | **card** | One result: title, collections, dates, summary, rating, tag chips, bookmark chips. |
 | **compact** | A card shown as one line: title, date, stars. A view-wide toggle. |
 | **summary** | The first 30 words of a page's body. |
 | **batch** | The number of cards shown before **Show more** (default 20). |
-| **title filter** | The text box: keeps pages whose title contains its text, case-insensitive. Part of the search state. |
+| **name filter** | The text box at the top of the filter column: keeps pages whose title or file name contains each of its words, case-insensitive. Part of the browse state. Was the *title filter* in 1.0.0. |
+| **find box** | The text box over a long facet's chips: finds chips, not pages. Not part of the browse state. |
 | **query / excerpt** | Reserved for text search, which isn't built (`intent.md` → *Open questions*). |
 | **the site** | PublicTxt-Pages' browse lists and `/search/` page, whose concepts this plugin shares. |
 | **the archive** | `obsidian-search-facets-archived`, the first implementation. |

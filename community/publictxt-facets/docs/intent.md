@@ -3,9 +3,9 @@ mirror_remote: publictxt-facets
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-facets
 mirror_path: docs/intent.md
 mirror_branch: master
-mirror_commit: dbc679384c796c24b987e0854fb7bb1f5f5cdf7a
-mirror_blob: 98c7337e60ac667d3585a42b490e741a3843bf64
-mirror_date: 2026-12-23T23:13:01+02:00
+mirror_commit: ae70feb77a10d052a5e0e5779a1ff9d807e00884
+mirror_blob: 831a04b0e70b6a81083d66a5db8ad0f5f42ad9bb
+mirror_date: 2026-12-23T23:58:04+02:00
 ---
 # PublicTxt Facets — Intent
 
@@ -91,13 +91,13 @@ Three things follow from that:
      `categories:` value counts. The site always uses a fixed list; "any value" is the plugin's
      cheap default for vaults without one.
    - **Tags** come from front matter, inline hashtags, or both (a setting, as in the archive).
-   - **Rating** is front matter `rating:` 1–5. One chip at a time, meaning "this many stars or
-     more", plus *unrated*.
+   - **Rating** is front matter `rating:` 1–5. One chip per rating, plus *unrated*, in any
+     combination (12).
 4. **Sort order**, from the site: Newest, Oldest, Title A→Z / Z→A, Recently / Least recently
    updated, Top / Lowest rated. Unrated pages sort as 2.5. Default: Newest.
 5. **Compact toggle**: one line per card (title, date, stars).
 6. **No full-text search to start.** Facets first, no search engine and no dependency.
-7. **Title filter.** A text box that keeps cards whose title contains the typed text
+7. **Title filter** (now the name filter, 11)**.** A text box that keeps cards whose title contains the typed text
    (case-insensitive), combined with the facets. It's a cheap stand-in until text search arrives.
 8. **Platform.** Cross-platform (desktop and mobile). Obsidian 1.13 or later (2026-10-29), for the
    declarative settings tab and its settings search. Developed on Linux, so no PowerShell-only
@@ -108,6 +108,18 @@ Three things follow from that:
 
 10. **Community filters (2026-12-23)**, from the site: Source, Copy and Source rating, in a block of
     their own. They read the keys PublicTxt Remotes writes, and don't show in a vault without them.
+
+11. **Name filter and tag search (2026-12-23)**, from the site. The title filter also finds by file
+    name, word by word, as the site's Name filter does: one box, not two, at the top
+    of the filter column. Long facets get a find
+    box over their chips.
+
+12. **Rating chips (2026-12-23)**, from the site: each means exactly that rating and any can be
+    combined, in place of one minimum at a time. A minimum couldn't say "3 and unrated".
+
+13. **Foldable groups, column width (2026-12-23)**: every group of the filter column folds, as the
+    Community block did, and the column's width is dragged. The width is saved with the layout;
+    folds aren't, as before.
 
 Not taken from the site for now: hiding the community folder's pages until asked for
 (`hiddenCollections`), the year/month timeline filter, per-folder default filters
@@ -153,8 +165,8 @@ filtering with cards.
    command that hands the current facets to core search as a query (`tag:#a -tag:#b`), not
    search inside this view. Search inside the view means our own engine: MiniSearch, or plain
    substring matching first.
-2. **Does the title filter become the search box?** When text search arrives, the title filter's
-   box is the natural place for it. Decide then whether title-only filtering stays as a mode.
+2. **Does the name filter become the search box?** When text search arrives, the name filter's
+   box is the natural place for it. Decide then whether name-only filtering stays as a mode.
 3. **"Show pages like this one": all or any tags?** It matches the page's tags `all`, as the tag
    facet does, which for a page with many tags often finds little beyond the page itself. `any`
    finds more. Possibly a setting later (decided 2026-10-29: `all` for now).

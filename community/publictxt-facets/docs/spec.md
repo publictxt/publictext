@@ -3,9 +3,9 @@ mirror_remote: publictxt-facets
 mirror_repo: https://github.com/publictxt/obsidian-publictxt-facets
 mirror_path: docs/spec.md
 mirror_branch: master
-mirror_commit: dbc679384c796c24b987e0854fb7bb1f5f5cdf7a
-mirror_blob: 6cc56c86f162e8a28d0910855b66b6caf9c98245
-mirror_date: 2026-12-23T23:13:01+02:00
+mirror_commit: ae70feb77a10d052a5e0e5779a1ff9d807e00884
+mirror_blob: 1adf7a7abd0832caa371a5bfe6f282329bb275bc
+mirror_date: 2026-12-23T23:58:04+02:00
 ---
 # PublicTxt Facets — Spec
 
@@ -53,25 +53,26 @@ reads them.
 
 ## Filtering
 
-`BrowseState` is the whole view's state: `{ title, facets, rating, sort }`, where `facets`
+`BrowseState` is the whole view's state: `{ name, facets, sort }`, where `facets`
 holds a `FilterState` (`{ inc, exc, match }`) per chip facet. The chip facets are one table,
 `FACETS` in `src/core/browse-state.ts`.
 
-- **Title filter**: title contains the text, case-insensitive.
+- **Name filter**: every word of the text is part of the title or the file name (not its folders,
+  nor `.md`), in any order and case. Esc clears it.
 - **Chip facets** (collection, category, tag): a chip is off, included or excluded. Click the chip
   to include or clear it; click its ✕ to exclude or clear it. A page passes a facet if:
   - it has none of the excluded values, and
   - it has all of the included values (`match: all`) or any of them (`match: any`).
 - **Default match**: collection `any`, category `any`, tag `all`. The all/any toggle shows once
   two or more values are included.
-- **Rating**: one chip at a time, 5…1 or unrated. A number means "at least this many stars".
-  Only the ratings some page has are offered; with no rated pages the group is hidden. It comes
-  first in the filter column, as on the site's search page.
-- **Community**: a block of its own after the other filters, which folds (not saved), for chip
+- **Rating**: a chip facet too, first of the groups: include only, in any combination, each chip
+  exactly that rating (★5 and ★4 for "4 or more"). In the sort's order: 5, 4, 3, unrated, 2, 1.
+  Only the ratings some page has are offered, and the group is hidden when every page has the same.
+- **Community**: a block of its own after the other filters, for chip
   facets on where pages came from. Each matches any of the included; there is no all/any toggle.
   - **Source**: a chip per source; the vault's own pages are "this repo".
   - **Copy**: "forked" and "mirrored". Own pages are neither, so an include leaves them out.
-  - **Source rating**: include only, in any combination, 5…1 or unrated, each exactly that rating.
+  - **Source rating**: as Rating.
     Own pages have none, so any pick leaves them out.
   - A value every page has isn't offered. Source and Source rating need two values to show, Copy
     one. With nothing to offer, the block is hidden.
@@ -80,14 +81,17 @@ holds a `FilterState` (`{ inc, exc, match }`) per chip facet. The chip facets ar
 ### Counts
 
 - **Chip order** follows totals across all pages (count descending, then name), so chips don't
-  move.
+  move. The two ratings keep their own order.
 - **Chip number** is the count within the results of every *other* filter, plus:
   - for an `all` facet, its own includes
   - for an `any` facet, *not* its own includes, since picking another value adds pages
 - Excluded chips show no number. Zero-count chips are dimmed, not hidden.
 - A facet shows its first 20 chips, plus any that are set; "+N more" shows the rest.
+- A facet with more than 20 has a **find box** over its chips (on the site, only tags fold). It shows
+  the chips whose name contains the text (any case, a leading `#` ignored), out of all of them, plus
+  any that are set. It filters no pages and isn't saved. Esc, **Clear** and the commands that
+  replace the filters empty it.
 - A facet with no values at all (categories, in a vault that doesn't use them) is hidden.
-- **Rating chip number**: pages with at least that rating, counted without the rating filter.
 
 ## Sort
 
@@ -103,21 +107,29 @@ to Newest.
 
 - One `ItemView` (`publictxt-facets`), reused. It opens as a tab from the ribbon or the **Open**
   command.
-- **Top**: title filter, sort menu, **Compact** toggle, **Clear**.
-- **Status line**: `N pages — <filters>`.
-- **Filters column**: one group per facet, right of the results. It goes above them when the
-  view is narrower than 640px.
+- **Top line** of the results: the status line, `N pages — <filters>`, then the sort menu, **Compact**
+  toggle and **Clear**.
+- **Filters column**: the name filter, then one group per facet, right of the
+  results. It goes above them when the view is narrower than 640px.
+  - **Folding**: each group, and the Community block, folds by its heading. A folded group's
+    filters still apply. Not saved: a reopened view has them all open.
+  - **Width**: drag the handle between the results and the column, or focus it and use ← and →.
+    From 180px to 60% of the view; double-click for the default, 240px. No handle when the column
+    is above the results.
 - **Cards**: title, collections, dates, rating, summary, tag chips, bookmark ↗; for a
   fork or a mirror, "From *source*", which opens the follow's note, with the repo, its rating and the
   follow's `description:` as its tooltip. Compact cards are
-  one line: title, date, stars.
+  one line: title, date, stars. When the name filter matched the file name and not the title alone,
+  the card shows the file name, compact too.
 - **Opening**: a card's title opens the note. Ctrl/Cmd-click opens it in a new tab, and hovering
   shows Page Preview.
 - **Card tag chips** include or clear that tag.
 - **Batches**: 20 cards, then **Show more**.
-- **Saved state**: `BrowseState` and the compact toggle are saved with the workspace layout,
-  as `{ browse, compact }`. The layout is saved when the user changes them, never on index
-  updates. A malformed saved state falls back part by part. A set value no page carries still
+- **Saved state**: `BrowseState`, the compact toggle and the filter column's width are saved with
+  the workspace layout, as `{ browse, compact, filtersWidth }`. The layout is saved when the user changes them, never on index
+  updates. A malformed saved state falls back part by part. The name filter is also read from
+  `title`, as 1.0.0 saved it, and its `rating`, a minimum, as the ratings it let through (`4`: 5
+  and 4). A set value no page carries still
   shows its chip (count 0), so it can be cleared.
 - **Live updates**: note create, change, rename and delete update the results. Each path waits
   300 ms after its last event, then is re-read, or dropped when it's no longer a page (deleted,
